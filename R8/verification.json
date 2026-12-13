@@ -1,0 +1,43 @@
+{
+  "geometry": {
+    "moved": [],
+    "parts": 419,
+    "locked_unchanged": 1434,
+    "unchanged_protected": 2265,
+    "removed": {},
+    "added": {}
+  },
+  "assembly": {
+    "counts": {
+      "pos_all": 356,
+      "pos_all_smd": 349,
+      "pos_stage1": 216,
+      "pos_stage1_smd": 211,
+      "pos_stage2": 140,
+      "pos_stage2_smd": 138,
+      "pos_with_fiducials": 359
+    },
+    "min_smd_bbox_margin_mm": 5.005
+  },
+  "x2": {
+    "named_connected": 233,
+    "logical": 1324,
+    "numbered_pads": 1346,
+    "drills": 858,
+    "clearance_mm": {
+      "gtl": 0.15,
+      "g1": 0.174599,
+      "g2": 0.174599,
+      "gbl": 0.155
+    },
+    "via_hole_to_mask_mm": {
+      "gtl": 0.21,
+      "gbl": 0.226165
+    },
+    "antenna_window_clear": true
+  },
+  "sha256": {
+    "input": "2f6f5a19cc89512b5dd47921534228fa372da02009c5a4c6dde154621a1e494f",
+    "result": "1b32aa91052b90786a7849c01fe8280f1f816cf90bb2579a48e8ec5a25d9bcd6"
+  }
+}

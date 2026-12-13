@@ -1,0 +1,7442 @@
+{
+  "C101": {
+    "pins": {
+      "1": "A1_IN1P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C102": {
+    "pins": {
+      "1": "A1_IN1N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C103": {
+    "pins": {
+      "1": "A1_IN1P",
+      "2": "A1_IN1N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C105": {
+    "pins": {
+      "1": "A1_IN2P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C106": {
+    "pins": {
+      "1": "A1_IN2N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C107": {
+    "pins": {
+      "1": "A1_IN2P",
+      "2": "A1_IN2N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C109": {
+    "pins": {
+      "1": "A1_IN3P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C110": {
+    "pins": {
+      "1": "A1_IN3N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C111": {
+    "pins": {
+      "1": "A1_IN3P",
+      "2": "A1_IN3N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C113": {
+    "pins": {
+      "1": "A1_IN4P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C114": {
+    "pins": {
+      "1": "A1_IN4N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C115": {
+    "pins": {
+      "1": "A1_IN4P",
+      "2": "A1_IN4N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C117": {
+    "pins": {
+      "1": "A1_IN5P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C118": {
+    "pins": {
+      "1": "A1_IN5N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C119": {
+    "pins": {
+      "1": "A1_IN5P",
+      "2": "A1_IN5N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C121": {
+    "pins": {
+      "1": "A1_IN6P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C122": {
+    "pins": {
+      "1": "A1_IN6N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C123": {
+    "pins": {
+      "1": "A1_IN6P",
+      "2": "A1_IN6N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C125": {
+    "pins": {
+      "1": "A1_IN7P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C126": {
+    "pins": {
+      "1": "A1_IN7N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C127": {
+    "pins": {
+      "1": "A1_IN7P",
+      "2": "A1_IN7N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C129": {
+    "pins": {
+      "1": "A1_IN8P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C130": {
+    "pins": {
+      "1": "A1_IN8N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C131": {
+    "pins": {
+      "1": "A1_IN8P",
+      "2": "A1_IN8N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C141": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C142": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C143": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C144": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C145": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C146": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C147": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C148": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C149": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C150": {
+    "pins": {
+      "1": "A1_VREFP",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C151": {
+    "pins": {
+      "1": "A1_VREFP",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C152": {
+    "pins": {
+      "1": "A1_VCAP1",
+      "2": "GND"
+    },
+    "value": "100u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A107MQHNNNE",
+        "100 мкФ",
+        "±20 %",
+        "6,3 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C153": {
+    "pins": {
+      "1": "A1_VCAP2",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C154": {
+    "pins": {
+      "1": "A1_VCAP3",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C155": {
+    "pins": {
+      "1": "A1_VCAP3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C156": {
+    "pins": {
+      "1": "A1_VCAP4",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C180": {
+    "pins": {
+      "1": "A1_BIASOUT",
+      "2": "BIASINV"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C103JB8NNNC",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C181": {
+    "pins": {
+      "1": "SRB1",
+      "2": "GND"
+    },
+    "value": "1n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C102FB8NNNC",
+        "1 нФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C182": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C201": {
+    "pins": {
+      "1": "A2_IN1P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C202": {
+    "pins": {
+      "1": "A2_IN1N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C203": {
+    "pins": {
+      "1": "A2_IN1P",
+      "2": "A2_IN1N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C205": {
+    "pins": {
+      "1": "A2_IN2P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C206": {
+    "pins": {
+      "1": "A2_IN2N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C207": {
+    "pins": {
+      "1": "A2_IN2P",
+      "2": "A2_IN2N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C209": {
+    "pins": {
+      "1": "A2_IN3P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C210": {
+    "pins": {
+      "1": "A2_IN3N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C211": {
+    "pins": {
+      "1": "A2_IN3P",
+      "2": "A2_IN3N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C213": {
+    "pins": {
+      "1": "A2_IN4P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C214": {
+    "pins": {
+      "1": "A2_IN4N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C215": {
+    "pins": {
+      "1": "A2_IN4P",
+      "2": "A2_IN4N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C217": {
+    "pins": {
+      "1": "A2_IN5P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C218": {
+    "pins": {
+      "1": "A2_IN5N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C219": {
+    "pins": {
+      "1": "A2_IN5P",
+      "2": "A2_IN5N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C221": {
+    "pins": {
+      "1": "A2_IN6P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C222": {
+    "pins": {
+      "1": "A2_IN6N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C223": {
+    "pins": {
+      "1": "A2_IN6P",
+      "2": "A2_IN6N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C225": {
+    "pins": {
+      "1": "A2_IN7P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C226": {
+    "pins": {
+      "1": "A2_IN7N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C227": {
+    "pins": {
+      "1": "A2_IN7P",
+      "2": "A2_IN7N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C229": {
+    "pins": {
+      "1": "A2_IN8P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C230": {
+    "pins": {
+      "1": "A2_IN8N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C231": {
+    "pins": {
+      "1": "A2_IN8P",
+      "2": "A2_IN8N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C241": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C242": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C243": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C244": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C245": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C246": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C247": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C248": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C249": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C250": {
+    "pins": {
+      "1": "A2_VREFP",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C251": {
+    "pins": {
+      "1": "A2_VREFP",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C252": {
+    "pins": {
+      "1": "A2_VCAP1",
+      "2": "GND"
+    },
+    "value": "100u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A107MQHNNNE",
+        "100 мкФ",
+        "±20 %",
+        "6,3 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C253": {
+    "pins": {
+      "1": "A2_VCAP2",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C254": {
+    "pins": {
+      "1": "A2_VCAP3",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C255": {
+    "pins": {
+      "1": "A2_VCAP3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C256": {
+    "pins": {
+      "1": "A2_VCAP4",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C301": {
+    "pins": {
+      "1": "A3_IN1P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C302": {
+    "pins": {
+      "1": "A3_IN1N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C303": {
+    "pins": {
+      "1": "A3_IN1P",
+      "2": "A3_IN1N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C305": {
+    "pins": {
+      "1": "A3_IN2P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C306": {
+    "pins": {
+      "1": "A3_IN2N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C307": {
+    "pins": {
+      "1": "A3_IN2P",
+      "2": "A3_IN2N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C309": {
+    "pins": {
+      "1": "A3_IN3P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C310": {
+    "pins": {
+      "1": "A3_IN3N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C311": {
+    "pins": {
+      "1": "A3_IN3P",
+      "2": "A3_IN3N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C313": {
+    "pins": {
+      "1": "A3_IN4P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C314": {
+    "pins": {
+      "1": "A3_IN4N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C315": {
+    "pins": {
+      "1": "A3_IN4P",
+      "2": "A3_IN4N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C317": {
+    "pins": {
+      "1": "A3_IN5P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C318": {
+    "pins": {
+      "1": "A3_IN5N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C319": {
+    "pins": {
+      "1": "A3_IN5P",
+      "2": "A3_IN5N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C321": {
+    "pins": {
+      "1": "A3_IN6P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C322": {
+    "pins": {
+      "1": "A3_IN6N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C323": {
+    "pins": {
+      "1": "A3_IN6P",
+      "2": "A3_IN6N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C325": {
+    "pins": {
+      "1": "A3_IN7P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C326": {
+    "pins": {
+      "1": "A3_IN7N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C327": {
+    "pins": {
+      "1": "A3_IN7P",
+      "2": "A3_IN7N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C329": {
+    "pins": {
+      "1": "A3_IN8P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C330": {
+    "pins": {
+      "1": "A3_IN8N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C331": {
+    "pins": {
+      "1": "A3_IN8P",
+      "2": "A3_IN8N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C341": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C342": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C343": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C344": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C345": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C346": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C347": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C348": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C349": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C350": {
+    "pins": {
+      "1": "A3_VREFP",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C351": {
+    "pins": {
+      "1": "A3_VREFP",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C352": {
+    "pins": {
+      "1": "A3_VCAP1",
+      "2": "GND"
+    },
+    "value": "100u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL31A107MQHNNNE",
+        "100 мкФ",
+        "±20 %",
+        "6,3 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C353": {
+    "pins": {
+      "1": "A3_VCAP2",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C354": {
+    "pins": {
+      "1": "A3_VCAP3",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C355": {
+    "pins": {
+      "1": "A3_VCAP3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C356": {
+    "pins": {
+      "1": "A3_VCAP4",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C401": {
+    "pins": {
+      "1": "A4_IN1P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C402": {
+    "pins": {
+      "1": "A4_IN1N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C403": {
+    "pins": {
+      "1": "A4_IN1P",
+      "2": "A4_IN1N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C405": {
+    "pins": {
+      "1": "A4_IN2P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C406": {
+    "pins": {
+      "1": "A4_IN2N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C407": {
+    "pins": {
+      "1": "A4_IN2P",
+      "2": "A4_IN2N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C409": {
+    "pins": {
+      "1": "A4_IN3P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C410": {
+    "pins": {
+      "1": "A4_IN3N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C411": {
+    "pins": {
+      "1": "A4_IN3P",
+      "2": "A4_IN3N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C413": {
+    "pins": {
+      "1": "A4_IN4P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C414": {
+    "pins": {
+      "1": "A4_IN4N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C415": {
+    "pins": {
+      "1": "A4_IN4P",
+      "2": "A4_IN4N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C417": {
+    "pins": {
+      "1": "A4_IN5P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C418": {
+    "pins": {
+      "1": "A4_IN5N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C419": {
+    "pins": {
+      "1": "A4_IN5P",
+      "2": "A4_IN5N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C421": {
+    "pins": {
+      "1": "A4_IN6P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C422": {
+    "pins": {
+      "1": "A4_IN6N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C423": {
+    "pins": {
+      "1": "A4_IN6P",
+      "2": "A4_IN6N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C425": {
+    "pins": {
+      "1": "A4_IN7P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C426": {
+    "pins": {
+      "1": "A4_IN7N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C427": {
+    "pins": {
+      "1": "A4_IN7P",
+      "2": "A4_IN7N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C429": {
+    "pins": {
+      "1": "A4_IN8P",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C430": {
+    "pins": {
+      "1": "A4_IN8N",
+      "2": "GND"
+    },
+    "value": "220p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10C221FB8NNNC",
+        "220 пФ",
+        "±1 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C431": {
+    "pins": {
+      "1": "A4_IN8P",
+      "2": "A4_IN8N"
+    },
+    "value": "10n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "GRM1885C1H103JA01D",
+        "10 нФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C441": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C442": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C443": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C444": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C445": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C446": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C447": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C448": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C449": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C450": {
+    "pins": {
+      "1": "A4_VREFP",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C451": {
+    "pins": {
+      "1": "A4_VREFP",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C452": {
+    "pins": {
+      "1": "A4_VCAP1",
+      "2": "GND"
+    },
+    "value": "100u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL31A107MQHNNNE",
+        "100 мкФ",
+        "±20 %",
+        "6,3 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C453": {
+    "pins": {
+      "1": "A4_VCAP2",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C454": {
+    "pins": {
+      "1": "A4_VCAP3",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C455": {
+    "pins": {
+      "1": "A4_VCAP3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C456": {
+    "pins": {
+      "1": "A4_VCAP4",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C501": {
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C502": {
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C503": {
+    "pins": {
+      "1": "+5V_BST",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C504": {
+    "pins": {
+      "1": "+6V4",
+      "2": "FB_BST"
+    },
+    "value": "470p",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10C471JB8NNNC",
+        "470 пФ",
+        "±5 %",
+        "50 В"
+      ],
+      "0603, C0G"
+    ]
+  },
+  "C505": {
+    "pins": {
+      "1": "+6V4",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C506": {
+    "pins": {
+      "1": "+6V4",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C507": {
+    "pins": {
+      "1": "+6V4F",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C508": {
+    "pins": {
+      "1": "SET_A",
+      "2": "GND"
+    },
+    "value": "4.7u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A475KAQNNNE",
+        "4,7 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C509": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C510": {
+    "pins": {
+      "1": "AVDD",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C511": {
+    "pins": {
+      "1": "+5V",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C512": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "1u",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B105KO8NNNC",
+        "1 мкФ",
+        "±10 %",
+        "16 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C513": {
+    "pins": {
+      "1": "DVDD",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "C601": {
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A106KAHNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C602": {
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C603": {
+    "pins": {
+      "1": "+5V_DK",
+      "2": "GND"
+    },
+    "value": "22u",
+    "footprint": "C_1206_3216Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL31A226KAHNNNE",
+        "22 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "1206, X5R"
+    ]
+  },
+  "C604": {
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C605": {
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "C606": {
+    "pins": {
+      "1": "+3V3",
+      "2": "GND"
+    },
+    "value": "10u",
+    "footprint": "C_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL21A106KAYNNNE",
+        "10 мкФ",
+        "±10 %",
+        "25 В"
+      ],
+      "0805, X5R"
+    ]
+  },
+  "U1": {
+    "pins": {
+      "1": "A1_IN8N",
+      "2": "A1_IN8P",
+      "3": "A1_IN7N",
+      "4": "A1_IN7P",
+      "5": "A1_IN6N",
+      "6": "A1_IN6P",
+      "7": "A1_IN5N",
+      "8": "A1_IN5P",
+      "9": "A1_IN4N",
+      "10": "A1_IN4P",
+      "11": "A1_IN3N",
+      "12": "A1_IN3P",
+      "13": "A1_IN2N",
+      "14": "A1_IN2P",
+      "15": "A1_IN1N",
+      "16": "A1_IN1P",
+      "17": "SRB1",
+      "18": "",
+      "19": "AVDD",
+      "20": "GND",
+      "21": "AVDD",
+      "22": "AVDD",
+      "23": "GND",
+      "24": "A1_VREFP",
+      "25": "GND",
+      "26": "A1_VCAP4",
+      "27": "",
+      "28": "A1_VCAP1",
+      "29": "",
+      "30": "A1_VCAP2",
+      "31": "GND",
+      "32": "GND",
+      "33": "GND",
+      "34": "MOSI",
+      "35": "PWDN_N",
+      "36": "RESET_N",
+      "37": "ADS_CLK_L",
+      "38": "START",
+      "39": "CS1_N",
+      "40": "SCLK",
+      "41": "GND",
+      "42": "A1_GPIO1",
+      "43": "MISO",
+      "44": "A1_GPIO2",
+      "45": "A1_GPIO3",
+      "46": "A1_GPIO4",
+      "47": "DRDY_N",
+      "48": "DVDD",
+      "49": "GND",
+      "50": "DVDD",
+      "51": "GND",
+      "52": "A1_CLKSEL",
+      "53": "GND",
+      "54": "AVDD",
+      "55": "A1_VCAP3",
+      "56": "AVDD",
+      "57": "GND",
+      "58": "GND",
+      "59": "AVDD",
+      "60": "",
+      "61": "BIASINV",
+      "62": "",
+      "63": "A1_BIASOUT",
+      "64": ""
+    },
+    "value": "ADS1299IPAGR",
+    "footprint": "TQFP-64_10x10mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "АЦП ADS1299IPAGR TI",
+      "TQFP-64, 8 каналов"
+    ]
+  },
+  "U2": {
+    "pins": {
+      "1": "A2_IN8N",
+      "2": "A2_IN8P",
+      "3": "A2_IN7N",
+      "4": "A2_IN7P",
+      "5": "A2_IN6N",
+      "6": "A2_IN6P",
+      "7": "A2_IN5N",
+      "8": "A2_IN5P",
+      "9": "A2_IN4N",
+      "10": "A2_IN4P",
+      "11": "A2_IN3N",
+      "12": "A2_IN3P",
+      "13": "A2_IN2N",
+      "14": "A2_IN2P",
+      "15": "A2_IN1N",
+      "16": "A2_IN1P",
+      "17": "A2_SRB1",
+      "18": "",
+      "19": "AVDD",
+      "20": "GND",
+      "21": "AVDD",
+      "22": "AVDD",
+      "23": "GND",
+      "24": "A2_VREFP",
+      "25": "GND",
+      "26": "A2_VCAP4",
+      "27": "",
+      "28": "A2_VCAP1",
+      "29": "",
+      "30": "A2_VCAP2",
+      "31": "GND",
+      "32": "GND",
+      "33": "GND",
+      "34": "MOSI",
+      "35": "PWDN_N",
+      "36": "RESET_N",
+      "37": "ADS_CLK_L",
+      "38": "START",
+      "39": "CS2_N",
+      "40": "SCLK",
+      "41": "GND",
+      "42": "A2_GPIO1",
+      "43": "MISO",
+      "44": "A2_GPIO2",
+      "45": "A2_GPIO3",
+      "46": "A2_GPIO4",
+      "47": "A2_DRDY_N",
+      "48": "DVDD",
+      "49": "GND",
+      "50": "DVDD",
+      "51": "GND",
+      "52": "A2_CLKSEL",
+      "53": "GND",
+      "54": "AVDD",
+      "55": "A2_VCAP3",
+      "56": "AVDD",
+      "57": "GND",
+      "58": "GND",
+      "59": "AVDD",
+      "60": "",
+      "61": "",
+      "62": "",
+      "63": "",
+      "64": ""
+    },
+    "value": "ADS1299IPAGR",
+    "footprint": "TQFP-64_10x10mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "АЦП ADS1299IPAGR TI",
+      "TQFP-64, 8 каналов"
+    ]
+  },
+  "U3": {
+    "pins": {
+      "1": "A3_IN8N",
+      "2": "A3_IN8P",
+      "3": "A3_IN7N",
+      "4": "A3_IN7P",
+      "5": "A3_IN6N",
+      "6": "A3_IN6P",
+      "7": "A3_IN5N",
+      "8": "A3_IN5P",
+      "9": "A3_IN4N",
+      "10": "A3_IN4P",
+      "11": "A3_IN3N",
+      "12": "A3_IN3P",
+      "13": "A3_IN2N",
+      "14": "A3_IN2P",
+      "15": "A3_IN1N",
+      "16": "A3_IN1P",
+      "17": "A3_SRB1",
+      "18": "",
+      "19": "AVDD",
+      "20": "GND",
+      "21": "AVDD",
+      "22": "AVDD",
+      "23": "GND",
+      "24": "A3_VREFP",
+      "25": "GND",
+      "26": "A3_VCAP4",
+      "27": "",
+      "28": "A3_VCAP1",
+      "29": "",
+      "30": "A3_VCAP2",
+      "31": "GND",
+      "32": "GND",
+      "33": "GND",
+      "34": "MOSI",
+      "35": "PWDN_N",
+      "36": "RESET_N",
+      "37": "ADS_CLK",
+      "38": "START",
+      "39": "CS3_N",
+      "40": "SCLK",
+      "41": "GND",
+      "42": "A3_GPIO1",
+      "43": "MISO",
+      "44": "A3_GPIO2",
+      "45": "A3_GPIO3",
+      "46": "A3_GPIO4",
+      "47": "A3_DRDY_N",
+      "48": "DVDD",
+      "49": "GND",
+      "50": "DVDD",
+      "51": "GND",
+      "52": "A3_CLKSEL",
+      "53": "GND",
+      "54": "AVDD",
+      "55": "A3_VCAP3",
+      "56": "AVDD",
+      "57": "GND",
+      "58": "GND",
+      "59": "AVDD",
+      "60": "",
+      "61": "",
+      "62": "",
+      "63": "",
+      "64": ""
+    },
+    "value": "ADS1299IPAGR",
+    "footprint": "TQFP-64_10x10mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "АЦП ADS1299IPAGR TI",
+      "TQFP-64, 8 каналов"
+    ]
+  },
+  "U4": {
+    "pins": {
+      "1": "A4_IN8N",
+      "2": "A4_IN8P",
+      "3": "A4_IN7N",
+      "4": "A4_IN7P",
+      "5": "A4_IN6N",
+      "6": "A4_IN6P",
+      "7": "A4_IN5N",
+      "8": "A4_IN5P",
+      "9": "A4_IN4N",
+      "10": "A4_IN4P",
+      "11": "A4_IN3N",
+      "12": "A4_IN3P",
+      "13": "A4_IN2N",
+      "14": "A4_IN2P",
+      "15": "A4_IN1N",
+      "16": "A4_IN1P",
+      "17": "A4_SRB1",
+      "18": "",
+      "19": "AVDD",
+      "20": "GND",
+      "21": "AVDD",
+      "22": "AVDD",
+      "23": "GND",
+      "24": "A4_VREFP",
+      "25": "GND",
+      "26": "A4_VCAP4",
+      "27": "",
+      "28": "A4_VCAP1",
+      "29": "",
+      "30": "A4_VCAP2",
+      "31": "GND",
+      "32": "GND",
+      "33": "GND",
+      "34": "MOSI",
+      "35": "PWDN_N",
+      "36": "RESET_N",
+      "37": "ADS_CLK",
+      "38": "START",
+      "39": "CS4_N",
+      "40": "SCLK",
+      "41": "GND",
+      "42": "A4_GPIO1",
+      "43": "MISO",
+      "44": "A4_GPIO2",
+      "45": "A4_GPIO3",
+      "46": "A4_GPIO4",
+      "47": "A4_DRDY_N",
+      "48": "DVDD",
+      "49": "GND",
+      "50": "DVDD",
+      "51": "GND",
+      "52": "A4_CLKSEL",
+      "53": "GND",
+      "54": "AVDD",
+      "55": "A4_VCAP3",
+      "56": "AVDD",
+      "57": "GND",
+      "58": "GND",
+      "59": "AVDD",
+      "60": "",
+      "61": "",
+      "62": "",
+      "63": "",
+      "64": ""
+    },
+    "value": "ADS1299IPAGR",
+    "footprint": "TQFP-64_10x10mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "АЦП ADS1299IPAGR TI",
+      "TQFP-64, 8 каналов"
+    ]
+  },
+  "U5": {
+    "pins": {
+      "1": "SW_BST",
+      "2": "GND",
+      "3": "FB_BST",
+      "4": "+5V_BST",
+      "5": "+5V_BST"
+    },
+    "value": "TPS61040DBVR",
+    "footprint": "SOT-23-5",
+    "stage": "1",
+    "spec": [
+      "Преобразователь TPS61040DBVR TI",
+      "SOT-23-5"
+    ]
+  },
+  "U6": {
+    "pins": {
+      "1": "+6V4F",
+      "2": "+6V4F",
+      "3": "+6V4F",
+      "4": "",
+      "5": "GND",
+      "6": "+6V4F",
+      "7": "SET_A",
+      "8": "GND",
+      "9": "AVDD",
+      "10": "AVDD",
+      "11": "GND"
+    },
+    "value": "LT3042EMSE",
+    "footprint": "MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm",
+    "stage": "1",
+    "spec": [
+      "Стабилизатор LT3042EMSE#PBF Analog Devices",
+      "MSOP-10-EP"
+    ]
+  },
+  "U7": {
+    "pins": {
+      "1": "+5V",
+      "2": "GND",
+      "3": "+5V",
+      "4": "",
+      "5": "DVDD"
+    },
+    "value": "TPS7A2033PDBVR",
+    "footprint": "SOT-23-5",
+    "stage": "1",
+    "spec": [
+      "Стабилизатор TPS7A2033PDBVR TI",
+      "SOT-23-5, 3,3 В"
+    ]
+  },
+  "U8": {
+    "pins": {
+      "1": "GND",
+      "2": "GND",
+      "3": "GND",
+      "4": "IMU_INT",
+      "5": "+3V3",
+      "6": "GND",
+      "7": "GND",
+      "8": "+3V3",
+      "9": "",
+      "10": "",
+      "11": "",
+      "12": "+3V3",
+      "13": "IMU_SCL",
+      "14": "IMU_SDA"
+    },
+    "value": "LSM6DSOTR",
+    "footprint": "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+    "stage": "1",
+    "spec": [
+      "Датчик движения LSM6DSOTR ST",
+      "LGA-14"
+    ]
+  },
+  "Y1": {
+    "pins": {
+      "1": "CLK_EN",
+      "2": "GND",
+      "3": "OSC_OUT",
+      "4": "DVDD"
+    },
+    "value": "2.048MHz",
+    "footprint": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+    "stage": "1",
+    "spec": [
+      "Генератор SX3M2.048M20F30TNN SCTF",
+      "2,048 МГц, 3,3 В"
+    ]
+  },
+  "D2": {
+    "pins": {
+      "1": "GND",
+      "2": "LED_PWR"
+    },
+    "value": "зелёный",
+    "footprint": "LED_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      "Светодиод KT-0603G зелёный KENTO",
+      "0603"
+    ]
+  },
+  "D4": {
+    "pins": {
+      "1": "GND",
+      "2": "LED_LINK_A"
+    },
+    "value": "жёлтый",
+    "footprint": "LED_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      "Светодиод KT-0603Y жёлтый KENTO",
+      "0603"
+    ]
+  },
+  "D5": {
+    "pins": {
+      "1": "GND",
+      "2": "LED_REC_A"
+    },
+    "value": "красный",
+    "footprint": "LED_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      "Светодиод KT-0603R красный KENTO",
+      "0603"
+    ]
+  },
+  "L1": {
+    "pins": {
+      "1": "+5V_BST",
+      "2": "SW_BST"
+    },
+    "value": "10uH",
+    "footprint": "L_TDK_VLS3015ET",
+    "stage": "1",
+    "spec": [
+      "Дроссель VLS3015ET-100M 10 мкГн TDK",
+      "Экранированный"
+    ]
+  },
+  "L2": {
+    "pins": {
+      "1": "+6V4",
+      "2": "+6V4_L"
+    },
+    "value": "10uH",
+    "footprint": "L_1210_3225Metric",
+    "stage": "1",
+    "spec": [
+      "Дроссель LQH32CN100K53L 10 мкГн Murata",
+      "1210, 300 мА"
+    ]
+  },
+  "L3": {
+    "pins": {
+      "1": "+5V",
+      "2": "+5V_L"
+    },
+    "value": "10uH",
+    "footprint": "L_1210_3225Metric",
+    "stage": "1",
+    "spec": [
+      "Дроссель LQH32CN100K53L 10 мкГн Murata",
+      "1210, 300 мА"
+    ]
+  },
+  "FB1": {
+    "pins": {
+      "1": "+5V_DK",
+      "2": "+5V"
+    },
+    "value": "220R@100MHz 2A",
+    "footprint": "L_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      "Фильтр ферритовый BLM21PG221SN1D Murata",
+      "220 Ом при 100 МГц, 2 А"
+    ]
+  },
+  "R101": {
+    "pins": {
+      "1": "A1_J1P",
+      "2": "A1_IN1P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R102": {
+    "pins": {
+      "1": "A1_J1N",
+      "2": "A1_IN1N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R105": {
+    "pins": {
+      "1": "A1_J2P",
+      "2": "A1_IN2P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R106": {
+    "pins": {
+      "1": "A1_J2N",
+      "2": "A1_IN2N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R109": {
+    "pins": {
+      "1": "A1_J3P",
+      "2": "A1_IN3P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R110": {
+    "pins": {
+      "1": "A1_J3N",
+      "2": "A1_IN3N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R113": {
+    "pins": {
+      "1": "A1_J4P",
+      "2": "A1_IN4P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R114": {
+    "pins": {
+      "1": "A1_J4N",
+      "2": "A1_IN4N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R117": {
+    "pins": {
+      "1": "A1_J5P",
+      "2": "A1_IN5P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R118": {
+    "pins": {
+      "1": "A1_J5N",
+      "2": "A1_IN5N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R121": {
+    "pins": {
+      "1": "A1_J6P",
+      "2": "A1_IN6P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R122": {
+    "pins": {
+      "1": "A1_J6N",
+      "2": "A1_IN6N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R125": {
+    "pins": {
+      "1": "A1_J7P",
+      "2": "A1_IN7P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R126": {
+    "pins": {
+      "1": "A1_J7N",
+      "2": "A1_IN7N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R129": {
+    "pins": {
+      "1": "A1_J8P",
+      "2": "A1_IN8P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R130": {
+    "pins": {
+      "1": "A1_J8N",
+      "2": "A1_IN8N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R161": {
+    "pins": {
+      "1": "A1_CLKSEL",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R162": {
+    "pins": {
+      "1": "A1_BIASOUT",
+      "2": "BIAS_DRV"
+    },
+    "value": "0R",
+    "footprint": "R_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0805JR-070RL",
+        "0 Ом",
+        "",
+        ""
+      ],
+      "0805, перемычка"
+    ]
+  },
+  "R163": {
+    "pins": {
+      "1": "BIAS_DRV",
+      "2": "A1_BIAS_J"
+    },
+    "value": "100k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0805FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805"
+    ]
+  },
+  "R165": {
+    "pins": {
+      "1": "A1_REF_J",
+      "2": "SRB1"
+    },
+    "value": "4.99k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0805FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805"
+    ]
+  },
+  "R166": {
+    "pins": {
+      "1": "A1_GPIO1",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R167": {
+    "pins": {
+      "1": "A1_GPIO2",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R168": {
+    "pins": {
+      "1": "A1_GPIO3",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R169": {
+    "pins": {
+      "1": "A1_GPIO4",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R180": {
+    "pins": {
+      "1": "A1_BIASOUT",
+      "2": "BIASINV"
+    },
+    "value": "392k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07392KL",
+        "392 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R182": {
+    "pins": {
+      "1": "OSC_OUT",
+      "2": "ADS_CLK"
+    },
+    "value": "33R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0733RL",
+        "33 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R183": {
+    "pins": {
+      "1": "ADS_CLK",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R201": {
+    "pins": {
+      "1": "A2_J1P",
+      "2": "A2_IN1P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R202": {
+    "pins": {
+      "1": "A2_J1N",
+      "2": "A2_IN1N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R205": {
+    "pins": {
+      "1": "A2_J2P",
+      "2": "A2_IN2P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R206": {
+    "pins": {
+      "1": "A2_J2N",
+      "2": "A2_IN2N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R209": {
+    "pins": {
+      "1": "A2_J3P",
+      "2": "A2_IN3P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R210": {
+    "pins": {
+      "1": "A2_J3N",
+      "2": "A2_IN3N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R213": {
+    "pins": {
+      "1": "A2_J4P",
+      "2": "A2_IN4P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R214": {
+    "pins": {
+      "1": "A2_J4N",
+      "2": "A2_IN4N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R217": {
+    "pins": {
+      "1": "A2_J5P",
+      "2": "A2_IN5P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R218": {
+    "pins": {
+      "1": "A2_J5N",
+      "2": "A2_IN5N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R221": {
+    "pins": {
+      "1": "A2_J6P",
+      "2": "A2_IN6P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R222": {
+    "pins": {
+      "1": "A2_J6N",
+      "2": "A2_IN6N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R225": {
+    "pins": {
+      "1": "A2_J7P",
+      "2": "A2_IN7P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R226": {
+    "pins": {
+      "1": "A2_J7N",
+      "2": "A2_IN7N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R229": {
+    "pins": {
+      "1": "A2_J8P",
+      "2": "A2_IN8P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R230": {
+    "pins": {
+      "1": "A2_J8N",
+      "2": "A2_IN8N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R261": {
+    "pins": {
+      "1": "A2_CLKSEL",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R263": {
+    "pins": {
+      "1": "BIAS_DRV",
+      "2": "A2_BIAS_J"
+    },
+    "value": "100k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R264": {
+    "pins": {
+      "1": "DVDD",
+      "2": "A2_DRDY_N"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R265": {
+    "pins": {
+      "1": "A2_REF_J",
+      "2": "A2_SRB1"
+    },
+    "value": "4.99k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R266": {
+    "pins": {
+      "1": "A2_GPIO1",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R267": {
+    "pins": {
+      "1": "A2_GPIO2",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R268": {
+    "pins": {
+      "1": "A2_GPIO3",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R269": {
+    "pins": {
+      "1": "A2_GPIO4",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R301": {
+    "pins": {
+      "1": "A3_J1P",
+      "2": "A3_IN1P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R302": {
+    "pins": {
+      "1": "A3_J1N",
+      "2": "A3_IN1N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R305": {
+    "pins": {
+      "1": "A3_J2P",
+      "2": "A3_IN2P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R306": {
+    "pins": {
+      "1": "A3_J2N",
+      "2": "A3_IN2N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R309": {
+    "pins": {
+      "1": "A3_J3P",
+      "2": "A3_IN3P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R310": {
+    "pins": {
+      "1": "A3_J3N",
+      "2": "A3_IN3N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R313": {
+    "pins": {
+      "1": "A3_J4P",
+      "2": "A3_IN4P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R314": {
+    "pins": {
+      "1": "A3_J4N",
+      "2": "A3_IN4N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R317": {
+    "pins": {
+      "1": "A3_J5P",
+      "2": "A3_IN5P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R318": {
+    "pins": {
+      "1": "A3_J5N",
+      "2": "A3_IN5N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R321": {
+    "pins": {
+      "1": "A3_J6P",
+      "2": "A3_IN6P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R322": {
+    "pins": {
+      "1": "A3_J6N",
+      "2": "A3_IN6N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R325": {
+    "pins": {
+      "1": "A3_J7P",
+      "2": "A3_IN7P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R326": {
+    "pins": {
+      "1": "A3_J7N",
+      "2": "A3_IN7N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R329": {
+    "pins": {
+      "1": "A3_J8P",
+      "2": "A3_IN8P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R330": {
+    "pins": {
+      "1": "A3_J8N",
+      "2": "A3_IN8N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R361": {
+    "pins": {
+      "1": "A3_CLKSEL",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R363": {
+    "pins": {
+      "1": "BIAS_DRV",
+      "2": "A3_BIAS_J"
+    },
+    "value": "100k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R364": {
+    "pins": {
+      "1": "DVDD",
+      "2": "A3_DRDY_N"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R365": {
+    "pins": {
+      "1": "A3_REF_J",
+      "2": "A3_SRB1"
+    },
+    "value": "4.99k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R366": {
+    "pins": {
+      "1": "A3_GPIO1",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R367": {
+    "pins": {
+      "1": "A3_GPIO2",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R368": {
+    "pins": {
+      "1": "A3_GPIO3",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R369": {
+    "pins": {
+      "1": "A3_GPIO4",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R401": {
+    "pins": {
+      "1": "A4_J1P",
+      "2": "A4_IN1P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R402": {
+    "pins": {
+      "1": "A4_J1N",
+      "2": "A4_IN1N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R405": {
+    "pins": {
+      "1": "A4_J2P",
+      "2": "A4_IN2P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R406": {
+    "pins": {
+      "1": "A4_J2N",
+      "2": "A4_IN2N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R409": {
+    "pins": {
+      "1": "A4_J3P",
+      "2": "A4_IN3P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R410": {
+    "pins": {
+      "1": "A4_J3N",
+      "2": "A4_IN3N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R413": {
+    "pins": {
+      "1": "A4_J4P",
+      "2": "A4_IN4P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R414": {
+    "pins": {
+      "1": "A4_J4N",
+      "2": "A4_IN4N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R417": {
+    "pins": {
+      "1": "A4_J5P",
+      "2": "A4_IN5P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R418": {
+    "pins": {
+      "1": "A4_J5N",
+      "2": "A4_IN5N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R421": {
+    "pins": {
+      "1": "A4_J6P",
+      "2": "A4_IN6P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R422": {
+    "pins": {
+      "1": "A4_J6N",
+      "2": "A4_IN6N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R425": {
+    "pins": {
+      "1": "A4_J7P",
+      "2": "A4_IN7P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R426": {
+    "pins": {
+      "1": "A4_J7N",
+      "2": "A4_IN7N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R429": {
+    "pins": {
+      "1": "A4_J8P",
+      "2": "A4_IN8P"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R430": {
+    "pins": {
+      "1": "A4_J8N",
+      "2": "A4_IN8N"
+    },
+    "value": "4.99k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R461": {
+    "pins": {
+      "1": "A4_CLKSEL",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R463": {
+    "pins": {
+      "1": "BIAS_DRV",
+      "2": "A4_BIAS_J"
+    },
+    "value": "100k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R464": {
+    "pins": {
+      "1": "DVDD",
+      "2": "A4_DRDY_N"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R465": {
+    "pins": {
+      "1": "A4_REF_J",
+      "2": "A4_SRB1"
+    },
+    "value": "4.99k",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805FR-074K99L",
+        "4,99 кОм",
+        "±1 %",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "R466": {
+    "pins": {
+      "1": "A4_GPIO1",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R467": {
+    "pins": {
+      "1": "A4_GPIO2",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R468": {
+    "pins": {
+      "1": "A4_GPIO3",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R469": {
+    "pins": {
+      "1": "A4_GPIO4",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0402_1005Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0402FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0402"
+    ]
+  },
+  "R501": {
+    "pins": {
+      "1": "+6V4",
+      "2": "FB_BST"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R502": {
+    "pins": {
+      "1": "FB_BST",
+      "2": "GND"
+    },
+    "value": "24k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0724KL",
+        "24 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R503": {
+    "pins": {
+      "1": "+6V4_L",
+      "2": "+6V4F"
+    },
+    "value": "1R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-071RL",
+        "1 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R504": {
+    "pins": {
+      "1": "SET_A",
+      "2": "GND"
+    },
+    "value": "49.9k 0.1%",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RT0603BRD0749K9L",
+        "49,9 кОм",
+        "±0,1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R505": {
+    "pins": {
+      "1": "+5V",
+      "2": "LED_PWR"
+    },
+    "value": "1k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-071KL",
+        "1 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R506": {
+    "pins": {
+      "1": "+5V_L",
+      "2": "+5V_BST"
+    },
+    "value": "1R",
+    "footprint": "R_0805_2012Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0805FR-071RL",
+        "1 Ом",
+        "±1 %",
+        ""
+      ],
+      "0805"
+    ]
+  },
+  "R601": {
+    "pins": {
+      "1": "SCLK_E",
+      "2": "SCLK"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R602": {
+    "pins": {
+      "1": "MOSI_E",
+      "2": "MOSI"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R603": {
+    "pins": {
+      "1": "MISO_E",
+      "2": "MISO"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R604": {
+    "pins": {
+      "1": "CS1_E",
+      "2": "CS1_N"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R605": {
+    "pins": {
+      "1": "CS2_E",
+      "2": "CS2_N"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R606": {
+    "pins": {
+      "1": "CS3_E",
+      "2": "CS3_N"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R607": {
+    "pins": {
+      "1": "CS4_E",
+      "2": "CS4_N"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R608": {
+    "pins": {
+      "1": "START_E",
+      "2": "START"
+    },
+    "value": "47R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0747RL",
+        "47 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R609": {
+    "pins": {
+      "1": "DVDD",
+      "2": "CS1_N"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R610": {
+    "pins": {
+      "1": "DVDD",
+      "2": "CS2_N"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R611": {
+    "pins": {
+      "1": "DVDD",
+      "2": "CS3_N"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R612": {
+    "pins": {
+      "1": "DVDD",
+      "2": "CS4_N"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R613": {
+    "pins": {
+      "1": "START",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R614": {
+    "pins": {
+      "1": "RESET_N",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R615": {
+    "pins": {
+      "1": "PWDN_N",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R616": {
+    "pins": {
+      "1": "SCLK",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R617": {
+    "pins": {
+      "1": "MOSI",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R618": {
+    "pins": {
+      "1": "MISO",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R619": {
+    "pins": {
+      "1": "+3V3",
+      "2": "IMU_SDA"
+    },
+    "value": "4.7k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K7L",
+        "4,7 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R620": {
+    "pins": {
+      "1": "+3V3",
+      "2": "IMU_SCL"
+    },
+    "value": "4.7k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-074K7L",
+        "4,7 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R623": {
+    "pins": {
+      "1": "LED_LINK",
+      "2": "LED_LINK_A"
+    },
+    "value": "470R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07470RL",
+        "470 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R624": {
+    "pins": {
+      "1": "LED_REC",
+      "2": "LED_REC_A"
+    },
+    "value": "470R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07470RL",
+        "470 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R625": {
+    "pins": {
+      "1": "CLK_EN",
+      "2": "GND"
+    },
+    "value": "10k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0710KL",
+        "10 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "D1": {
+    "pins": {
+      "1": "+6V4",
+      "2": "SW_BST"
+    },
+    "value": "B5819W",
+    "footprint": "D_SOD-123",
+    "stage": "1",
+    "spec": [
+      "Диод Шоттки B5819W-TP MCC",
+      "SOD-123"
+    ]
+  },
+  "D101": {
+    "pins": {
+      "1": "A1_J1P",
+      "2": "A1_J1N",
+      "3": "GND",
+      "4": "A1_J2P",
+      "5": "A1_J2N",
+      "6": "A1_J2N",
+      "7": "A1_J2P",
+      "8": "GND",
+      "9": "A1_J1N",
+      "10": "A1_J1P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D102": {
+    "pins": {
+      "1": "A1_J3P",
+      "2": "A1_J3N",
+      "3": "GND",
+      "4": "A1_J4P",
+      "5": "A1_J4N",
+      "6": "A1_J4N",
+      "7": "A1_J4P",
+      "8": "GND",
+      "9": "A1_J3N",
+      "10": "A1_J3P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D103": {
+    "pins": {
+      "1": "A1_J5P",
+      "2": "A1_J5N",
+      "3": "GND",
+      "4": "A1_J6P",
+      "5": "A1_J6N",
+      "6": "A1_J6N",
+      "7": "A1_J6P",
+      "8": "GND",
+      "9": "A1_J5N",
+      "10": "A1_J5P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D104": {
+    "pins": {
+      "1": "A1_J7P",
+      "2": "A1_J7N",
+      "3": "GND",
+      "4": "A1_J8P",
+      "5": "A1_J8N",
+      "6": "A1_J8N",
+      "7": "A1_J8P",
+      "8": "GND",
+      "9": "A1_J7N",
+      "10": "A1_J7P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D105": {
+    "pins": {
+      "1": "A1_REF_J",
+      "2": "A1_BIAS_J",
+      "3": "GND",
+      "4": "GND",
+      "5": "GND",
+      "6": "GND",
+      "7": "GND",
+      "8": "GND",
+      "9": "A1_BIAS_J",
+      "10": "A1_REF_J"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D201": {
+    "pins": {
+      "1": "A2_J1P",
+      "2": "A2_J1N",
+      "3": "GND",
+      "4": "A2_J2P",
+      "5": "A2_J2N",
+      "6": "A2_J2N",
+      "7": "A2_J2P",
+      "8": "GND",
+      "9": "A2_J1N",
+      "10": "A2_J1P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D202": {
+    "pins": {
+      "1": "A2_J3P",
+      "2": "A2_J3N",
+      "3": "GND",
+      "4": "A2_J4P",
+      "5": "A2_J4N",
+      "6": "A2_J4N",
+      "7": "A2_J4P",
+      "8": "GND",
+      "9": "A2_J3N",
+      "10": "A2_J3P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D203": {
+    "pins": {
+      "1": "A2_J5P",
+      "2": "A2_J5N",
+      "3": "GND",
+      "4": "A2_J6P",
+      "5": "A2_J6N",
+      "6": "A2_J6N",
+      "7": "A2_J6P",
+      "8": "GND",
+      "9": "A2_J5N",
+      "10": "A2_J5P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D204": {
+    "pins": {
+      "1": "A2_J7P",
+      "2": "A2_J7N",
+      "3": "GND",
+      "4": "A2_J8P",
+      "5": "A2_J8N",
+      "6": "A2_J8N",
+      "7": "A2_J8P",
+      "8": "GND",
+      "9": "A2_J7N",
+      "10": "A2_J7P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D205": {
+    "pins": {
+      "1": "A2_REF_J",
+      "2": "A2_BIAS_J",
+      "3": "GND",
+      "4": "GND",
+      "5": "GND",
+      "6": "GND",
+      "7": "GND",
+      "8": "GND",
+      "9": "A2_BIAS_J",
+      "10": "A2_REF_J"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "1",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D301": {
+    "pins": {
+      "1": "A3_J1P",
+      "2": "A3_J1N",
+      "3": "GND",
+      "4": "A3_J2P",
+      "5": "A3_J2N",
+      "6": "A3_J2N",
+      "7": "A3_J2P",
+      "8": "GND",
+      "9": "A3_J1N",
+      "10": "A3_J1P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D302": {
+    "pins": {
+      "1": "A3_J3P",
+      "2": "A3_J3N",
+      "3": "GND",
+      "4": "A3_J4P",
+      "5": "A3_J4N",
+      "6": "A3_J4N",
+      "7": "A3_J4P",
+      "8": "GND",
+      "9": "A3_J3N",
+      "10": "A3_J3P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D303": {
+    "pins": {
+      "1": "A3_J5P",
+      "2": "A3_J5N",
+      "3": "GND",
+      "4": "A3_J6P",
+      "5": "A3_J6N",
+      "6": "A3_J6N",
+      "7": "A3_J6P",
+      "8": "GND",
+      "9": "A3_J5N",
+      "10": "A3_J5P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D304": {
+    "pins": {
+      "1": "A3_J7P",
+      "2": "A3_J7N",
+      "3": "GND",
+      "4": "A3_J8P",
+      "5": "A3_J8N",
+      "6": "A3_J8N",
+      "7": "A3_J8P",
+      "8": "GND",
+      "9": "A3_J7N",
+      "10": "A3_J7P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D305": {
+    "pins": {
+      "1": "A3_REF_J",
+      "2": "A3_BIAS_J",
+      "3": "GND",
+      "4": "GND",
+      "5": "GND",
+      "6": "GND",
+      "7": "GND",
+      "8": "GND",
+      "9": "A3_BIAS_J",
+      "10": "A3_REF_J"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D401": {
+    "pins": {
+      "1": "A4_J1P",
+      "2": "A4_J1N",
+      "3": "GND",
+      "4": "A4_J2P",
+      "5": "A4_J2N",
+      "6": "A4_J2N",
+      "7": "A4_J2P",
+      "8": "GND",
+      "9": "A4_J1N",
+      "10": "A4_J1P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D402": {
+    "pins": {
+      "1": "A4_J3P",
+      "2": "A4_J3N",
+      "3": "GND",
+      "4": "A4_J4P",
+      "5": "A4_J4N",
+      "6": "A4_J4N",
+      "7": "A4_J4P",
+      "8": "GND",
+      "9": "A4_J3N",
+      "10": "A4_J3P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D403": {
+    "pins": {
+      "1": "A4_J5P",
+      "2": "A4_J5N",
+      "3": "GND",
+      "4": "A4_J6P",
+      "5": "A4_J6N",
+      "6": "A4_J6N",
+      "7": "A4_J6P",
+      "8": "GND",
+      "9": "A4_J5N",
+      "10": "A4_J5P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D404": {
+    "pins": {
+      "1": "A4_J7P",
+      "2": "A4_J7N",
+      "3": "GND",
+      "4": "A4_J8P",
+      "5": "A4_J8N",
+      "6": "A4_J8N",
+      "7": "A4_J8P",
+      "8": "GND",
+      "9": "A4_J7N",
+      "10": "A4_J7P"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "D405": {
+    "pins": {
+      "1": "A4_REF_J",
+      "2": "A4_BIAS_J",
+      "3": "GND",
+      "4": "GND",
+      "5": "GND",
+      "6": "GND",
+      "7": "GND",
+      "8": "GND",
+      "9": "A4_BIAS_J",
+      "10": "A4_REF_J"
+    },
+    "value": "TPD4E05U06",
+    "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+    "stage": "2",
+    "spec": [
+      "Сборка защитная TPD4E05U06DQAR TI",
+      "USON-10, 4 канала"
+    ]
+  },
+  "TP101": {
+    "pins": {
+      "1": "AVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP102": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP103": {
+    "pins": {
+      "1": "DVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP104": {
+    "pins": {
+      "1": "A1_VREFP"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP105": {
+    "pins": {
+      "1": "DRDY_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP106": {
+    "pins": {
+      "1": "CS1_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP201": {
+    "pins": {
+      "1": "AVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP202": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP203": {
+    "pins": {
+      "1": "DVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP204": {
+    "pins": {
+      "1": "A2_VREFP"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP205": {
+    "pins": {
+      "1": "A2_DRDY_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP206": {
+    "pins": {
+      "1": "CS2_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP301": {
+    "pins": {
+      "1": "AVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP302": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP303": {
+    "pins": {
+      "1": "DVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP304": {
+    "pins": {
+      "1": "A3_VREFP"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP305": {
+    "pins": {
+      "1": "A3_DRDY_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP306": {
+    "pins": {
+      "1": "CS3_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP401": {
+    "pins": {
+      "1": "AVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP402": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP403": {
+    "pins": {
+      "1": "DVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP404": {
+    "pins": {
+      "1": "A4_VREFP"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP405": {
+    "pins": {
+      "1": "A4_DRDY_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP406": {
+    "pins": {
+      "1": "CS4_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP501": {
+    "pins": {
+      "1": "+5V"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP502": {
+    "pins": {
+      "1": "+6V4"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP503": {
+    "pins": {
+      "1": "+6V4F"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP504": {
+    "pins": {
+      "1": "AVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP505": {
+    "pins": {
+      "1": "DVDD"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP506": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP507": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP601": {
+    "pins": {
+      "1": "+3V3"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP602": {
+    "pins": {
+      "1": "+5V_DK"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP603": {
+    "pins": {
+      "1": "SCLK"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP604": {
+    "pins": {
+      "1": "MOSI"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP605": {
+    "pins": {
+      "1": "MISO"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP606": {
+    "pins": {
+      "1": "START"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP607": {
+    "pins": {
+      "1": "ADS_CLK"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP608": {
+    "pins": {
+      "1": "DRDY_N"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP609": {
+    "pins": {
+      "1": "CLK_EN"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP610": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "J1": {
+    "pins": {
+      "1": "A1_J1P",
+      "2": "A1_J1N",
+      "3": "A1_J2P",
+      "4": "A1_J2N",
+      "5": "A1_J3P",
+      "6": "A1_J3N",
+      "7": "A1_J4P",
+      "8": "A1_J4N",
+      "9": "A1_J5P",
+      "10": "A1_J5N",
+      "11": "A1_J6P",
+      "12": "A1_J6N",
+      "13": "A1_J7P",
+      "14": "A1_J7N",
+      "15": "A1_J8P",
+      "16": "A1_J8N",
+      "17": "A1_REF_J",
+      "18": "A1_BIAS_J",
+      "19": "GND",
+      "20": "GND"
+    },
+    "value": "ЭЛЕКТРОДЫ 1–8",
+    "footprint": "IDC-Header_2x10_P2.54mm_Vertical_PTH1_15",
+    "stage": "1",
+    "spec": [
+      "Вилка IDC BH-20 / DS1013-20S с ключом",
+      "2 × 10, шаг 2,54 мм"
+    ]
+  },
+  "J2": {
+    "pins": {
+      "1": "A2_J1P",
+      "2": "A2_J1N",
+      "3": "A2_J2P",
+      "4": "A2_J2N",
+      "5": "A2_J3P",
+      "6": "A2_J3N",
+      "7": "A2_J4P",
+      "8": "A2_J4N",
+      "9": "A2_J5P",
+      "10": "A2_J5N",
+      "11": "A2_J6P",
+      "12": "A2_J6N",
+      "13": "A2_J7P",
+      "14": "A2_J7N",
+      "15": "A2_J8P",
+      "16": "A2_J8N",
+      "17": "A2_REF_J",
+      "18": "A2_BIAS_J",
+      "19": "GND",
+      "20": "GND"
+    },
+    "value": "ЭЛЕКТРОДЫ 9–16",
+    "footprint": "IDC-Header_2x10_P2.54mm_Vertical_PTH1_15",
+    "stage": "1",
+    "spec": [
+      "Вилка IDC BH-20 / DS1013-20S с ключом",
+      "2 × 10, шаг 2,54 мм"
+    ]
+  },
+  "J3": {
+    "pins": {
+      "1": "A3_J1P",
+      "2": "A3_J1N",
+      "3": "A3_J2P",
+      "4": "A3_J2N",
+      "5": "A3_J3P",
+      "6": "A3_J3N",
+      "7": "A3_J4P",
+      "8": "A3_J4N",
+      "9": "A3_J5P",
+      "10": "A3_J5N",
+      "11": "A3_J6P",
+      "12": "A3_J6N",
+      "13": "A3_J7P",
+      "14": "A3_J7N",
+      "15": "A3_J8P",
+      "16": "A3_J8N",
+      "17": "A3_REF_J",
+      "18": "A3_BIAS_J",
+      "19": "GND",
+      "20": "GND"
+    },
+    "value": "ЭЛЕКТРОДЫ 17–24",
+    "footprint": "IDC-Header_2x10_P2.54mm_Vertical_PTH1_15",
+    "stage": "2",
+    "spec": [
+      "Вилка IDC BH-20 / DS1013-20S с ключом",
+      "2 × 10, шаг 2,54 мм"
+    ]
+  },
+  "J4": {
+    "pins": {
+      "1": "A4_J1P",
+      "2": "A4_J1N",
+      "3": "A4_J2P",
+      "4": "A4_J2N",
+      "5": "A4_J3P",
+      "6": "A4_J3N",
+      "7": "A4_J4P",
+      "8": "A4_J4N",
+      "9": "A4_J5P",
+      "10": "A4_J5N",
+      "11": "A4_J6P",
+      "12": "A4_J6N",
+      "13": "A4_J7P",
+      "14": "A4_J7N",
+      "15": "A4_J8P",
+      "16": "A4_J8N",
+      "17": "A4_REF_J",
+      "18": "A4_BIAS_J",
+      "19": "GND",
+      "20": "GND"
+    },
+    "value": "ЭЛЕКТРОДЫ 25–32",
+    "footprint": "IDC-Header_2x10_P2.54mm_Vertical_PTH1_15",
+    "stage": "2",
+    "spec": [
+      "Вилка IDC BH-20 / DS1013-20S с ключом",
+      "2 × 10, шаг 2,54 мм"
+    ]
+  },
+  "J8": {
+    "pins": {
+      "1": "+5V_EXT",
+      "2": "GND"
+    },
+    "value": "5V резерв",
+    "footprint": "PinHeader_1x02_P2.54mm_Vertical_PTH1_15",
+    "stage": "1",
+    "spec": [
+      "Вилка штыревая прямая, 1 × 2, шаг 2,54 мм",
+      "Ввод питания 5 В"
+    ]
+  },
+  "J5": {
+    "pins": {
+      "1": "+3V3",
+      "2": "+3V3",
+      "3": "",
+      "4": "PWDN_N",
+      "5": "RESET_N",
+      "6": "START_E",
+      "7": "DRDY_N",
+      "8": "CLK_EN",
+      "9": "AVDD_MON",
+      "10": "",
+      "11": "",
+      "12": "CS4_E",
+      "13": "",
+      "14": "",
+      "15": "CS2_E",
+      "16": "CS1_E",
+      "17": "MOSI_E",
+      "18": "SCLK_E",
+      "19": "MISO_E",
+      "20": "CS3_E",
+      "21": "+5V_DK",
+      "22": "GND"
+    },
+    "value": "ESP32-S3 левый ряд",
+    "footprint": "PinSocket_1x22_P2.54mm_Vertical",
+    "stage": "1",
+    "spec": [
+      "Розетка прямая PBS-22, 1 × 22, шаг 2,54 мм",
+      "Для ESP32-S3"
+    ]
+  },
+  "J6": {
+    "pins": {
+      "1": "GND",
+      "2": "",
+      "3": "",
+      "4": "IMU_SDA",
+      "5": "IMU_SCL",
+      "6": "IMU_INT",
+      "7": "",
+      "8": "LED_LINK",
+      "9": "LED_REC",
+      "10": "",
+      "11": "",
+      "12": "",
+      "13": "",
+      "14": "",
+      "15": "",
+      "16": "",
+      "17": "",
+      "18": "",
+      "19": "",
+      "20": "",
+      "21": "GND",
+      "22": "GND"
+    },
+    "value": "ESP32-S3 правый ряд",
+    "footprint": "ESP32S3_Right_1x22_Alt_25_40_22_86",
+    "stage": "1",
+    "spec": [
+      "Розетка прямая PBS-22, 1 × 22, шаг 2,54 мм",
+      "Для ESP32-S3"
+    ]
+  },
+  "R184": {
+    "pins": {
+      "1": "SRB1",
+      "2": "A2_SRB1"
+    },
+    "value": "0R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603JR-070RL",
+        "0 Ом",
+        "",
+        ""
+      ],
+      "0603, перемычка"
+    ]
+  },
+  "TP107": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "R284": {
+    "pins": {
+      "1": "A2_SRB1",
+      "2": "A3_SRB1"
+    },
+    "value": "0R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603JR-070RL",
+        "0 Ом",
+        "",
+        ""
+      ],
+      "0603, перемычка"
+    ]
+  },
+  "TP207": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "R384": {
+    "pins": {
+      "1": "A3_SRB1",
+      "2": "A4_SRB1"
+    },
+    "value": "0R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "2",
+    "spec": [
+      [
+        "RC0603JR-070RL",
+        "0 Ом",
+        "",
+        ""
+      ],
+      "0603, перемычка"
+    ]
+  },
+  "TP307": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "TP407": {
+    "pins": {
+      "1": "GND"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "R185": {
+    "pins": {
+      "1": "OSC_OUT",
+      "2": "ADS_CLK_L"
+    },
+    "value": "33R",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-0733RL",
+        "33 Ом",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R186": {
+    "pins": {
+      "1": "ADS_CLK_L",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "TP611": {
+    "pins": {
+      "1": "ADS_CLK_L"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  },
+  "R507": {
+    "pins": {
+      "1": "+5V_EXT",
+      "2": "+5V_DK"
+    },
+    "value": "0R",
+    "footprint": "R_0805_2012Metric",
+    "stage": "DNP",
+    "spec": [
+      [
+        "RC0805JR-070RL",
+        "0 Ом",
+        "",
+        ""
+      ],
+      "0805, не уст."
+    ]
+  },
+  "J9": {
+    "pins": {
+      "1": "+6V4F",
+      "2": "GND"
+    },
+    "value": "6V4_EXT",
+    "footprint": "PinHeader_1x02_P2.54mm_Vertical_PTH1_15",
+    "stage": "DNP",
+    "spec": [
+      "Вилка штыревая прямая, 1 × 2, шаг 2,54 мм",
+      "Ввод 6,4 В, не уст."
+    ]
+  },
+  "R508": {
+    "pins": {
+      "1": "AVDD",
+      "2": "AVDD_MON"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "R509": {
+    "pins": {
+      "1": "AVDD_MON",
+      "2": "GND"
+    },
+    "value": "100k",
+    "footprint": "R_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "RC0603FR-07100KL",
+        "100 кОм",
+        "±1 %",
+        ""
+      ],
+      "0603"
+    ]
+  },
+  "C514": {
+    "pins": {
+      "1": "AVDD_MON",
+      "2": "GND"
+    },
+    "value": "100n",
+    "footprint": "C_0603_1608Metric",
+    "stage": "1",
+    "spec": [
+      [
+        "CL10B104KB8NNNC",
+        "100 нФ",
+        "±10 %",
+        "50 В"
+      ],
+      "0603, X7R"
+    ]
+  },
+  "TP508": {
+    "pins": {
+      "1": "AVDD_MON"
+    },
+    "value": null,
+    "footprint": null,
+    "stage": null,
+    "spec": [
+      "",
+      "Контрольные точки платы"
+    ]
+  }
+}

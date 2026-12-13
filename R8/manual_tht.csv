@@ -1,0 +1,8 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+J1,ЭЛЕКТРОДЫ 1–8,IDC-Header_2x10_P2.54mm_Vertical_PTH1_15,13.500000,-8.000000,90.000000,top
+J2,ЭЛЕКТРОДЫ 9–16,IDC-Header_2x10_P2.54mm_Vertical_PTH1_15,48.500000,-8.000000,90.000000,top
+J3,ЭЛЕКТРОДЫ 17–24,IDC-Header_2x10_P2.54mm_Vertical_PTH1_15,87.000000,-8.000000,90.000000,top
+J4,ЭЛЕКТРОДЫ 25–32,IDC-Header_2x10_P2.54mm_Vertical_PTH1_15,121.500000,-8.000000,90.000000,top
+J5,ESP32-S3 левый ряд,PinSocket_1x22_P2.54mm_Vertical,6.000000,-95.000000,90.000000,top
+J6,ESP32-S3 правый ряд,ESP32S3_Right_1x22_Alt_25_40_22_86,6.000000,-69.600000,90.000000,top
+J8,5V резерв,PinHeader_1x02_P2.54mm_Vertical_PTH1_15,72.000000,-101.000000,0.000000,top
