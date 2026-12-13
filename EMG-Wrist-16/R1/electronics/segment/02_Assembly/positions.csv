@@ -1,0 +1,7 @@
+﻿Ref;Value;Footprint;X_mm;Y_mm;Side;Degrees;Installed
+E1;316L D6;Button_D6;4.5;5.0;F.Cu;0.0;all
+X1;P;Wire_1.35x2.40;1.35;5.0;B.Cu;180.0;all
+E2;316L D4;Button_D4;4.5;11.0;F.Cu;0.0;-01
+X2;BIAS;Wire_1.35x2.40;1.35;11.0;B.Cu;180.0;-01
+E3;316L D6;Button_D6;4.5;17.0;F.Cu;0.0;all
+X3;N;Wire_1.35x2.40;1.35;17.0;B.Cu;180.0;all

@@ -1,0 +1,1236 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T02:39:18",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "МГТУ.758752.374.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [CC1] от D1 на F.Cu",
+                    "pos": {
+                        "x": 7.05,
+                        "y": 17.0
+                    },
+                    "uuid": "b4792f8e-a090-47dc-b761-bf64b9b452d4"
+                },
+                {
+                    "description": "Конт. пл. 1 [CC1] от R1 на F.Cu",
+                    "pos": {
+                        "x": 5.05,
+                        "y": 17.125
+                    },
+                    "uuid": "a316589b-e348-4396-98e8-2abfe92ec30c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. A5 [CC1] от J1 на F.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 19.52
+                    },
+                    "uuid": "fd0df9e2-c46f-4666-98e5-9533b39d3286"
+                },
+                {
+                    "description": "Конт. пл. 1 [CC1] от D1 на F.Cu",
+                    "pos": {
+                        "x": 7.05,
+                        "y": 17.0
+                    },
+                    "uuid": "b4792f8e-a090-47dc-b761-bf64b9b452d4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 3.68,
+                        "y": 19.6
+                    },
+                    "uuid": "7e9a44be-299c-4b5b-877a-650ebcf7332f"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 3.68,
+                        "y": 23.4
+                    },
+                    "uuid": "b4e3dc5a-9444-4806-8099-140a69fe793c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от R1 на F.Cu",
+                    "pos": {
+                        "x": 5.05,
+                        "y": 15.475
+                    },
+                    "uuid": "33b10e60-3d65-481b-94d7-20377a3afac0"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от D1 на F.Cu",
+                    "pos": {
+                        "x": 7.05,
+                        "y": 15.6
+                    },
+                    "uuid": "e86774de-ec4c-4e1a-862d-decef3fff366"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от R1 на F.Cu",
+                    "pos": {
+                        "x": 5.05,
+                        "y": 15.475
+                    },
+                    "uuid": "33b10e60-3d65-481b-94d7-20377a3afac0"
+                },
+                {
+                    "description": "Конт. пл. B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 5.25,
+                        "y": 19.52
+                    },
+                    "uuid": "7d793869-15cd-403e-8de4-76f9b31b33c9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. B12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 5.25,
+                        "y": 19.52
+                    },
+                    "uuid": "7d793869-15cd-403e-8de4-76f9b31b33c9"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 3.68,
+                        "y": 19.6
+                    },
+                    "uuid": "7e9a44be-299c-4b5b-877a-650ebcf7332f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от D1 на F.Cu",
+                    "pos": {
+                        "x": 7.05,
+                        "y": 15.6
+                    },
+                    "uuid": "e86774de-ec4c-4e1a-862d-decef3fff366"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от D2 на F.Cu",
+                    "pos": {
+                        "x": 8.95,
+                        "y": 15.6
+                    },
+                    "uuid": "ad330b06-cacd-4036-a6b7-c5a7c9783ee3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от D1 на F.Cu",
+                    "pos": {
+                        "x": 7.05,
+                        "y": 15.6
+                    },
+                    "uuid": "e86774de-ec4c-4e1a-862d-decef3fff366"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от D3 на F.Cu",
+                    "pos": {
+                        "x": 6.85,
+                        "y": 9.3
+                    },
+                    "uuid": "2637e9d6-40b8-4af0-9ca3-c1b0b3d2a0c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от D2 на F.Cu",
+                    "pos": {
+                        "x": 8.95,
+                        "y": 15.6
+                    },
+                    "uuid": "ad330b06-cacd-4036-a6b7-c5a7c9783ee3"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от R2 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 15.475
+                    },
+                    "uuid": "56f0e581-4efe-4627-b845-1e094c48feeb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. A12 [GND] от J1 на F.Cu",
+                    "pos": {
+                        "x": 10.75,
+                        "y": 19.52
+                    },
+                    "uuid": "8c51aea7-976a-41dd-bfca-17afc43eaebd"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 12.32,
+                        "y": 19.6
+                    },
+                    "uuid": "7ae64d19-b5a7-4ed6-b0a7-0793c29ad0f2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от R2 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 15.475
+                    },
+                    "uuid": "56f0e581-4efe-4627-b845-1e094c48feeb"
+                },
+                {
+                    "description": "Конт. пл. 1 [GND] от C3 на F.Cu",
+                    "pos": {
+                        "x": 13.375,
+                        "y": 15.95
+                    },
+                    "uuid": "85046edf-c72f-4012-b8cb-d0f956301d19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 12.32,
+                        "y": 19.6
+                    },
+                    "uuid": "7ae64d19-b5a7-4ed6-b0a7-0793c29ad0f2"
+                },
+                {
+                    "description": "Конт. пл. 1 [GND] от C3 на F.Cu",
+                    "pos": {
+                        "x": 13.375,
+                        "y": 15.95
+                    },
+                    "uuid": "85046edf-c72f-4012-b8cb-d0f956301d19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 12.32,
+                        "y": 19.6
+                    },
+                    "uuid": "7ae64d19-b5a7-4ed6-b0a7-0793c29ad0f2"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 12.32,
+                        "y": 23.4
+                    },
+                    "uuid": "8892b3ca-bcca-4d8a-8407-3dbf909bfa38"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GND] от R3 на F.Cu",
+                    "pos": {
+                        "x": 13.325,
+                        "y": 13.85
+                    },
+                    "uuid": "5fd8e5f0-4c9a-4ce8-a472-06bf409f4072"
+                },
+                {
+                    "description": "Конт. пл. 1 [GND] от C3 на F.Cu",
+                    "pos": {
+                        "x": 13.375,
+                        "y": 15.95
+                    },
+                    "uuid": "85046edf-c72f-4012-b8cb-d0f956301d19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GND] от R3 на F.Cu",
+                    "pos": {
+                        "x": 13.325,
+                        "y": 13.85
+                    },
+                    "uuid": "5fd8e5f0-4c9a-4ce8-a472-06bf409f4072"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от C1 на F.Cu",
+                    "pos": {
+                        "x": 15.35,
+                        "y": 9.95
+                    },
+                    "uuid": "ffda788c-b0f2-48b3-87c7-97ef43c23eae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от C1 на F.Cu",
+                    "pos": {
+                        "x": 15.35,
+                        "y": 9.95
+                    },
+                    "uuid": "ffda788c-b0f2-48b3-87c7-97ef43c23eae"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от R8 на F.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 7.375
+                    },
+                    "uuid": "0fc0a49d-90a5-4b57-8715-ce1ae49e4214"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 4 [GND] от U1 на F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 14.85
+                    },
+                    "uuid": "44095998-9c35-469a-8e12-1a3e8acce686"
+                },
+                {
+                    "description": "Конт. пл. 9 [GND] от U1 на F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 14.1
+                    },
+                    "uuid": "1c900c53-c572-4657-bc38-57888339e9d3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 4 [GND] от U1 на F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 14.85
+                    },
+                    "uuid": "44095998-9c35-469a-8e12-1a3e8acce686"
+                },
+                {
+                    "description": "Конт. пл. 1 [GND] от C3 на F.Cu",
+                    "pos": {
+                        "x": 13.375,
+                        "y": 15.95
+                    },
+                    "uuid": "85046edf-c72f-4012-b8cb-d0f956301d19"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. 2 [GND] у TH1",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 21.5
+                    },
+                    "uuid": "94330cf2-cd36-41e8-92ec-98637d0fe55e"
+                },
+                {
+                    "description": "PTH конт. пл. SH [GND] у J1",
+                    "pos": {
+                        "x": 12.32,
+                        "y": 19.6
+                    },
+                    "uuid": "7ae64d19-b5a7-4ed6-b0a7-0793c29ad0f2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от C2 на F.Cu",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 9.95
+                    },
+                    "uuid": "23a1c9ec-0eff-4469-85f6-17b24703a5f7"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от R8 на F.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 7.375
+                    },
+                    "uuid": "0fc0a49d-90a5-4b57-8715-ce1ae49e4214"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от R4 на F.Cu",
+                    "pos": {
+                        "x": 22.675,
+                        "y": 13.85
+                    },
+                    "uuid": "6cab97a9-f31c-458a-971f-a4d6c756b43a"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от C2 на F.Cu",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 9.95
+                    },
+                    "uuid": "23a1c9ec-0eff-4469-85f6-17b24703a5f7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. 2 [GND] у J2",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 19.5
+                    },
+                    "uuid": "21641940-d48e-4b07-a987-808e4feacdef"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от R4 на F.Cu",
+                    "pos": {
+                        "x": 22.675,
+                        "y": 13.85
+                    },
+                    "uuid": "6cab97a9-f31c-458a-971f-a4d6c756b43a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. 2 [GND] у J2",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 19.5
+                    },
+                    "uuid": "21641940-d48e-4b07-a987-808e4feacdef"
+                },
+                {
+                    "description": "Конт. пл. 2 [GND] от Q3 на F.Cu",
+                    "pos": {
+                        "x": 32.7375,
+                        "y": 10.55
+                    },
+                    "uuid": "1f078e3a-f743-42fe-b1a0-17a4801c4089"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [GND] от Q3 на F.Cu",
+                    "pos": {
+                        "x": 32.7375,
+                        "y": 10.55
+                    },
+                    "uuid": "1f078e3a-f743-42fe-b1a0-17a4801c4089"
+                },
+                {
+                    "description": "PTH конт. пл. 2 [GND] у J3",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 5.5
+                    },
+                    "uuid": "1793f4f4-d535-45f3-8a2a-0ec9b848c931"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GATE] от R8 на F.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 5.725
+                    },
+                    "uuid": "1be040c9-5b53-4e45-8910-3c169f3d2084"
+                },
+                {
+                    "description": "Конт. пл. 2 [GATE] от R7 на F.Cu",
+                    "pos": {
+                        "x": 3.274999,
+                        "y": 12.65
+                    },
+                    "uuid": "2af1e359-8226-4a06-b923-faba0ed88dbb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GATE] от Q1 на F.Cu",
+                    "pos": {
+                        "x": 23.0625,
+                        "y": 5.45
+                    },
+                    "uuid": "e1718768-01b6-4f46-a876-ab41f5cfd574"
+                },
+                {
+                    "description": "Конт. пл. 1 [GATE] от R8 на F.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 5.725
+                    },
+                    "uuid": "1be040c9-5b53-4e45-8910-3c169f3d2084"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GATE] от Q2 на F.Cu",
+                    "pos": {
+                        "x": 27.0625,
+                        "y": 5.45
+                    },
+                    "uuid": "2ac500cf-c353-4a62-ae70-c3d749e635b2"
+                },
+                {
+                    "description": "Конт. пл. 1 [GATE] от Q1 на F.Cu",
+                    "pos": {
+                        "x": 23.0625,
+                        "y": 5.45
+                    },
+                    "uuid": "e1718768-01b6-4f46-a876-ab41f5cfd574"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [GATE] от Q3 на F.Cu",
+                    "pos": {
+                        "x": 32.7375,
+                        "y": 12.45
+                    },
+                    "uuid": "93c04c77-c951-42cd-a0c3-a4193fc074e6"
+                },
+                {
+                    "description": "Конт. пл. 1 [GATE] от Q2 на F.Cu",
+                    "pos": {
+                        "x": 27.0625,
+                        "y": 5.45
+                    },
+                    "uuid": "2ac500cf-c353-4a62-ae70-c3d749e635b2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [OUT] от Q2 на F.Cu",
+                    "pos": {
+                        "x": 27.0625,
+                        "y": 7.35
+                    },
+                    "uuid": "c48d28c6-f617-498e-9899-ecfb6f3c078a"
+                },
+                {
+                    "description": "Конт. пл. 1 [OUT] от R9 на F.Cu",
+                    "pos": {
+                        "x": 29.575,
+                        "y": 8.35
+                    },
+                    "uuid": "dac2bb17-64ad-4647-b3f6-99b0fb11cb4c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [OUT] от R9 на F.Cu",
+                    "pos": {
+                        "x": 29.575,
+                        "y": 8.35
+                    },
+                    "uuid": "dac2bb17-64ad-4647-b3f6-99b0fb11cb4c"
+                },
+                {
+                    "description": "PTH конт. пл. 1 [OUT] у J3",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 5.5
+                    },
+                    "uuid": "4f57c7f9-40ab-49f3-8d5e-8197e378529e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 3 [MID] от Q1 на F.Cu",
+                    "pos": {
+                        "x": 24.9375,
+                        "y": 6.4
+                    },
+                    "uuid": "4df06d7f-ad05-42fa-b727-2f581b1f485e"
+                },
+                {
+                    "description": "Конт. пл. 3 [MID] от Q2 на F.Cu",
+                    "pos": {
+                        "x": 28.9375,
+                        "y": 6.4
+                    },
+                    "uuid": "bd374b18-5a35-4981-be63-5cbafd07ce1f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [BAT+] от C2 на F.Cu",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 11.85
+                    },
+                    "uuid": "53e3c474-6ff3-4bd2-890d-d45e079e8a14"
+                },
+                {
+                    "description": "Конт. пл. 8 [BAT+] от U1 на F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 13.35
+                    },
+                    "uuid": "e4e57bbb-4c14-46ae-b8e5-2272b347ad6f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [BAT+] от C2 на F.Cu",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 11.85
+                    },
+                    "uuid": "53e3c474-6ff3-4bd2-890d-d45e079e8a14"
+                },
+                {
+                    "description": "Конт. пл. 2 [BAT+] от Q1 на F.Cu",
+                    "pos": {
+                        "x": 23.0625,
+                        "y": 7.35
+                    },
+                    "uuid": "1836f8ea-06b1-4af6-ae6e-071be9e6cf8b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [BAT+] от R5 на F.Cu",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 21.725
+                    },
+                    "uuid": "5cd2cc03-742c-486f-afd6-ebe334a6fbc1"
+                },
+                {
+                    "description": "Конт. пл. 2 [BAT+] от R6 на F.Cu",
+                    "pos": {
+                        "x": 27.12,
+                        "y": 21.725
+                    },
+                    "uuid": "15d35854-5279-4afa-b9d5-607dd2227614"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. 1 [BAT+] у J2",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 19.5
+                    },
+                    "uuid": "641cee6e-285c-49be-9e7e-62258d68bbff"
+                },
+                {
+                    "description": "Конт. пл. 1 [BAT+] от C2 на F.Cu",
+                    "pos": {
+                        "x": 20.65,
+                        "y": 11.85
+                    },
+                    "uuid": "53e3c474-6ff3-4bd2-890d-d45e079e8a14"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [BAT+] от R6 на F.Cu",
+                    "pos": {
+                        "x": 27.12,
+                        "y": 21.725
+                    },
+                    "uuid": "15d35854-5279-4afa-b9d5-607dd2227614"
+                },
+                {
+                    "description": "PTH конт. пл. 1 [BAT+] у J2",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 19.5
+                    },
+                    "uuid": "641cee6e-285c-49be-9e7e-62258d68bbff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. B9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 6.48,
+                        "y": 19.52
+                    },
+                    "uuid": "9b422531-4919-4cee-86d6-cb5b299add6f"
+                },
+                {
+                    "description": "Конт. пл. A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 9.52,
+                        "y": 19.52
+                    },
+                    "uuid": "56bb894c-f359-4769-a147-817046f273ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. A9 [VBUS] от J1 на F.Cu",
+                    "pos": {
+                        "x": 9.52,
+                        "y": 19.52
+                    },
+                    "uuid": "56bb894c-f359-4769-a147-817046f273ca"
+                },
+                {
+                    "description": "Конт. пл. 1 [VBUS] от F1 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 13.6375
+                    },
+                    "uuid": "aba1d28c-f4e4-49b8-b3cc-e7f5f3eabb4d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [VBUS] от F1 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 13.6375
+                    },
+                    "uuid": "aba1d28c-f4e4-49b8-b3cc-e7f5f3eabb4d"
+                },
+                {
+                    "description": "Конт. пл. 1 [VBUS] от R7 на F.Cu",
+                    "pos": {
+                        "x": 4.924999,
+                        "y": 12.65
+                    },
+                    "uuid": "033a4c5d-fd73-4113-b78f-40b0605679fe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [VIN] от D3 на F.Cu",
+                    "pos": {
+                        "x": 9.65,
+                        "y": 9.3
+                    },
+                    "uuid": "d90cb794-a40f-4182-8fb3-1050012fed18"
+                },
+                {
+                    "description": "Конт. пл. 2 [VIN] от F1 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 12.0625
+                    },
+                    "uuid": "fbb14aba-5451-4b24-a4b2-21697ccc51cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [VIN] от C1 на F.Cu",
+                    "pos": {
+                        "x": 15.35,
+                        "y": 11.85
+                    },
+                    "uuid": "c2a36f23-6334-49a5-9bc9-69cd3e13ca29"
+                },
+                {
+                    "description": "Конт. пл. 2 [VIN] от F1 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 12.0625
+                    },
+                    "uuid": "fbb14aba-5451-4b24-a4b2-21697ccc51cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [VIN] от U1 на F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.35
+                    },
+                    "uuid": "dad6dfa9-9de7-4cc8-9c8c-8bf1c34a3605"
+                },
+                {
+                    "description": "Конт. пл. 1 [VIN] от C1 на F.Cu",
+                    "pos": {
+                        "x": 15.35,
+                        "y": 11.85
+                    },
+                    "uuid": "c2a36f23-6334-49a5-9bc9-69cd3e13ca29"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 3 [BLEED] от Q3 на F.Cu",
+                    "pos": {
+                        "x": 30.8625,
+                        "y": 11.5
+                    },
+                    "uuid": "bb6e64a5-f5da-43b0-a5d1-9659e5fc7fcd"
+                },
+                {
+                    "description": "Конт. пл. 2 [BLEED] от R9 на F.Cu",
+                    "pos": {
+                        "x": 31.225,
+                        "y": 8.35
+                    },
+                    "uuid": "b36edc69-d449-4837-9b71-4f3f397ad709"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [ISET] от R3 на F.Cu",
+                    "pos": {
+                        "x": 14.975,
+                        "y": 13.85
+                    },
+                    "uuid": "25f4e393-f4b6-4337-a228-f5bb67c31ada"
+                },
+                {
+                    "description": "Конт. пл. 2 [ISET] от C3 на F.Cu",
+                    "pos": {
+                        "x": 14.925,
+                        "y": 15.95
+                    },
+                    "uuid": "1669d5a8-c7e9-48a5-820f-f0c5e02d7242"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [ISET] от U1 на F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.85
+                    },
+                    "uuid": "88312ee5-06df-40a8-a962-b8d3f27a8bb1"
+                },
+                {
+                    "description": "Конт. пл. 2 [ISET] от R3 на F.Cu",
+                    "pos": {
+                        "x": 14.975,
+                        "y": 13.85
+                    },
+                    "uuid": "25f4e393-f4b6-4337-a228-f5bb67c31ada"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH конт. пл. 1 [TS] у TH1",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 21.5
+                    },
+                    "uuid": "3cdc8678-85bb-4e50-85e0-71ba186073d0"
+                },
+                {
+                    "description": "Конт. пл. 3 [TS] от U1 на F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 14.35
+                    },
+                    "uuid": "e1486e3e-3909-4ad2-9929-7deb03b492c3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 5 [STAT] от U1 на F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 14.85
+                    },
+                    "uuid": "08fdd4bf-c783-40d6-9282-168c4015cc2c"
+                },
+                {
+                    "description": "Конт. пл. 1 [STAT] от HL2 на F.Cu",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 24.4875
+                    },
+                    "uuid": "984ce2a0-705b-46c5-a53f-53d5df051266"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 6 [PG] от U1 на F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 14.35
+                    },
+                    "uuid": "f10b4607-a499-4890-b078-03d7253bed96"
+                },
+                {
+                    "description": "Конт. пл. 1 [PG] от HL1 на F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 24.4875
+                    },
+                    "uuid": "a903b02e-9a7f-47bc-8b79-506e97d54483"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 7 [VSET] от U1 на F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 13.85
+                    },
+                    "uuid": "926ffdf5-c9eb-4d58-a8ce-26d19fadddb0"
+                },
+                {
+                    "description": "Конт. пл. 1 [VSET] от R4 на F.Cu",
+                    "pos": {
+                        "x": 21.025,
+                        "y": 13.85
+                    },
+                    "uuid": "eae294f8-b71c-4afe-bfe6-4a223783a379"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [CC2] от D2 на F.Cu",
+                    "pos": {
+                        "x": 8.95,
+                        "y": 17.0
+                    },
+                    "uuid": "d67cbc8b-be70-4127-8ba5-46bc0c76f526"
+                },
+                {
+                    "description": "Конт. пл. B5 [CC2] от J1 на F.Cu",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 19.52
+                    },
+                    "uuid": "66b231d5-fc3f-47f5-b293-2f6d9be03c9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [CC2] от R2 на F.Cu",
+                    "pos": {
+                        "x": 10.95,
+                        "y": 17.125
+                    },
+                    "uuid": "b08fb19f-99d3-4e18-ac62-d72d02059a1a"
+                },
+                {
+                    "description": "Конт. пл. 1 [CC2] от D2 на F.Cu",
+                    "pos": {
+                        "x": 8.95,
+                        "y": 17.0
+                    },
+                    "uuid": "d67cbc8b-be70-4127-8ba5-46bc0c76f526"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 1 [LED_CHG] от R6 на F.Cu",
+                    "pos": {
+                        "x": 27.12,
+                        "y": 23.375
+                    },
+                    "uuid": "bbfbe1dd-71ba-4273-a26d-18db3ffa017c"
+                },
+                {
+                    "description": "Конт. пл. 2 [LED_CHG] от HL2 на F.Cu",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 22.6125
+                    },
+                    "uuid": "8a5c0b71-43f5-40de-ad7b-cf55bd92f3e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Конт. пл. 2 [LED_PG] от HL1 на F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 22.6125
+                    },
+                    "uuid": "125bb61b-dc34-4e05-8eb1-ffb1e32d4b32"
+                },
+                {
+                    "description": "Конт. пл. 1 [LED_PG] от R5 на F.Cu",
+                    "pos": {
+                        "x": 25.5,
+                        "y": 23.375
+                    },
+                    "uuid": "ec1741cd-9fb9-408c-bc43-7a135c9f3812"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

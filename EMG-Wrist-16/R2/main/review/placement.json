@@ -1,0 +1,3204 @@
+{
+ "size_mm": [
+  54.05,
+  38.05
+ ],
+ "origin_mm": [
+  -0.03,
+  -0.03
+ ],
+ "copper_layers": 6,
+ "footprints": [
+  {
+   "ref": "C101",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    17.525
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C102",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    16.455
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C103",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    16.99
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C105",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    15.385
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C106",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    14.315
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C107",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    14.85
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C109",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    13.245
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C110",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    12.175
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C111",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    12.71
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C113",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    11.105
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C114",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    10.035
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C115",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    10.57
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C117",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    8.965
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C118",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    7.895
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C119",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    8.43
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C121",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    6.825
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C122",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    5.755
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C123",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    6.29
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C125",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    4.685
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C126",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    3.615
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C127",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    4.15
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C129",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    2.545
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C130",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    1.475
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C131",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    2.01
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C141",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    14.89,
+    17.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C142",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    16.06,
+    17.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C143",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    22.17,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C144",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    18.79,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C145",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    12.81,
+    17.69
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C146",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    16.55,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C147",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    17.65,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C148",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    25.61,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C149",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    24.3,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C150",
+   "value": "22u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    19.47,
+    17.52
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C151",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    17.19,
+    17.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C152",
+   "value": "100u",
+   "fpid": "Capacitor_SMD:C_1206_3216Metric",
+   "at": [
+    24.61,
+    17.57
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C153",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    28.12,
+    14.75
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C154",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    19.92,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C155",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    21.1,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C156",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    21.76,
+    17.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C180",
+   "value": "10n",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    14.56,
+    1.77
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C201",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    36.525
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C202",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    35.455
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C203",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    35.99
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C205",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    34.385
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C206",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    33.315
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C207",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    33.85
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C209",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    32.245
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C210",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    31.175
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C211",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    31.71
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C213",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    30.105
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C214",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    29.035
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C215",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    29.57
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C217",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    27.965
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C218",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    26.895
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C219",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    27.43
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C221",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    25.825
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C222",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    24.755
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C223",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    25.29
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C225",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    23.685
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C226",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    22.615
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C227",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    23.15
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C229",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    21.545
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C230",
+   "value": "220p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    8.52,
+    20.475
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C231",
+   "value": "2.2n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    10.58,
+    21.01
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C241",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    14.89,
+    36.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C242",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    16.06,
+    36.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C243",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    22.17,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C244",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    18.79,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C245",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    12.81,
+    36.69
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C246",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    16.55,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C247",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    17.65,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C248",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    25.61,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C249",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    24.3,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C250",
+   "value": "22u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    19.47,
+    36.52
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C251",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    17.19,
+    36.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C252",
+   "value": "100u",
+   "fpid": "Capacitor_SMD:C_1206_3216Metric",
+   "at": [
+    24.61,
+    36.57
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C253",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    28.12,
+    36.32
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C254",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    19.92,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C255",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    21.1,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C256",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    21.76,
+    36.32
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C501",
+   "value": "22u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    33.73,
+    35.89
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C503",
+   "value": "22u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    34.31,
+    30.77
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C504",
+   "value": "470p",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    30.23,
+    34.15
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C505",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    27.99,
+    34.11
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C506",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    38.52,
+    3.96
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C507",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    36.3,
+    3.83
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C508",
+   "value": "4.7u",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    30.51,
+    1.45
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C509",
+   "value": "22u",
+   "fpid": "Capacitor_SMD:C_0805_2012Metric",
+   "at": [
+    27.58,
+    4.33
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C510",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    27.46,
+    1.3
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C511",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    47.71,
+    31.51
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C512",
+   "value": "1u",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    41.86,
+    31.65
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C513",
+   "value": "10u",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    44.1,
+    34.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C514",
+   "value": "1n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    38.68,
+    8.06
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C515",
+   "value": "1n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    40.9,
+    9.22
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C601",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    32.36,
+    21.23
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C602",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    39.27,
+    27.87
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C603",
+   "value": "4.7u",
+   "fpid": "Capacitor_SMD:C_0603_1608Metric",
+   "at": [
+    39.27,
+    29.24
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C604",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    42.8,
+    8.05
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C605",
+   "value": "100n",
+   "fpid": "Capacitor_SMD:C_0402_1005Metric",
+   "at": [
+    46.94,
+    6.42
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D1",
+   "value": "B5819W",
+   "fpid": "Diode_SMD:D_SOD-123",
+   "at": [
+    27.76,
+    29.67
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D101",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    15.92
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D102",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    11.64
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D103",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    7.36
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D104",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    3.08
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D105",
+   "value": "PESD5V0S1UL",
+   "fpid": "Diode_SMD:D_SOD-882",
+   "at": [
+    3.65,
+    19.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D201",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    34.92
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D202",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    30.64
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D203",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    26.36
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D204",
+   "value": "TPD4E05U06",
+   "fpid": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+   "at": [
+    3.98,
+    22.08
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FB1",
+   "value": "220R@100MHz",
+   "fpid": "Inductor_SMD:L_0805_2012Metric",
+   "at": [
+    34.49,
+    33.6
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID1",
+   "value": "FID",
+   "fpid": "Fiducial:Fiducial_1mm_Mask2mm",
+   "at": [
+    13.86,
+    19.71
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID2",
+   "value": "FID",
+   "fpid": "Fiducial:Fiducial_1mm_Mask2mm",
+   "at": [
+    47.57,
+    1.6
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID3",
+   "value": "FID",
+   "fpid": "Fiducial:Fiducial_1mm_Mask2mm",
+   "at": [
+    47.43,
+    28.7
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J1",
+   "value": "CH01-08",
+   "fpid": "Wrist:Wire_16x1_07",
+   "at": [
+    1.5,
+    9.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J2",
+   "value": "CH09-16",
+   "fpid": "Wrist:Wire_16x1_07",
+   "at": [
+    1.5,
+    28.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J3",
+   "value": "BIAS",
+   "fpid": "Wrist:Wire_BIAS",
+   "at": [
+    1.5,
+    19.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J4",
+   "value": "BAT",
+   "fpid": "Wrist:Wire_BAT_2x3",
+   "at": [
+    36.9,
+    36.2
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J5",
+   "value": "SWD",
+   "fpid": "Wrist:SWD_Pogo_5x1_5",
+   "at": [
+    45.0,
+    36.15
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "L1",
+   "value": "10uH",
+   "fpid": "Wrist:L_TDK_VLS3015ET",
+   "at": [
+    31.09,
+    27.23
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q1",
+   "value": "AO3401A",
+   "fpid": "Package_TO_SOT_SMD:SOT-23",
+   "at": [
+    38.7,
+    32.83
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R101",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    17.525
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R102",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    16.455
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R105",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    15.385
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R106",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    14.315
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R109",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    13.245
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R110",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    12.175
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R113",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    11.105
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R114",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    10.035
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R117",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    8.965
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R118",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    7.895
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R121",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    6.825
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R122",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    5.755
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R125",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    4.685
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R126",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    3.615
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R129",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    2.545
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R130",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    1.475
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R163",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.12,
+    19.0
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R166",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    27.47,
+    7.49
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R167",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.57,
+    7.49
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R168",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    29.67,
+    7.49
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R169",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    30.77,
+    7.49
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R170",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    23.2,
+    1.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R180",
+   "value": "392k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    12.06,
+    0.91
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R181",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.82,
+    7.49
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R182",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.16,
+    19.57
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R183",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.16,
+    17.08
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R185",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.16,
+    18.31
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R186",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.16,
+    20.8
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R201",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    36.525
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R202",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    35.455
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R205",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    34.385
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R206",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    33.315
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R209",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    32.245
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R210",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    31.175
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R213",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    30.105
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R214",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    29.035
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R217",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    27.965
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R218",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    26.895
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R221",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    25.825
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R222",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    24.755
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R225",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    23.685
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R226",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    22.615
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R229",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    21.545
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R230",
+   "value": "4.99k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    6.2,
+    20.475
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R266",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.82,
+    23.97
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R267",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    30.72,
+    23.97
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R268",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    29.62,
+    23.97
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R269",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    28.52,
+    23.97
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R270",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    23.2,
+    20.68
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R281",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    27.47,
+    23.97
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R501",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    30.34,
+    35.33
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R502",
+   "value": "24k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    30.34,
+    36.51
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R503",
+   "value": "1R",
+   "fpid": "Resistor_SMD:R_0603_1608Metric",
+   "at": [
+    36.86,
+    1.28
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R504",
+   "value": "49.9k",
+   "fpid": "Resistor_SMD:R_0603_1608Metric",
+   "at": [
+    33.66,
+    1.45
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R508",
+   "value": "120k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.47,
+    6.78
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R509",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    38.68,
+    6.78
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R510",
+   "value": "1M",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    40.9,
+    6.78
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R511",
+   "value": "1M",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    40.9,
+    8.04
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R601",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    14.63
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R602",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    24.32
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R604",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    15.83
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R605",
+   "value": "33R",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    25.52
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R609",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.0,
+    11.68
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R610",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.0,
+    12.88
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R613",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.0,
+    14.08
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R614",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.0,
+    15.28
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R615",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    31.0,
+    16.48
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R616",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    17.68
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R617",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    18.88
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R618",
+   "value": "100k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    36.03,
+    20.08
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R619",
+   "value": "4.7k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    46.92,
+    3.8
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R620",
+   "value": "4.7k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    45.46,
+    2.78
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R625",
+   "value": "10k",
+   "fpid": "Resistor_SMD:R_0402_1005Metric",
+   "at": [
+    33.44,
+    18.23
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP301",
+   "value": "DVDD",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    44.4,
+    28.08
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP302",
+   "value": "AVDD",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    35.62,
+    12.26
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP303",
+   "value": "GND",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    35.46,
+    9.87
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP304",
+   "value": "DRDY1",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    32.97,
+    13.07
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP305",
+   "value": "DRDY2",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    33.91,
+    23.96
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP306",
+   "value": "CLK1",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    32.57,
+    9.76
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP307",
+   "value": "CLK2",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    30.12,
+    21.66
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP308",
+   "value": "BAT_SAFE",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    35.64,
+    27.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP309",
+   "value": "BOOST",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    40.28,
+    1.4
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TP310",
+   "value": "GND",
+   "fpid": "TestPoint:TestPoint_Pad_D1.0mm",
+   "at": [
+    33.13,
+    15.38
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U1",
+   "value": "ADS1299IPAGR",
+   "fpid": "Package_QFP:TQFP-64_10x10mm_P0.5mm",
+   "at": [
+    19.8,
+    9.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U2",
+   "value": "ADS1299IPAGR",
+   "fpid": "Package_QFP:TQFP-64_10x10mm_P0.5mm",
+   "at": [
+    19.8,
+    28.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U5",
+   "value": "TPS61041DBVR",
+   "fpid": "Package_TO_SOT_SMD:SOT-23-5",
+   "at": [
+    31.1,
+    31.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U6",
+   "value": "LT3042EMSE",
+   "fpid": "Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm",
+   "at": [
+    31.95,
+    4.12
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U7",
+   "value": "TPS7A2028PDBVR",
+   "fpid": "Package_TO_SOT_SMD:SOT-23-5",
+   "at": [
+    44.65,
+    31.29
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U8",
+   "value": "LSM6DSOTR",
+   "fpid": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+   "at": [
+    44.3,
+    5.75
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U9",
+   "value": "BT40",
+   "fpid": "Wrist:Fanstel_BT40_16x14mm",
+   "at": [
+    46.0,
+    19.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Y1",
+   "value": "2.048MHz",
+   "fpid": "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm",
+   "at": [
+    30.95,
+    19.0
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  }
+ ],
+ "zones": [
+  {
+   "net": "",
+   "layers": [
+    "F.Cu",
+    "B.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "In3.Cu",
+    "In4.Cu"
+   ],
+   "priority": 0
+  }
+ ],
+ "nets": [
+  {
+   "net": "A1_BIASOUT",
+   "pads": 4,
+   "ratsnest_mm": 23.97
+  },
+  {
+   "net": "A1_CLKSEL",
+   "pads": 2,
+   "ratsnest_mm": 2.01
+  },
+  {
+   "net": "A1_GPIO1",
+   "pads": 2,
+   "ratsnest_mm": 2.14
+  },
+  {
+   "net": "A1_GPIO2",
+   "pads": 2,
+   "ratsnest_mm": 3.12
+  },
+  {
+   "net": "A1_GPIO3",
+   "pads": 2,
+   "ratsnest_mm": 4.27
+  },
+  {
+   "net": "A1_GPIO4",
+   "pads": 2,
+   "ratsnest_mm": 5.45
+  },
+  {
+   "net": "A1_IN1N",
+   "pads": 4,
+   "ratsnest_mm": 9.05
+  },
+  {
+   "net": "A1_IN1P",
+   "pads": 4,
+   "ratsnest_mm": 9.39
+  },
+  {
+   "net": "A1_IN2N",
+   "pads": 4,
+   "ratsnest_mm": 8.29
+  },
+  {
+   "net": "A1_IN2P",
+   "pads": 4,
+   "ratsnest_mm": 8.58
+  },
+  {
+   "net": "A1_IN3N",
+   "pads": 4,
+   "ratsnest_mm": 7.72
+  },
+  {
+   "net": "A1_IN3P",
+   "pads": 4,
+   "ratsnest_mm": 7.92
+  },
+  {
+   "net": "A1_IN4N",
+   "pads": 4,
+   "ratsnest_mm": 7.44
+  },
+  {
+   "net": "A1_IN4P",
+   "pads": 4,
+   "ratsnest_mm": 7.52
+  },
+  {
+   "net": "A1_IN5N",
+   "pads": 4,
+   "ratsnest_mm": 7.52
+  },
+  {
+   "net": "A1_IN5P",
+   "pads": 4,
+   "ratsnest_mm": 7.44
+  },
+  {
+   "net": "A1_IN6N",
+   "pads": 4,
+   "ratsnest_mm": 7.92
+  },
+  {
+   "net": "A1_IN6P",
+   "pads": 4,
+   "ratsnest_mm": 7.72
+  },
+  {
+   "net": "A1_IN7N",
+   "pads": 4,
+   "ratsnest_mm": 8.58
+  },
+  {
+   "net": "A1_IN7P",
+   "pads": 4,
+   "ratsnest_mm": 8.29
+  },
+  {
+   "net": "A1_IN8N",
+   "pads": 4,
+   "ratsnest_mm": 9.39
+  },
+  {
+   "net": "A1_IN8P",
+   "pads": 4,
+   "ratsnest_mm": 9.05
+  },
+  {
+   "net": "A1_J1N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J1P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J2N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J2P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J3N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J3P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J4N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J4P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J5N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J5P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J6N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J6P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J7N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_J7P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J8N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A1_J8P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A1_VCAP1",
+   "pads": 2,
+   "ratsnest_mm": 2.88
+  },
+  {
+   "net": "A1_VCAP2",
+   "pads": 2,
+   "ratsnest_mm": 5.11
+  },
+  {
+   "net": "A1_VCAP3",
+   "pads": 3,
+   "ratsnest_mm": 2.95
+  },
+  {
+   "net": "A1_VCAP4",
+   "pads": 2,
+   "ratsnest_mm": 2.07
+  },
+  {
+   "net": "A1_VREFP",
+   "pads": 3,
+   "ratsnest_mm": 4.07
+  },
+  {
+   "net": "A2_CLKSEL",
+   "pads": 2,
+   "ratsnest_mm": 2.01
+  },
+  {
+   "net": "A2_GPIO1",
+   "pads": 2,
+   "ratsnest_mm": 7.15
+  },
+  {
+   "net": "A2_GPIO2",
+   "pads": 2,
+   "ratsnest_mm": 5.73
+  },
+  {
+   "net": "A2_GPIO3",
+   "pads": 2,
+   "ratsnest_mm": 4.52
+  },
+  {
+   "net": "A2_GPIO4",
+   "pads": 2,
+   "ratsnest_mm": 3.31
+  },
+  {
+   "net": "A2_IN1N",
+   "pads": 4,
+   "ratsnest_mm": 9.05
+  },
+  {
+   "net": "A2_IN1P",
+   "pads": 4,
+   "ratsnest_mm": 9.39
+  },
+  {
+   "net": "A2_IN2N",
+   "pads": 4,
+   "ratsnest_mm": 8.29
+  },
+  {
+   "net": "A2_IN2P",
+   "pads": 4,
+   "ratsnest_mm": 8.58
+  },
+  {
+   "net": "A2_IN3N",
+   "pads": 4,
+   "ratsnest_mm": 7.72
+  },
+  {
+   "net": "A2_IN3P",
+   "pads": 4,
+   "ratsnest_mm": 7.92
+  },
+  {
+   "net": "A2_IN4N",
+   "pads": 4,
+   "ratsnest_mm": 7.44
+  },
+  {
+   "net": "A2_IN4P",
+   "pads": 4,
+   "ratsnest_mm": 7.52
+  },
+  {
+   "net": "A2_IN5N",
+   "pads": 4,
+   "ratsnest_mm": 7.52
+  },
+  {
+   "net": "A2_IN5P",
+   "pads": 4,
+   "ratsnest_mm": 7.44
+  },
+  {
+   "net": "A2_IN6N",
+   "pads": 4,
+   "ratsnest_mm": 7.92
+  },
+  {
+   "net": "A2_IN6P",
+   "pads": 4,
+   "ratsnest_mm": 7.72
+  },
+  {
+   "net": "A2_IN7N",
+   "pads": 4,
+   "ratsnest_mm": 8.58
+  },
+  {
+   "net": "A2_IN7P",
+   "pads": 4,
+   "ratsnest_mm": 8.29
+  },
+  {
+   "net": "A2_IN8N",
+   "pads": 4,
+   "ratsnest_mm": 9.39
+  },
+  {
+   "net": "A2_IN8P",
+   "pads": 4,
+   "ratsnest_mm": 9.05
+  },
+  {
+   "net": "A2_J1N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J1P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J2N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J2P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J3N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J3P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J4N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J4P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J5N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J5P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J6N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J6P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J7N",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_J7P",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J8N",
+   "pads": 4,
+   "ratsnest_mm": 4.41
+  },
+  {
+   "net": "A2_J8P",
+   "pads": 4,
+   "ratsnest_mm": 4.19
+  },
+  {
+   "net": "A2_VCAP1",
+   "pads": 2,
+   "ratsnest_mm": 2.88
+  },
+  {
+   "net": "A2_VCAP2",
+   "pads": 2,
+   "ratsnest_mm": 5.53
+  },
+  {
+   "net": "A2_VCAP3",
+   "pads": 3,
+   "ratsnest_mm": 2.95
+  },
+  {
+   "net": "A2_VCAP4",
+   "pads": 2,
+   "ratsnest_mm": 2.07
+  },
+  {
+   "net": "A2_VREFP",
+   "pads": 3,
+   "ratsnest_mm": 4.07
+  },
+  {
+   "net": "AVDD",
+   "pads": 32,
+   "ratsnest_mm": 78.82
+  },
+  {
+   "net": "AVDD_MON",
+   "pads": 4,
+   "ratsnest_mm": 7.48
+  },
+  {
+   "net": "BAT_BST",
+   "pads": 5,
+   "ratsnest_mm": 8.84
+  },
+  {
+   "net": "BAT_SAFE",
+   "pads": 8,
+   "ratsnest_mm": 45.29
+  },
+  {
+   "net": "BIASINV",
+   "pads": 3,
+   "ratsnest_mm": 5.93
+  },
+  {
+   "net": "BIAS_PAD",
+   "pads": 3,
+   "ratsnest_mm": 4.11
+  },
+  {
+   "net": "BOOST",
+   "pads": 7,
+   "ratsnest_mm": 39.65
+  },
+  {
+   "net": "CLK1",
+   "pads": 4,
+   "ratsnest_mm": 15.51
+  },
+  {
+   "net": "CLK2",
+   "pads": 4,
+   "ratsnest_mm": 13.06
+  },
+  {
+   "net": "CLK_EN",
+   "pads": 3,
+   "ratsnest_mm": 8.64
+  },
+  {
+   "net": "CS1",
+   "pads": 3,
+   "ratsnest_mm": 11.75
+  },
+  {
+   "net": "CS1_M",
+   "pads": 2,
+   "ratsnest_mm": 2.33
+  },
+  {
+   "net": "CS2",
+   "pads": 3,
+   "ratsnest_mm": 24.33
+  },
+  {
+   "net": "CS2_M",
+   "pads": 2,
+   "ratsnest_mm": 5.88
+  },
+  {
+   "net": "DRDY1",
+   "pads": 3,
+   "ratsnest_mm": 11.79
+  },
+  {
+   "net": "DRDY1_M",
+   "pads": 2,
+   "ratsnest_mm": 12.01
+  },
+  {
+   "net": "DRDY2",
+   "pads": 3,
+   "ratsnest_mm": 8.61
+  },
+  {
+   "net": "DRDY2_M",
+   "pads": 2,
+   "ratsnest_mm": 16.23
+  },
+  {
+   "net": "DVDD",
+   "pads": 28,
+   "ratsnest_mm": 88.19
+  },
+  {
+   "net": "FB_BST",
+   "pads": 4,
+   "ratsnest_mm": 4.69
+  },
+  {
+   "net": "GND",
+   "pads": 171,
+   "ratsnest_mm": 322.37
+  },
+  {
+   "net": "IMU_INT",
+   "pads": 2,
+   "ratsnest_mm": 8.96
+  },
+  {
+   "net": "MCU_RESET_N",
+   "pads": 2,
+   "ratsnest_mm": 10.33
+  },
+  {
+   "net": "MISO",
+   "pads": 4,
+   "ratsnest_mm": 32.11
+  },
+  {
+   "net": "MOSI",
+   "pads": 4,
+   "ratsnest_mm": 29.72
+  },
+  {
+   "net": "MOSI_M",
+   "pads": 2,
+   "ratsnest_mm": 5.05
+  },
+  {
+   "net": "OSC",
+   "pads": 3,
+   "ratsnest_mm": 2.6
+  },
+  {
+   "net": "PWDN_N",
+   "pads": 4,
+   "ratsnest_mm": 31.1
+  },
+  {
+   "net": "RESET_N",
+   "pads": 4,
+   "ratsnest_mm": 31.23
+  },
+  {
+   "net": "SCK",
+   "pads": 4,
+   "ratsnest_mm": 29.19
+  },
+  {
+   "net": "SCK_M",
+   "pads": 2,
+   "ratsnest_mm": 6.23
+  },
+  {
+   "net": "SCL",
+   "pads": 3,
+   "ratsnest_mm": 9.23
+  },
+  {
+   "net": "SDA",
+   "pads": 3,
+   "ratsnest_mm": 10.86
+  },
+  {
+   "net": "SET_A",
+   "pads": 3,
+   "ratsnest_mm": 5.83
+  },
+  {
+   "net": "START",
+   "pads": 4,
+   "ratsnest_mm": 32.82
+  },
+  {
+   "net": "SWCLK",
+   "pads": 2,
+   "ratsnest_mm": 10.39
+  },
+  {
+   "net": "SWDIO",
+   "pads": 2,
+   "ratsnest_mm": 10.31
+  },
+  {
+   "net": "SW_BST",
+   "pads": 3,
+   "ratsnest_mm": 5.28
+  },
+  {
+   "net": "VBAT",
+   "pads": 2,
+   "ratsnest_mm": 4.34
+  },
+  {
+   "net": "VBAT_ADC",
+   "pads": 4,
+   "ratsnest_mm": 6.21
+  },
+  {
+   "net": "VIN_A",
+   "pads": 6,
+   "ratsnest_mm": 9.56
+  }
+ ],
+ "ratsnest_total_mm": 1203.9
+}

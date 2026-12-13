@@ -1,0 +1,4 @@
+# Preserve original line endings for byte-verified engineering releases.
+R7/** -text
+EMG-Wrist-16/** -text
+downloads/** -text

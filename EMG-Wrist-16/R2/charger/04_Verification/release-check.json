@@ -1,0 +1,45 @@
+{
+  "status": "routed prototype, panel required for automated placement",
+  "sha256": {
+    "МГТУ.758752.374.kicad_pcb": "1f0566f86b97dbc6fa3bf8a8d2b493a61233daae66129920ab50be2c47be5f31",
+    "МГТУ.758752.374.kicad_sch": "3fd9a9a57d725cc6d2fc72aa63a437a025c98fafdd218ad19f3d30f4bdfeb2e4",
+    "BOM.csv": "b369c1cab312bd97adc39d3d596cba04fd5bd85b30408578db079b08d963b6dd"
+  },
+  "part_count": 26,
+  "fiducials": 3,
+  "nets_verified": 17,
+  "named_pads": 70,
+  "erc_violations": 0,
+  "drc_violations": 0,
+  "netlist_mismatches": 0,
+  "unconnected_items": 0,
+  "ratsnest_mm_excluding_GND": [
+    145.4,
+    145.4
+  ],
+  "I_fast_mA_min_typ_max": [
+    26.733,
+    30.0,
+    33.333
+  ],
+  "I_pre_typ_mA": 6,
+  "I_term_typ_mA": 3,
+  "pack_spec_term_mA": 1.5,
+  "pack_spec_cv_V": 4.2,
+  "VSET_kOhm": 36.0,
+  "V_CV_at_25C": [
+    4.0795,
+    4.1,
+    4.1205
+  ],
+  "V_CV_full_range": [
+    4.0672,
+    4.1,
+    4.1328
+  ],
+  "t_CC_ideal_h": 5,
+  "active_traces": 114,
+  "switch_Vgate_at_5V": 4.8958,
+  "gate_discharge_RC_ms_nominal": 225.6,
+  "cpl_count": 23
+}

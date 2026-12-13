@@ -1,0 +1,50 @@
+{
+  "pod": {
+    "triangles": 13016,
+    "incorrect_edges": 0,
+    "mesh_volume_mm3": 748.7479,
+    "cad_volume_mm3": 748.7072,
+    "nominal_size_mm": [
+      10.9,
+      5.95,
+      29.5
+    ],
+    "smallest_triangle_mm2": 1.788e-05
+  },
+  "pod_B": {
+    "triangles": 3352,
+    "incorrect_edges": 0,
+    "mesh_volume_mm3": 601.5749,
+    "cad_volume_mm3": 601.5235,
+    "nominal_size_mm": [
+      10.9,
+      5.95,
+      29.5
+    ],
+    "smallest_triangle_mm2": 7.74e-06
+  },
+  "cradle": {
+    "triangles": 13312,
+    "incorrect_edges": 0,
+    "mesh_volume_mm3": 5062.5339,
+    "cad_volume_mm3": 5062.9976,
+    "nominal_size_mm": [
+      44.0,
+      14.35,
+      34.0
+    ],
+    "smallest_triangle_mm2": 1.514e-05
+  },
+  "lid": {
+    "triangles": 11148,
+    "incorrect_edges": 0,
+    "mesh_volume_mm3": 3220.7939,
+    "cad_volume_mm3": 3220.9646,
+    "nominal_size_mm": [
+      44.0,
+      4.6,
+      34.0
+    ],
+    "smallest_triangle_mm2": 2.182e-05
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "board": "МГТУ.758752.365.kicad_pcb",
+  "sha256": "ad6cb1a7fcc58fb6b4c544ab1c398bfaf2a14a5f90bb83ed1cfa38c82aba4bd6",
+  "DRC": "clean",
+  "outline_mm": [
+    82.0,
+    30.0
+  ],
+  "radius_mm": 1,
+  "numbered_pads": 75,
+  "verified_nets": 35,
+  "PTH": 75,
+  "NPTH": 4,
+  "min_width_mm": 0.25,
+  "min_clearance_mm": 0.295,
+  "min_copper_edge_mm": 4.75,
+  "min_mask_web_mm": 0.79,
+  "pair_lengths_mm": [
+    14.0,
+    14.016051
+  ]
+}
