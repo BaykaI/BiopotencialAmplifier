@@ -1,0 +1,56 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T13:15:51",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/5589604a-7eea-5d05-b092-83294a66e415",
+            "violations": []
+        },
+        {
+            "path": "/2   Каналы 01–08/",
+            "uuid_path": "/5589604a-7eea-5d05-b092-83294a66e415/33219451-155e-57c5-9ae5-4d059b5d3ebd",
+            "violations": []
+        },
+        {
+            "path": "/3   Каналы 09–16/",
+            "uuid_path": "/5589604a-7eea-5d05-b092-83294a66e415/2699d46c-dea5-5c87-8160-e401fe16a1ad",
+            "violations": []
+        },
+        {
+            "path": "/4   Интерфейсы и радио/",
+            "uuid_path": "/5589604a-7eea-5d05-b092-83294a66e415/c3a7f394-1c76-57ce-9fd7-6012c85afa33",
+            "violations": []
+        },
+        {
+            "path": "/5   Питание/",
+            "uuid_path": "/5589604a-7eea-5d05-b092-83294a66e415/cf68c61d-b5d2-5cd8-9496-927e8f8960be",
+            "violations": []
+        }
+    ],
+    "source": "Wrist_EMG16_R3.kicad_sch"
+}

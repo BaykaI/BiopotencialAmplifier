@@ -1,0 +1,31 @@
+﻿Ref;Qty;Value;Manufacturer;Part;Package;Comment;Source
+U1;1;BQ25170DSGR;Texas Instruments;BQ25170DSGR;WSON-8 DSG0008A 2 × 2 шаг 0,50;Площадка 9 припаяна к GND;https://www.ti.com/lit/ds/symlink/bq25170.pdf
+J1;1;USB4125-GF-A-0190;GCT;USB4125-GF-A-0190;USB-C 6P;Вариант с длинными лапками 1,90 мм;https://gct.co/files/drawings/usb4125.pdf
+J2;1;JST-PH / 3814;Adafruit;3814;Выносной хвост PH 2,00 мм;Обрезать по месту, проверить полярность и закрепить изоляцию в корпусе;https://www.adafruit.com/product/3814
+J3;1;To J4;Жгут;Два гибких провода 28 AWG;Шаг 2,50 мм;Провода 28 AWG припаять к J4 основной платы и закрепить изоляцию. Контакт 1 — плюс, 2 — GND на обоих концах;
+Q1 Q2;2;AO3401A;Alpha & Omega Semiconductor;AO3401A;SOT-23;P-канальные. Общие стоки, 1 G 2 S 3 D;https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf
+Q3 Q4 Q5 Q6;4;2N7002;Nexperia;2N7002;SOT-23;1 G, 2 S, 3 D. Q3 — разряд OUT, Q4 — разрешение, Q5 — запрет от USB, Q6 — разрешение TS;https://assets.nexperia.com/documents/data-sheet/2N7002.pdf
+R7 R9;2;1k00;Yageo;RC0603FR-071KL;0603;1,00 кОм ±1 %. Последовательно с затворами и цепью разряда;
+R8 R10 R11;3;47k0;Yageo;RC0603FR-0747KL;0603;47,0 кОм ±1%. Подтяжка GATE к BAT+, USB_OFF к GND и ограничение тока UV_OK;
+TH1;1;103AT-2;SEMITEC;103AT-2;Выносной NTC;Тепловой контакт с пакетом. Изолированная пара 30 AWG для удлинения по месту, термоусадка и электроизолирующая теплопроводная прокладка по модели. См. harness.csv;https://www.semitec-global.com/products/thermistor_at/
+F1;1;250mA;Littelfuse;0467.250NRHF;0603;Быстродействующий одноразовый предохранитель 32 В;https://www.littelfuse.com/assetdocs/fuse-467-datasheet?assetguid=4a59f034-1cca-460e-a5ba-e1e66247c76d
+D1 D2 D4;3;ESD5Z5.0T1G;onsemi;ESD5Z5.0T1G;SOD-523;D1, D2 на CC1/2, D4 после R7 в цепи USB_OFF. Катоды на сигнальных линиях;https://www.onsemi.com/download/data-sheet/pdf/esd5z2.5t1-d.pdf
+D3;1;SMF6.0A;Littelfuse;SMF6.0A;SOD-123FL;Площадки 1,30 × 1,40 мм, просвет 1,60 мм. Катод к VIN, анод к GND;https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7eb8a5b6-bdd0-4561-8f19-0c3cc6f9b2af
+R1 R2;2;5k10;Yageo;RC0603FR-075K1L;0603;5,10 кОм ±1 % независимые Rd;https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019_0.pdf
+R3 R5 R6;3;10k0;Yageo;RC0603FR-0710KL;0603;10,0 кОм ±1 %. R3 задаёт ток, R5 и R6 задают ток светодиодов;https://www.ti.com/lit/ds/symlink/bq25170.pdf
+R4;1;36k0;Yageo;RC0603FR-0736KL;0603;36,0 кОм ±1 %, ТКС не более 100 ppm/K. Задаёт 4,10 В;https://www.ti.com/lit/ds/symlink/bq25170.pdf
+C1 C2;2;4u7/16V;Murata;GRM21BR71C475KA73L;0805;4,7 мкФ X7R ±10 %. Подтвердить эффективную ёмкость от 1 мкФ при рабочем смещении;https://www.ti.com/lit/ds/symlink/bq25170.pdf
+C3;1;47p/50V;Murata;GRM1885C1H470JA01D;0603;47 пФ C0G ±5 %. Опытное значение на ISET для проверки устойчивости;https://www.ti.com/lit/ds/symlink/bq25170.pdf
+HL1;1;Green;Kingbright;APT2012LZGCK;0805;Зелёный PWR. Проверить видимость при токе менее 0,2 мА;https://www.kingbrightusa.com/category.asp?catalog_name=LED&category_name=KCLow+Current-2.0X1.2MM+%280805%29
+HL2;1;Amber;Kingbright;APT2012LSYCK/J3-PRV;0805;Жёлтый 590 нм CHG. Проверить видимость при токе менее 0,25 мА;https://www.kingbrightusa.com/category.asp?catalog_name=LED&category_name=KCLow+Current-2.0X1.2MM+%280805%29
+U2;1;TLV3012BIDBVR;Texas Instruments;TLV3012BIDBVR;SOT-23-6, DBV;Рабочая отсечка по разряду. Только версия B;https://www.ti.com/lit/ds/symlink/tlv3012.pdf
+U3;1;TLV7042DDFR;Texas Instruments;TLV7042DDFR;SOT-23-8, DDF;Оконный компаратор, два выхода с открытым стоком;https://www.ti.com/lit/ds/symlink/tlv7042.pdf
+R12;1;330k;Yageo;RC0603FR-07330KL;0603;Плечо BAT+ ±1%;
+R13;1;182k;Yageo;RC0603FR-07182KL;0603;Плечо GND ±1%;
+R14;1;2M70;Yageo;RC0603FR-072M7L;0603;Положительная обратная связь UV_OK ±1%;
+R15 R16 R20;3;10k0;Yageo;RC0402FR-0710KL;0402;Делители NTC и COLD. Разрешение TS при T_OK ±1%;
+R17;1;8k25;Yageo;RC0402FR-078K25L;0402;Окно COLD—HOT ±1%;
+R18;1;11k8;Yageo;RC0402FR-0711K8L;0402;Нижнее плечо HOT ±1%;
+R19;1;47k0;Yageo;RC0402FR-0747KL;0402;Подтяжка T_OK, с C6 задерживает включение ±1%;
+R21;1;1k00;Yageo;RC0402FR-071KL;0402;Ограничение тока VTHERM, с C5 образует фильтр ±1%;
+C4 C5 C6;3;100n;Samsung;CL05B104KO5NNNC;0402;100 нФ X7R 16 В. C4 и C5 развязка, C6 — задержка T_OK;https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do

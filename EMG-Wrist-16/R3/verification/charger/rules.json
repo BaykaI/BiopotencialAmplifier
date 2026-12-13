@@ -1,0 +1,72 @@
+{
+  "ground_nets": [
+    "GND"
+  ],
+  "power_nets": [
+    "VBUS",
+    "VIN",
+    "BAT+",
+    "OUT",
+    "VTHERM"
+  ],
+  "decap_mm": 3,
+  "crystals": {},
+  "fixed": {
+    "J1": {
+      "at": [
+        8,
+        22.6
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu",
+      "max_height_mm": 4.25
+    },
+    "J2": {
+      "at": [
+        27,
+        19.5
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "J3": {
+      "at": [
+        31,
+        5.5
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "HL1": {
+      "at": [
+        23.5,
+        23.55
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu",
+      "max_height_mm": 0.95
+    },
+    "HL2": {
+      "at": [
+        29,
+        23.55
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu",
+      "max_height_mm": 0.95
+    },
+    "TH1": {
+      "at": [
+        16,
+        21.5
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    }
+  },
+  "heights_mm": {
+    "J1": 3.16,
+    "HL1": 0.75,
+    "HL2": 0.75
+  }
+}

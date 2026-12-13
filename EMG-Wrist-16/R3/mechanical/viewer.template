@@ -1,0 +1,134 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ЭМГ-браслет · 16 каналов</title><style>*{box-sizing:border-box}body{--font-size-base:14px;--foreground:#23323b;--muted-foreground:#52616a;margin:0;background:#f3f4f1;color:#23323b;font:15px system-ui, sans-serif}main{max-width:950px;margin:3vw auto;padding:24px}h1{font-size:clamp(24px,4vw,36px);font-weight:550;letter-spacing:-.04em;margin:0}header p{margin:6px 0;color:#59646b}button{background:transparent;border:1px solid #bec5c4;color:inherit;padding:9px 14px;border-radius:20px;cursor:pointer;font:inherit}.btn-primary{background:#243c43;color:white;border-color:#243c43}.caption{font-size:14px}.controls{border-top:1px solid #ccd1d0;padding-top:12px}</style><main><header><h1>ЭМГ-браслет</h1><p>R3 · 16 каналов ЭМГ и зарядка USB-C</p></header><div id="wrist-r3-view">
+  <style>
+    #wrist-r3-view{color:var(--foreground)}
+    #wrist-r3-view .stage{position:relative;background:radial-gradient(ellipse at 50% 86%,color-mix(in srgb,var(--foreground) 10%,transparent),transparent 38%);overflow:hidden}
+    #wrist-r3-view canvas{display:block;width:100%;height:auto;aspect-ratio:1.55;touch-action:none;cursor:grab}
+    #wrist-r3-view canvas:active{cursor:grabbing}
+    #wrist-r3-view .controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:calc(var(--font-size-base)*.6);margin:calc(var(--font-size-base)*.5) 0}
+    #wrist-r3-view .views{display:flex;flex-wrap:wrap;gap:calc(var(--font-size-base)*.4)}
+    #wrist-r3-view .caption{color:var(--muted-foreground)}
+    @media(max-width:500px){#wrist-r3-view canvas{aspect-ratio:1.2}}
+  </style>
+  <div class="stage"><canvas role="img" aria-label="Объёмная модель ЭМГ-браслета с USB-C, вращение перетаскиванием"></canvas></div>
+  <div class="controls">
+    <div class="views viz-row" role="group" aria-label="Вид модели">
+      <button type="button" class="btn" data-mode="0" aria-pressed="false">В сборе</button>
+      <button type="button" class="btn" data-mode="1" aria-pressed="false">Зарядка</button>
+      <button type="button" class="btn btn-primary" data-mode="2" aria-pressed="true">Разнести</button>
+      <button type="button" class="btn" data-mode="3" aria-pressed="false">Плата ЭМГ</button>
+    </div>
+    <div class="views viz-row" role="group" aria-label="Поворот">
+      <button type="button" class="btn btn-ghost" data-turn="-1" aria-label="Повернуть влево">↶</button>
+      <button type="button" class="btn btn-ghost" data-turn="1" aria-label="Повернуть вправо">↷</button>
+    </div>
+  </div>
+  <div aria-live="polite" class="text-small caption"></div>
+  <script type="application/json" id="wrist-r3-data">@@SCENE@@</script>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('wrist-r3-view'),canvas=root.querySelector('canvas'),caption=root.querySelector('.caption');
+const data=JSON.parse(document.getElementById('wrist-r3-data').textContent);
+const dec=(s,T)=>new T(Uint8Array.from(atob(s),x=>x.charCodeAt(0)).buffer);
+const unit=(x,y,z)=>{let l=Math.hypot(x,y,z)||1;return [x/l,y/l,z/l]};
+const indices=s=>{let base=0,n=0,bits=0,a=[];for(const b of dec(s,Uint8Array)){n|=(b&127)<<bits;bits+=7;if(b<128){base+=((n>>>1)^-(n&1));a.push(base);n=bits=0}}return new Uint16Array(a)};
+const meshes={};
+for(const [id,m] of Object.entries(data.meshes)){
+ const p=Array.from(dec(m.v,Int16Array),x=>x*.01),f=indices(m.f),n=new Float32Array(p.length);
+ for(let i=0;i<f.length;i+=3){
+   const a=f[i]*3,b=f[i+1]*3,c=f[i+2]*3, x=p[b]-p[a],y=p[b+1]-p[a+1],z=p[b+2]-p[a+2],u=p[c]-p[a],v=p[c+1]-p[a+1],w=p[c+2]-p[a+2];
+   const normal=unit(y*w-z*v,z*u-x*w,x*v-y*u);
+   for(const j of [a,b,c])for(let k=0;k<3;k++) n[j+k]+=normal[k];
+ }
+ for(let i=0;i<n.length;i+=3)n.set(unit(...n.subarray(i,i+3)),i);
+ const rgb=m.color.match(/[0-9a-f]{2}/gi).map(t=>parseInt(t,16)/255);
+ meshes[id]={p:new Float32Array(p),n,f,rgb};
+}
+let mode=2,yaw=.65,pitch=.60,drag=null,queued=false;
+const captions=['R3 · USB-C в левой стенке · корпус 60,5 × 48,6 × 15,7 мм','Нижний ярус · отсечка питания, контроль температуры, USB-C и аккумулятор 150 мА·ч','Манжета, основание, питание, плата ЭМГ, крышка и винты','54 × 38 мм · два ADS1299, генератор и модуль BT40 с Bluetooth'];
+const settings=[[-1.11,.48],[-.63,1.04],[-.76,.34],[-.15,1.38]];
+function persist(){window.openai?.setWidgetState?.({modelContent:{view:mode},privateContent:{yaw,pitch}})?.catch(()=>{});}
+function modeTo(m,save=true){
+ mode=m;[yaw,pitch]=settings[mode];caption.textContent=captions[mode];
+ root.querySelectorAll('[data-mode]').forEach(b=>{let on=+b.dataset.mode===mode;b.classList.toggle('btn-primary',on);b.setAttribute('aria-pressed',String(on))});
+ request();if(save)persist();
+}
+function restore(s){const m=s?.modelContent?.view;if(!Number.isInteger(m)||m<0||m>3)return;modeTo(m,false);
+ const q=s.privateContent;if(Number.isFinite(q?.yaw)&&Number.isFinite(q?.pitch)){yaw=q.yaw;pitch=q.pitch;}request();}
+const scenes=[0,1,2,3].map(idx=>data.parts.filter(([id,p,r,l,name])=>idx===3?l===3:idx===1?(l===1||l===2):true).map(([id,p,angle,layer])=>{
+ const dy=idx===2?[0,5,21,41,61,75][layer]:0;
+ return [id,[p[0],p[1]+dy,p[2]],angle,layer];
+}));
+function view(){let s=Math.sin(yaw),c=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch);return new Float32Array([c,-sp*s,cp*s,0,cp,sp,-s,-sp*c,cp*c])}
+function fit(C,w,h){
+ let lx=1e6,rx=-1e6,ly=1e6,ry=-1e6;
+ for(const [id,pos,ang] of scenes[mode]){
+  let p=meshes[id].p,r=ang*Math.PI/180,co=Math.cos(r),si=Math.sin(r);
+  for(let i=0;i<p.length;i+=3){
+   let x=p[i]*co-p[i+1]*si+pos[0],y=p[i]*si+p[i+1]*co+pos[1],z=p[i+2]+pos[2];
+   const u=x*C[0]+y*C[3]+z*C[6],v=x*C[1]+y*C[4]+z*C[7];
+   lx=Math.min(lx,u);rx=Math.max(rx,u);ly=Math.min(ly,v);ry=Math.max(ry,v);
+  }
+ }
+ return [.926*Math.min(w/(rx-lx),h/(ry-ly)),(lx+rx)/2,(ly+ry)/2];
+}
+const gl=canvas.getContext('webgl',{alpha:true,antialias:true,preserveDrawingBuffer:true});
+let program,attrs={},uni={};
+if(gl){
+ const vs='attribute vec3 p,n;uniform mat3 cam; uniform vec3 pos;uniform vec2 rot,scale;uniform vec2 center;varying vec3 norm,local;void main(){mat3 r=mat3(rot.x,rot.y,0.,-rot.y,rot.x,0.,0.,0.,1.);local=p;norm=cam*r*n;vec3 v=cam*(r*p+pos);gl_Position=vec4((v.xy-center)*scale,-v.z/150.,1.);}';
+ const fs='precision mediump float;varying vec3 norm,local;uniform vec3 rgb;uniform float kind;void main(){vec3 n=normalize(norm);vec3 l=normalize(vec3(-.52,.67,.67));float key=max(dot(n,l),0.);float fill=max(dot(n,normalize(vec3(.8,.3,-.48))),0.);float a=.65+.50*key+.24*fill;float h=max(dot(n,normalize(l+vec3(0.,0.,1.))),0.);vec3 col=rgb*a; if(kind>1.5){float glint=.32*pow(h,19.)+.19*pow(h,85.);col+=vec3(glint);col*=.9+.15*n.y;}else{col+=vec3(.09*pow(h,25.));} if(kind>.5&&kind<1.5){float t=atan(local.y/28.,local.x/37.);float weave=sin(t*160.+local.z*5.)*sin(t*160.-local.z*5.);col*=1.+.085*weave;}gl_FragColor=vec4(col,1.);}';
+ function shader(type,src){const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh}
+ program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,vs));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(program);
+ if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+ gl.useProgram(program);
+ for(const name of ['p','n']){attrs[name]=gl.getAttribLocation(program,name);gl.enableVertexAttribArray(attrs[name]);}
+ for(const name of ['cam','rot','scale','pos','center','rgb','kind'])uni[name]=gl.getUniformLocation(program,name);
+ function buffer(target,arr){let b=gl.createBuffer();gl.bindBuffer(target,b);gl.bufferData(target,arr,gl.STATIC_DRAW);return b}
+ for(const m of Object.values(meshes)){m.bp=buffer(gl.ARRAY_BUFFER,m.p);m.bn=buffer(gl.ARRAY_BUFFER,m.n);m.bf=buffer(gl.ELEMENT_ARRAY_BUFFER,m.f)}
+ gl.enable(gl.DEPTH_TEST);
+}
+function axes(v,i){return [v[i],v[i+3],v[i+6]]}
+function fallback(w,h,k,C,center){
+ const ctx=canvas.getContext('2d');ctx.clearRect(0,0,w,h);const tris=[];
+ for(const [id,pos,ang,layer] of scenes[mode]){
+  const m=meshes[id],p=m.p,r=ang*Math.PI/180,co=Math.cos(r),si=Math.sin(r),pts=[];
+  for(let i=0;i<p.length;i+=3){
+   let x=p[i]*co-p[i+1]*si+pos[0],y=p[i]*si+p[i+1]*co+pos[1],z=p[i+2]+pos[2];
+   pts.push([w/2-k*center[0]+k*(x*C[0]+y*C[3]+z*C[6]),h/2+k*center[1]-k*(x*C[1]+y*C[4]+z*C[7]),x*C[2]+y*C[5]+z*C[8]]);
+  }
+  for(let t=0;t<m.f.length;t+=3){
+   let j=m.f[t],a=pts[j],b=pts[m.f[t+1]],c=pts[m.f[t+2]];
+   if((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])>=0)continue;
+   let nx=m.n[j*3]*co-m.n[j*3+1]*si,ny=m.n[j*3]*si+m.n[j*3+1]*co,nz=m.n[j*3+2];
+   let l=.76+.40*Math.max(0,ny*.8+nz*.5-nx*.2);
+   let color='rgb('+m.rgb.map(x=>Math.min(255,Math.round(255*x*l))).join(',')+')';
+   tris.push([a,b,c,(a[2]+b[2]+c[2])/3,color]);
+  }
+ }
+ tris.sort((a,b)=>a[3]-b[3]);for(const [a,b,c,d,color] of tris){ctx.fillStyle=ctx.strokeStyle=color;ctx.lineWidth=.5;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.closePath();ctx.fill();ctx.stroke();}
+}
+function draw(){
+ queued=false;const box=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);
+ const w=Math.max(2,Math.round(box.width*d)),h=Math.max(2,Math.round(box.height*d));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ const C=view(),[k,dx,dy]=fit(C,w,h);
+ if(!gl){fallback(w,h,k,C,[dx,dy]);return}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniformMatrix3fv(uni.cam,false,C);gl.uniform2f(uni.scale,2*k/w,2*k/h);gl.uniform2f(uni.center,dx,dy);
+ for(const [id,pos,ang,layer] of scenes[mode]){
+  
+  let m=meshes[id],r=ang*Math.PI/180;gl.uniform2f(uni.rot,Math.cos(r),Math.sin(r));gl.uniform3f(uni.pos,pos[0],pos[1],pos[2]);gl.uniform3fv(uni.rgb,m.rgb);
+  gl.uniform1f(uni.kind,id==='cord'?1:['electrode','bias','washer','screw','USB4125','terminal','LP402025','USB_anchor'].includes(id)?2:0);
+  for(const [key,b] of [['p',m.bp],['n',m.bn]]){gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.vertexAttribPointer(attrs[key],3,gl.FLOAT,false,0,0)}
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,m.bf);gl.drawElements(gl.TRIANGLES,m.f.length,gl.UNSIGNED_SHORT,0);
+ }
+}
+function request(){if(!queued){queued=true;requestAnimationFrame(draw)}}
+root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>modeTo(+b.dataset.mode));
+root.querySelectorAll('[data-turn]').forEach(b=>b.onclick=()=>{yaw+=+b.dataset.turn*.36;request();persist()});
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!drag)return;yaw-=(e.clientX-drag[0])*.012;pitch=Math.max(-1.5,Math.min(1.5,pitch+(e.clientY-drag[1])*.012));drag=[e.clientX,e.clientY];request()};
+canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;persist()};
+new ResizeObserver(request).observe(canvas);modeTo(2,false);restore(window.openai?.widgetState);
+window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState));
+})();
+</script>
+</main></html>

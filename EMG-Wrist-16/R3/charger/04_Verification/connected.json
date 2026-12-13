@@ -1,0 +1,142 @@
+{
+  "BAT+": {
+    "front": 1,
+    "back": 1,
+    "components": 1
+  },
+  "BLEED": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "CC1": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "CC2": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "COLD": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "ENABLE": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "GATE": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "GND": {
+    "front": 4,
+    "back": 1,
+    "components": 1
+  },
+  "HOT": {
+    "front": 2,
+    "back": 1,
+    "components": 1
+  },
+  "ISET": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "LED_CHG": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "LED_PG": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "MID": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "NTC": {
+    "front": 2,
+    "back": 1,
+    "components": 1
+  },
+  "OUT": {
+    "front": 1,
+    "back": 1,
+    "components": 1
+  },
+  "PG": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "REF": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "SENSE": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "STAT": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "TS": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "TS_R": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "T_OK": {
+    "front": 2,
+    "back": 1,
+    "components": 1
+  },
+  "USB_OFF": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "UV_OK": {
+    "front": 2,
+    "back": 1,
+    "components": 1
+  },
+  "VBUS": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "VIN": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "VSET": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  },
+  "VTHERM": {
+    "front": 1,
+    "back": 0,
+    "components": 1
+  }
+}

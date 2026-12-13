@@ -1,0 +1,94 @@
+(version 1)
+# Базовый вариант Резонита, фольга 35 мкм. Сгенерировано apply_rules.py.
+
+(rule "rezonit_base_track"
+  (constraint track_width (min 0.2mm)))
+
+(rule "rezonit_base_clearance"
+  (constraint clearance (min 0.2mm)))
+
+(rule "rezonit_zone_clearance"
+  (constraint clearance (min 0.2mm))
+  (condition "A.Type == 'Zone' || B.Type == 'Zone'"))
+
+(rule "rezonit_via"
+  (constraint hole_size (min 0.3mm))
+  (constraint annular_width (min 0.15mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "rezonit_pth_hole"
+  (constraint hole_size (min 0.3mm))
+  (condition "A.Type == 'Pad'"))
+
+(rule "rezonit_hole_to_copper"
+  (constraint hole_clearance (min 0.25mm)))
+
+(rule "rezonit_edge"
+  (constraint edge_clearance (min 0.4mm)))
+
+(rule "rezonit_silk_text"
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm))
+  (layer "F.Silkscreen"))
+
+(rule "rezonit_silk_text_back"
+  (constraint text_height (min 1.0mm))
+  (constraint text_thickness (min 0.15mm))
+  (layer "B.Silkscreen"))
+
+(rule "Battery_width"
+  (constraint track_width (min 0.25mm) (opt 0.25mm))
+  (condition "A.NetClass == 'Battery'"))
+
+(rule "Battery_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'Battery' && A.Type == 'Track' && B.NetClass != 'Battery' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "Switch_width"
+  (constraint track_width (min 0.25mm) (opt 0.25mm))
+  (condition "A.NetClass == 'Switch'"))
+
+(rule "Switch_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'Switch' && A.Type == 'Track' && B.NetClass != 'Switch' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "USB_width"
+  (constraint track_width (min 0.25mm) (opt 0.25mm))
+  (condition "A.NetClass == 'USB'"))
+
+(rule "USB_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'USB' && A.Type == 'Track' && B.NetClass != 'USB' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "Measure_width"
+  (constraint track_width (min 0.23mm) (opt 0.23mm))
+  (condition "A.NetClass == 'Measure'"))
+
+(rule "Measure_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'Measure' && A.Type == 'Track' && B.NetClass != 'Measure' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "GND_width"
+  (constraint track_width (min 0.25mm) (opt 0.25mm))
+  (condition "A.NetClass == 'GND'"))
+
+(rule "GND_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'GND' && A.Type == 'Track' && B.NetClass != 'GND' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "LED_width"
+  (constraint track_width (min 0.22mm) (opt 0.22mm))
+  (condition "A.NetClass == 'LED'"))
+
+(rule "LED_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'LED' && A.Type == 'Track' && B.NetClass != 'LED' && (B.Type == 'Track' || B.Type == 'Via')"))
+
+(rule "Input_width"
+  (constraint track_width (min 0.25mm) (opt 0.25mm))
+  (condition "A.NetClass == 'Input'"))
+
+(rule "Input_clearance_to_others"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetClass == 'Input' && A.Type == 'Track' && B.NetClass != 'Input' && (B.Type == 'Track' || B.Type == 'Via')"))
+

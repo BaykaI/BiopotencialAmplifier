@@ -1,0 +1,1522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>МГТУ.758752.374.kicad_sch</source>
+    <date>2026-12-13T13:08:51</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Устройство зарядное</title>
+        <company/>
+        <rev>R3</rev>
+        <date>2026-12-13</date>
+        <source>МГТУ.758752.374.kicad_sch</source>
+        <comment number="1" value="МГТУ.436431.375Э3"/>
+        <comment number="2" value="Схема электрическая принципиальная"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>4u7/16V</value>
+      <footprint>WE16_CHG:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3491581-268a-5b62-b505-dcb2845b3f5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>4u7/16V</value>
+      <footprint>WE16_CHG:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>932b0e1e-0d27-522d-a35f-f0a1fcc4c71f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>47p/50V</value>
+      <footprint>WE16_CHG:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C_rev" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eba9ebb5-d332-5fdf-9b6e-54d80c6f3ba4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>WE16_CHG:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3f81880-a7e1-5c15-8fe2-81dc05c32568</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>WE16_CHG:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86b76add-ddf4-5de6-acac-c27dc95d9721</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>WE16_CHG:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="C" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4c7c1e6-4c4a-55eb-b224-18c37b416b26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>ESD5Z5.0T1G</value>
+      <footprint>WE16_CHG:D_SOD-523</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TVS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7a76ee2-c360-5ba9-a967-252246ee5480</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>ESD5Z5.0T1G</value>
+      <footprint>WE16_CHG:D_SOD-523</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TVS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bd8aa1c-437f-5af6-aea3-18c85927c235</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>SMF6.0A</value>
+      <footprint>WE16_CHG:D_SOD-123F</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:D_SOD-123F</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TVS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e3fb33a-022c-5040-9fd8-c0dd840802c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>ESD5Z5.0T1G</value>
+      <footprint>WE16_CHG:D_SOD-523</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TVS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>391519dc-9ef0-5fbe-8560-b7c85d0c3a8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>250mA</value>
+      <footprint>WE16_CHG:Fuse_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:Fuse_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="Fuse_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1634076-9752-5d04-8131-5b0d4db63c99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="HL1">
+      <value>Green</value>
+      <footprint>WE16_CHG:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="LED_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6244ef18-2d18-5cdf-a00a-c19655ea2bc6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="HL2">
+      <value>Amber</value>
+      <footprint>WE16_CHG:LED_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:LED_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="LED_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bbbf89d-c989-5e96-a0c0-8384d67e085b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB4125-GF-A-0190</value>
+      <footprint>WE16_CHG:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="USB4125" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9c7d265-775f-537f-a71d-e23c57db6902</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A9"/>
+            <pin num="B9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A12"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>JST-PH / 3814</value>
+      <footprint>WE16_CHG:Wirepair_P2.00</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:Wirepair_P2.00</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="JST_PH" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a6c8452-108e-5575-8a97-df47fba94b4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>To J4</value>
+      <footprint>WE16_CHG:Wirepair_P2.50</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:Wirepair_P2.50</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="WE16out" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90be2840-2fab-55e0-98f6-df90280ef196</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3401A</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="PMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db72b55d-d2b4-573d-89f8-cb42832d73f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3401A</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="PMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9250e7f7-761d-593d-a911-df43d07f0f5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>2N7002</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="NMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb8e69ab-17b3-5466-aaf4-c76b556e4436</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>2N7002</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="NMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0020c5d-ba3c-5c5b-8c5a-2d257368ad2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>2N7002</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="NMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>09d05c97-da18-5b5a-99c5-10079531eed2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q6">
+      <value>2N7002</value>
+      <footprint>WE16_CHG:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="NMOS" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4769afd2-3928-59d5-8f44-61a0ba978582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5k10</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f1ef498-14a8-5e83-b9ee-4d4d636dbdd5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5k10</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a984c9c5-5c02-5366-b348-2fe41a5a6d02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_rev" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d08b4e8d-814b-556b-b52b-8f448aa8868b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>36k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c18e2b5e-2634-54af-b263-0988032154b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76e4c46e-bf52-5997-85ad-2ea393de6b89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>381d8221-df3f-50ca-b4e1-8a0dbacae290</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1k00</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac522fbe-4430-5b3d-9e79-cfd423b3ca4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>47k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f83e159d-06ec-5e87-8f93-47a836bdcdad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1k00</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13c514a3-6794-5a16-863f-c903c1f82588</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>47k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db2e8e77-67f7-5cae-acab-84765fa64557</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>47k0</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78c1cc35-3271-5483-8755-f9d2831f0b42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>330k</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40b1783d-0d8c-57af-9cd2-08cb7d85a36b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>182k</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70aabb98-e1c6-5223-8b5e-3b23e90f96cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>2M70</value>
+      <footprint>WE16_CHG:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15475cbf-6d30-534a-8a36-f99aa69ad38b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2251adf9-1318-5c0b-941a-06fc734286ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33b378fb-5f1c-5083-bd7d-11bf6660eb42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>8k25</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89cd2cc7-0bc9-5621-86ca-2280c8c6dc10</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>11k8</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d7dadbf-7310-58dd-a1d9-a3a12a76b9ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>47k0</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ae0ea11-1ca4-59b6-860d-5a3520121624</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>10k0</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f91cea5a-cce3-5757-9e63-581665164769</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>1k00</value>
+      <footprint>WE16_CHG:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="R_h" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da6f50c4-1227-5c35-a773-eefbc0d28d7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TH1">
+      <value>103AT-2</value>
+      <footprint>WE16_CHG:Thermistor_Radial_2mm</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:Thermistor_Radial_2mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="NTC" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6655b262-9213-5d42-a4ef-8244f634e4a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BQ25170DSGR</value>
+      <footprint>WE16_CHG:TI_DSG0008A_WSON_2x2_P0.5</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:TI_DSG0008A_WSON_2x2_P0.5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="BQ25170DSGR" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c58ecff-ee06-540e-8cef-37caeb1ec581</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TLV3012BIDBVR</value>
+      <footprint>WE16_CHG:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TLV3012BIDBVR" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd061f33-dd7f-52d2-a788-8a1d57d0babd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TLV7042DDFR</value>
+      <footprint>WE16_CHG:SOT-23-8</footprint>
+      <fields>
+        <field name="Footprint">WE16_CHG:SOT-23-8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="WE16_CHG" part="TLV7042DDFR" description=""/>
+      <property name="Sheetname" value="МГТУ.758752.374"/>
+      <property name="Sheetfile" value="МГТУ.758752.374.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36edd7cf-eab2-5d5f-a889-ca9100667f5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="WE16_CHG" part="BQ25170DSGR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ25170DSGR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="input"/>
+        <pin num="2" name="ISET" type="input"/>
+        <pin num="3" name="TS" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="STAT" type="open_collector"/>
+        <pin num="6" name="~{PG}" type="open_collector"/>
+        <pin num="7" name="VSET" type="input"/>
+        <pin num="8" name="OUT" type="power_out"/>
+        <pin num="9" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="C_rev">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_rev</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="Fuse_h">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse_h</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="JST_PH">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_PH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BAT+" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="LED_h">
+      <fields>
+        <field name="Reference">HL</field>
+        <field name="Value">LED_h</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="NMOS">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">NMOS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="NTC">
+      <fields>
+        <field name="Reference">TH</field>
+        <field name="Value">NTC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="PMOS">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">PMOS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="R_h">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_h</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="R_rev">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_rev</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="TLV3012BIDBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV3012BIDBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="output"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="IN+" type="input"/>
+        <pin num="4" name="IN−" type="input"/>
+        <pin num="5" name="REF" type="output"/>
+        <pin num="6" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="TLV7042DDFR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV7042DDFR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_A" type="open_collector"/>
+        <pin num="2" name="A−" type="input"/>
+        <pin num="3" name="A+" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="B+" type="input"/>
+        <pin num="6" name="B−" type="input"/>
+        <pin num="7" name="OUT_B" type="open_collector"/>
+        <pin num="8" name="VCC" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="TVS">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="USB4125">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4125</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A9" name="VBUS" type="power_out"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="power_out"/>
+        <pin num="SH" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="WE16_CHG" part="WE16out">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">WE16out</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="WE16_CHG">
+      <uri>${KIPRJMOD}/WE16_CHG.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="BAT+" class="Battery,Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="BAT+_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="OUT_8" pintype="power_out"/>
+      <node ref="U2" pin="6" pinfunction="V+_6" pintype="power_in"/>
+    </net>
+    <net code="2" name="BLEED" class="Switch,Default">
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="CC1" class="USB,Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="CC2" class="USB,Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="COLD" class="Measure,Default">
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="A+_3" pintype="input"/>
+    </net>
+    <net code="6" name="ENABLE" class="Switch,Default">
+      <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+    </net>
+    <net code="7" name="GATE" class="Switch,Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="GND" class="GND,Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="D4" pin="2" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="power_out"/>
+      <node ref="J1" pin="SH" pinfunction="Shield_SH" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="TH1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U1" pin="9" pinfunction="EP_9" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="GND_4" pintype="power_in"/>
+    </net>
+    <net code="9" name="HOT" class="Measure,Default">
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="B−_6" pintype="input"/>
+    </net>
+    <net code="10" name="ISET" class="Measure,Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="ISET_2" pintype="input"/>
+    </net>
+    <net code="11" name="LED_CHG" class="LED,Default">
+      <node ref="HL2" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="LED_PG" class="LED,Default">
+      <node ref="HL1" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="MID" class="Battery,Default">
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="14" name="NTC" class="Measure,Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="TH1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="A−_2" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="B+_5" pintype="input"/>
+    </net>
+    <net code="15" name="OUT" class="Battery,Default">
+      <node ref="J3" pin="1" pinfunction="OUT_1" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="PG" class="LED,Default">
+      <node ref="HL1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="~{PG}_6" pintype="open_collector"/>
+    </net>
+    <net code="17" name="REF" class="Measure,Default">
+      <node ref="U2" pin="4" pinfunction="IN−_4" pintype="input"/>
+      <node ref="U2" pin="5" pinfunction="REF_5" pintype="output"/>
+    </net>
+    <net code="18" name="SENSE" class="Measure,Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="IN+_3" pintype="input"/>
+    </net>
+    <net code="19" name="STAT" class="LED,Default">
+      <node ref="HL2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="STAT_5" pintype="open_collector"/>
+    </net>
+    <net code="20" name="TS" class="Measure,Default">
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="TS_3" pintype="input"/>
+    </net>
+    <net code="21" name="TS_R" class="Measure,Default">
+      <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="T_OK" class="Switch,Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="Q6" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUT_A_1" pintype="open_collector"/>
+      <node ref="U3" pin="7" pinfunction="OUT_B_7" pintype="open_collector"/>
+    </net>
+    <net code="23" name="USB_OFF" class="USB,Default">
+      <node ref="D4" pin="1" pintype="passive"/>
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="24" name="UV_OK" class="Switch,Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="OUT_1" pintype="output"/>
+    </net>
+    <net code="25" name="VBUS" class="Input,Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="power_out"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="VIN" class="Input,Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IN_1" pintype="input"/>
+    </net>
+    <net code="27" name="VSET" class="Measure,Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="VSET_7" pintype="input"/>
+    </net>
+    <net code="28" name="VTHERM" class="Measure,Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="input"/>
+    </net>
+  </nets>
+</export>

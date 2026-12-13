@@ -1,0 +1,84 @@
+{
+  "ground_nets": [
+    "GND"
+  ],
+  "power_nets": [
+    "AVDD",
+    "DVDD",
+    "BAT_SAFE",
+    "VBAT",
+    "BOOST",
+    "VIN_A",
+    "BAT_BST"
+  ],
+  "decap_mm": 3,
+  "crystals": {},
+  "fixed": {
+    "J1": {
+      "at": [
+        1.5,
+        9.5
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "J2": {
+      "at": [
+        1.5,
+        28.5
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "J3": {
+      "at": [
+        1.5,
+        19
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "J4": {
+      "at": [
+        36.9,
+        36.2
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "J5": {
+      "at": [
+        45,
+        36.15
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu"
+    },
+    "U9": {
+      "at": [
+        46,
+        19
+      ],
+      "tol_mm": 0.01,
+      "side": "F.Cu",
+      "max_height_mm": 3.8
+    }
+  },
+  "heights_mm": {
+    "U9": 2.2
+  },
+  "keepouts": [
+    {
+      "rect": [
+        49,
+        0,
+        54,
+        38
+      ],
+      "side": "F.Cu",
+      "except": [
+        "U9"
+      ]
+    }
+  ]
+}

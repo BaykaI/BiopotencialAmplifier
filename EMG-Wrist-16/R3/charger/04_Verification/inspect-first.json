@@ -1,0 +1,757 @@
+{
+ "size_mm": [
+  36.05,
+  26.05
+ ],
+ "origin_mm": [
+  -0.03,
+  -0.03
+ ],
+ "copper_layers": 2,
+ "footprints": [
+  {
+   "ref": "C1",
+   "value": "4u7/16V",
+   "fpid": "WE16_CHG:C_0805_2012Metric",
+   "at": [
+    15.35,
+    10.9
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C2",
+   "value": "4u7/16V",
+   "fpid": "WE16_CHG:C_0805_2012Metric",
+   "at": [
+    20.65,
+    10.9
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C3",
+   "value": "47p/50V",
+   "fpid": "WE16_CHG:C_0603_1608Metric",
+   "at": [
+    14.9,
+    16.05
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C4",
+   "value": "100n",
+   "fpid": "WE16_CHG:C_0402_1005Metric",
+   "at": [
+    33.85,
+    13.1
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C5",
+   "value": "100n",
+   "fpid": "WE16_CHG:C_0402_1005Metric",
+   "at": [
+    9.4,
+    5.02
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "C6",
+   "value": "100n",
+   "fpid": "WE16_CHG:C_0402_1005Metric",
+   "at": [
+    5.15,
+    4.35
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D1",
+   "value": "ESD5Z5.0T1G",
+   "fpid": "WE16_CHG:D_SOD-523",
+   "at": [
+    7.05,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D2",
+   "value": "ESD5Z5.0T1G",
+   "fpid": "WE16_CHG:D_SOD-523",
+   "at": [
+    8.95,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D3",
+   "value": "SMF6.0A",
+   "fpid": "WE16_CHG:D_SOD-123F",
+   "at": [
+    11.23,
+    11.98
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "D4",
+   "value": "ESD5Z5.0T1G",
+   "fpid": "WE16_CHG:D_SOD-523",
+   "at": [
+    2.3,
+    13.13
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "F1",
+   "value": "250mA",
+   "fpid": "WE16_CHG:Fuse_0603_1608Metric",
+   "at": [
+    12.68,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID1",
+   "value": "FID",
+   "fpid": "WE16_CHG:Fiducial_1mm_Mask2mm",
+   "at": [
+    2.0,
+    2.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID2",
+   "value": "FID",
+   "fpid": "WE16_CHG:Fiducial_1mm_Mask2mm",
+   "at": [
+    34.0,
+    2.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "FID3",
+   "value": "FID",
+   "fpid": "WE16_CHG:Fiducial_1mm_Mask2mm",
+   "at": [
+    33.75,
+    22.7
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "HL1",
+   "value": "Green",
+   "fpid": "WE16_CHG:LED_0805_2012Metric",
+   "at": [
+    23.5,
+    23.55
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "HL2",
+   "value": "Amber",
+   "fpid": "WE16_CHG:LED_0805_2012Metric",
+   "at": [
+    29.0,
+    23.55
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J1",
+   "value": "USB4125-GF-A-0190",
+   "fpid": "WE16_CHG:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal",
+   "at": [
+    8.0,
+    22.6
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J2",
+   "value": "JST-PH / 3814",
+   "fpid": "WE16_CHG:Wirepair_P2.00",
+   "at": [
+    27.0,
+    19.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "J3",
+   "value": "To J4",
+   "fpid": "WE16_CHG:Wirepair_P2.50",
+   "at": [
+    31.0,
+    5.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q1",
+   "value": "AO3401A",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    24.0,
+    6.4
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q2",
+   "value": "AO3401A",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    28.0,
+    6.4
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q3",
+   "value": "2N7002",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    33.45,
+    9.6
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q4",
+   "value": "2N7002",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    19.4,
+    4.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q5",
+   "value": "2N7002",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    15.0,
+    5.0
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "Q6",
+   "value": "2N7002",
+   "fpid": "WE16_CHG:SOT-23",
+   "at": [
+    18.7,
+    18.55
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R1",
+   "value": "5k10",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    5.05,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R10",
+   "value": "47k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    11.7,
+    3.2
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R11",
+   "value": "47k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    17.6,
+    7.5
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R12",
+   "value": "330k",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    27.35,
+    16.7
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R13",
+   "value": "182k",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    30.65,
+    16.7
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R14",
+   "value": "2M70",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    27.15,
+    13.55
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R15",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    10.9,
+    7.2
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R16",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    3.65,
+    7.25
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R17",
+   "value": "8k25",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    5.9,
+    10.55
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R18",
+   "value": "11k8",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    7.95,
+    10.55
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R19",
+   "value": "47k0",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    7.9,
+    3.6
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R2",
+   "value": "5k10",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    10.95,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R20",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    15.95,
+    17.9
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R21",
+   "value": "1k00",
+   "fpid": "WE16_CHG:R_0402_1005Metric",
+   "at": [
+    11.0,
+    9.95
+   ],
+   "rot": 180.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R3",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    14.9,
+    14.2
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R4",
+   "value": "36k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    21.85,
+    13.85
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R5",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    25.5,
+    22.55
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R6",
+   "value": "10k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    27.12,
+    22.55
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R7",
+   "value": "1k00",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    2.3,
+    16.3
+   ],
+   "rot": 90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R8",
+   "value": "47k0",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    21.0,
+    7.7
+   ],
+   "rot": -90.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "R9",
+   "value": "1k00",
+   "fpid": "WE16_CHG:R_0603_1608Metric",
+   "at": [
+    29.6,
+    9.35
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "TH1",
+   "value": "103AT-2",
+   "fpid": "WE16_CHG:Thermistor_Radial_2mm",
+   "at": [
+    16.0,
+    21.5
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U1",
+   "value": "BQ25170DSGR",
+   "fpid": "WE16_CHG:TI_DSG0008A_WSON_2x2_P0.5",
+   "at": [
+    18.0,
+    14.1
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U2",
+   "value": "TLV3012BIDBVR",
+   "fpid": "WE16_CHG:SOT-23-6",
+   "at": [
+    30.4,
+    13.55
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  },
+  {
+   "ref": "U3",
+   "value": "TLV7042DDFR",
+   "fpid": "WE16_CHG:SOT-23-8",
+   "at": [
+    7.35,
+    7.42
+   ],
+   "rot": 0.0,
+   "side": "top",
+   "locked": true
+  }
+ ],
+ "zones": [],
+ "nets": [
+  {
+   "net": "BAT+",
+   "pads": 10,
+   "ratsnest_mm": 31.08
+  },
+  {
+   "net": "BLEED",
+   "pads": 2,
+   "ratsnest_mm": 2.1
+  },
+  {
+   "net": "CC1",
+   "pads": 3,
+   "ratsnest_mm": 4.56
+  },
+  {
+   "net": "CC2",
+   "pads": 3,
+   "ratsnest_mm": 4.56
+  },
+  {
+   "net": "COLD",
+   "pads": 3,
+   "ratsnest_mm": 5.49
+  },
+  {
+   "net": "ENABLE",
+   "pads": 3,
+   "ratsnest_mm": 5.83
+  },
+  {
+   "net": "GATE",
+   "pads": 5,
+   "ratsnest_mm": 18.38
+  },
+  {
+   "net": "GND",
+   "pads": 34,
+   "ratsnest_mm": 115.75
+  },
+  {
+   "net": "HOT",
+   "pads": 3,
+   "ratsnest_mm": 4.02
+  },
+  {
+   "net": "ISET",
+   "pads": 3,
+   "ratsnest_mm": 3.22
+  },
+  {
+   "net": "LED_CHG",
+   "pads": 2,
+   "ratsnest_mm": 2.03
+  },
+  {
+   "net": "LED_PG",
+   "pads": 2,
+   "ratsnest_mm": 2.14
+  },
+  {
+   "net": "MID",
+   "pads": 2,
+   "ratsnest_mm": 4.0
+  },
+  {
+   "net": "NTC",
+   "pads": 4,
+   "ratsnest_mm": 19.83
+  },
+  {
+   "net": "OUT",
+   "pads": 3,
+   "ratsnest_mm": 6.98
+  },
+  {
+   "net": "PG",
+   "pads": 2,
+   "ratsnest_mm": 11.11
+  },
+  {
+   "net": "REF",
+   "pads": 2,
+   "ratsnest_mm": 0.95
+  },
+  {
+   "net": "SENSE",
+   "pads": 4,
+   "ratsnest_mm": 6.04
+  },
+  {
+   "net": "STAT",
+   "pads": 2,
+   "ratsnest_mm": 13.92
+  },
+  {
+   "net": "TS",
+   "pads": 2,
+   "ratsnest_mm": 3.23
+  },
+  {
+   "net": "TS_R",
+   "pads": 2,
+   "ratsnest_mm": 1.82
+  },
+  {
+   "net": "T_OK",
+   "pads": 5,
+   "ratsnest_mm": 23.13
+  },
+  {
+   "net": "USB_OFF",
+   "pads": 4,
+   "ratsnest_mm": 17.59
+  },
+  {
+   "net": "UV_OK",
+   "pads": 3,
+   "ratsnest_mm": 12.29
+  },
+  {
+   "net": "VBUS",
+   "pads": 4,
+   "ratsnest_mm": 11.85
+  },
+  {
+   "net": "VIN",
+   "pads": 5,
+   "ratsnest_mm": 10.82
+  },
+  {
+   "net": "VSET",
+   "pads": 2,
+   "ratsnest_mm": 2.07
+  },
+  {
+   "net": "VTHERM",
+   "pads": 6,
+   "ratsnest_mm": 14.13
+  }
+ ],
+ "ratsnest_total_mm": 243.2
+}

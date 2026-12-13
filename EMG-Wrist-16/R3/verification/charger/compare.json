@@ -1,0 +1,145 @@
+{
+  "version": "10.0.7",
+  "rules": {
+    "ground_nets": [
+      "GND"
+    ],
+    "power_nets": [
+      "VBUS",
+      "VIN",
+      "BAT+",
+      "OUT",
+      "VTHERM"
+    ],
+    "decap_mm": 3,
+    "crystals": {},
+    "fixed": {
+      "J1": {
+        "at": [
+          8,
+          22.6
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu",
+        "max_height_mm": 4.25
+      },
+      "J2": {
+        "at": [
+          27,
+          19.5
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu"
+      },
+      "J3": {
+        "at": [
+          31,
+          5.5
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu"
+      },
+      "HL1": {
+        "at": [
+          23.5,
+          23.55
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu",
+        "max_height_mm": 0.95
+      },
+      "HL2": {
+        "at": [
+          29,
+          23.55
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu",
+        "max_height_mm": 0.95
+      },
+      "TH1": {
+        "at": [
+          16,
+          21.5
+        ],
+        "tol_mm": 0.01,
+        "side": "F.Cu"
+      }
+    },
+    "heights_mm": {
+      "J1": 3.16,
+      "HL1": 0.75,
+      "HL2": 0.75
+    }
+  },
+  "manual": [
+    "BAT+",
+    "BLEED",
+    "CC1",
+    "CC2",
+    "COLD",
+    "ENABLE",
+    "GATE",
+    "HOT",
+    "ISET",
+    "LED_CHG",
+    "LED_PG",
+    "MID",
+    "NTC",
+    "OUT",
+    "PG",
+    "REF",
+    "SENSE",
+    "STAT",
+    "TS",
+    "TS_R",
+    "T_OK",
+    "USB_OFF",
+    "UV_OK",
+    "VBUS",
+    "VIN",
+    "VSET",
+    "VTHERM"
+  ],
+  "critical": [
+    "BAT",
+    "Battery",
+    "Charge",
+    "GND",
+    "Input",
+    "LED",
+    "Measure",
+    "PWR",
+    "Power",
+    "Switch",
+    "TS",
+    "USB",
+    "UVLO"
+  ],
+  "board": "МГТУ.758752.374.kicad_pcb",
+  "source_sha256": {
+    "МГТУ.758752.374.kicad_pcb": "cb31b65c2174ad840f62efef52281587cb2f87b205f8379003610a47b9df3c22",
+    "МГТУ.758752.374.kicad_pro": "f1a4b4d8941390b6db00f2ab5bd812f8c6a5bf9db405984f7afb9c2280b87739",
+    "МГТУ.758752.374.kicad_dru": "9843ffb75b33fced30d495973d272e6be60faa3bd101a1d032771dd5568de6cf"
+  },
+  "selected": "base",
+  "proposals": 0,
+  "baseline": {
+    "parts": 50,
+    "nets": 28,
+    "segments": 221,
+    "vias": 50,
+    "bends": 140,
+    "length_mm": 325.737356,
+    "missing_mm": 33.9532,
+    "unchecked_mm": 0.0,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "stairs": 2
+  },
+  "variants": [],
+  "silk_moves": 0,
+  "allowed": [],
+  "blocked": []
+}

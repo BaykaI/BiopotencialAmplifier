@@ -1,0 +1,23 @@
+{
+  "board": "МГТУ.758752.374.kicad_pcb",
+  "sha256": "cb31b65c2174ad840f62efef52281587cb2f87b205f8379003610a47b9df3c22",
+  "DRC": "clean",
+  "outline_mm": [
+    36,
+    26
+  ],
+  "radius_mm": 1,
+  "numbered_pads": 125,
+  "verified_nets": 28,
+  "PTH": 60,
+  "plated_slots_0.60x1.50": 4,
+  "NPTH": 0,
+  "tracks": 221,
+  "signals_vias": 7,
+  "GND_vias": 43,
+  "paste_openings": 120,
+  "min_width_mm": 0.22,
+  "min_clearance_mm": 0.2005,
+  "min_copper_edge_mm": 0.4005,
+  "min_mask_web_mm": 0.2
+}

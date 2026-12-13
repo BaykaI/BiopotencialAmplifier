@@ -1,0 +1,83 @@
+{
+  "assumptions": "Conditional static estimates only. See README for limits and acceptance tests.",
+  "UVLO": {
+    "nominal_rise_V": 3.64578,
+    "nominal_fall_V": 3.24871,
+    "rise_V": [
+      3.43588,
+      3.83577
+    ],
+    "fall_V": [
+      3.08668,
+      3.43555
+    ],
+    "separation_across_units_V": 0.00033,
+    "min_separation_fixed_parts_V": 0.21384,
+    "min_Q4_gate_V": 2.88668,
+    "max_R8_dc_uA_at_4V2": 90.723
+  },
+  "VTHERM": {
+    "low_at_VIN_4V7": 4.04993,
+    "low_at_VIN_2V80": 2.41095,
+    "R21C5_us_nominal": 100,
+    "R19C6_ms_nominal": 4.7
+  },
+  "TH1": {
+    "nominal_cold_hot_kohm": [
+      20.05,
+      6.46575
+    ],
+    "nominal_cold_hot_C": [
+      7.317,
+      37.025
+    ],
+    "normal": {
+      "VTHERM_min": 4,
+      "cold_kohm": [
+        18.33526,
+        21.95493
+      ],
+      "hot_kohm": [
+        5.92381,
+        7.0492
+      ],
+      "cold_C": [
+        4.38597,
+        10.22091
+      ],
+      "hot_C": [
+        33.72391,
+        40.38244
+      ]
+    },
+    "brownout": {
+      "VTHERM_min": 2.3,
+      "cold_kohm": [
+        17.7515,
+        22.72348
+      ],
+      "hot_kohm": [
+        5.73929,
+        7.26735
+      ],
+      "cold_C": [
+        3.57769,
+        11.02587
+      ],
+      "hot_C": [
+        32.87975,
+        41.30758
+      ]
+    },
+    "power_mW_max_5V25": 0.6996,
+    "self_heating_C_at_2mW_per_K": 0.3498
+  },
+  "TS_enabled_V": [
+    0.359525,
+    0.404875
+  ],
+  "TS_open_V": [
+    2.3,
+    2.9
+  ]
+}
