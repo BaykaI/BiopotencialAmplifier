@@ -1,5 +1,5 @@
-"""СБ печатных узлов браслета R3. Python 3.11+, reportlab, pymupdf, GOST_BU.ttf.
-Пуск из Документация/Исходники/Браслет: python sb_wrist.py
+"""Первые листы СБ печатных узлов браслета R3. Python 3.11+, reportlab, pymupdf, GOST_BU.ttf.
+Для полного выпуска используйте ../сборки.py. Для проверки первого листа передайте --out.
 Размеры корпусов берутся из площадок и графики F.Fab проекта. Высоты отражают
 габаритную модель R3. Координаты выносок относятся к утверждённой расстановке.
 """
@@ -10,6 +10,9 @@ import math
 import os
 import re
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(os.getenv("CODEX_HOME",Path.home()/".codex"))/"skills/gost-drafting/scripts"))
+from normcheck import lint_tt, check_code
 import pymupdf
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -306,12 +309,12 @@ def frame():
         text(100,27.5,"наручный",5,maxw=66)
     else:
         text(100,33,"Устройство зарядное",5,maxw=66)
-    text(100,20,"Сборочный чертёж",4.4,maxw=66)
+    text(100,20,"Сборочный чертёж",5,maxw=66)
     for x,t in [(142.5,"Лит."),(158.5,"Масса"),(176,"Масштаб")]:
         text(x,37.5,t,2.5)
     text(176,27.5,"10:1",3.5)
-    text(145,17.5,"Лист",2.5)
-    text(170,17.5,"Листов 1",2.5)
+    text(145,17.5,"Лист 1",2.5)
+    text(170,17.5,"Листов 3",2.5)
     text(100,-2.5,"Копировал",2.5)
     text(160,-2.5,"Формат А1" if main else "Формат А2",2.5)
     c.restoreState()
@@ -358,10 +361,22 @@ def front():
         dim(edge,base+22,X+W,X+W+18,"3,70*",True)
         line((parts["U9"].x+28,base+22),(X+W,base+22))
     else:
-        dim(edge,base,X,X-8,"1,50*",True)
-        dim(edge-7,base+32.6,X,X-14,"5,46*",True)
+        dim(edge,base,X,X-10,"1,50*",True)
+        dim(edge-7,base+32.6,X,X-17,"5,46*",True)
         line((X,edge-7),(parts["TH1"].x-2,edge-7))
         line((X,base+32.6),(parts["J1"].x-26,base+32.6))
+    # Взгляд со стороны пайки. На листе 2 направление X отражено.
+    u=330 if main else 259
+    tip=edge-2
+    tail=tip-(21 if main else 12)
+    line((u,tail),(u,tip),.55)
+    path=c.beginPath()
+    path.moveTo(u,tip)
+    path.lineTo(u-1.0,tip-6)
+    path.lineTo(u+1.0,tip-6)
+    path.close()
+    c.drawPath(path,stroke=0,fill=1)
+    text(u+6,(tip+tail)/2,"К (2)",5,align="left")
 
 
 def notes():
@@ -379,12 +394,12 @@ def notes():
             "На плату "+BOARD+" установить 198 изделий со стороны, показанной на главном виде. Участки печатного монтажа условно не показаны.",
             "Номера на полках выносок соответствуют позициям спецификации. Буквенно-цифровые обозначения на виде соответствуют проекту платы. Обозначения на схеме приведены в таблице 1.",
             "Ориентацию корпусов U1, U2, U5…U9, Y1 и защитных сборок D101…D104, D201…D204 проверить по меткам вывода 1. Полосы на D1 и D105 показывают катод.",
-            "Компоненты поверхностного монтажа паять оплавлением паяльной пасты по технологическому процессу изготовителя.",
+            "Варианты установки и способы пайки приведены на листе 3. Скрытые контакты модуля U9 и теплоотводящую площадку U6 проверить после оплавления.",
             "Площадки J1…J5 входят в состав платы. На каждой площадке указаны обозначение группы и номер контакта. Отдельных соединителей на них не устанавливать.",
             "При соединении плат подключить контакт J3.1 зарядного устройства к J4.1, контакт J3.2 к J4.2. Изоляцию проводов закрепить в корпусе.",
             "На площадках для контроля указана числовая часть обозначения TP. Реперы показаны окружностями с точкой в центре. Оставить эти площадки свободными от припоя.",
             "В зоне антенны U9 не размещать проводов и металлических деталей. Проверить зазор между экраном модуля и крышкой корпуса.",
-            "Высота узла приведена по габаритной модели с экраном U9, без проводов. На виде спереди корпуса показаны упрощённо.",
+            "Высота узла дана по габаритной модели с экраном U9 без проводов. Корпуса показаны упрощённо. Вид К и изометрия приведены на листе 2.",
             "Проверить качество паяных соединений, отсутствие перемычек и полярность подключения питания."
         ]
         anchor=355
@@ -395,17 +410,19 @@ def notes():
         items=[
             "* Размеры для справок.",
             "Монтаж выполнять по схеме "+CODE[:-2]+"Э3 и спецификации "+CODE[:-2]+".",
-            "На плату "+BOARD+" установить 44 компонента со стороны, показанной на главном виде. Печатные проводники условно не показаны.",
+            "На плату "+BOARD+" установить 44 компонента поверхностного монтажа. Печатные проводники условно не показаны.",
             "Номера на полках соответствуют позициям спецификации. Обозначения на виде соответствуют проекту платы.",
-            "Установку U1…U3 и Q1…Q6 проверить по меткам вывода 1. Полосы на диодах и светодиодах показывают катод.",
-            "Паять оплавлением по технологическому процессу изготовителя. Припаять опоры J1 и теплоотводящую площадку U1.",
+            "Ориентацию U1…U3 и Q1…Q6 сверить по меткам первого вывода. Полосы на диодах и светодиодах показывают катод.",
+            "Варианты установки и способы пайки приведены на листе 3. Припаять опоры J1 и теплоотводящую площадку U1.",
             "Вручную припаять кабель J2, жгут J3 и выводы TH1. Показаны места их подключения. Квадратная площадка обозначает контакт 1.",
             "Положительный провод подключить к контакту 1, общий к контакту 2 кабеля J2 и жгута J3. Проверить полярность. Жгут J3 подключить к J4 платы усилителя.",
             "Головку TH1 установить в тепловом контакте с ячейкой через изолирующую прокладку. Соединения выводов изолировать раздельно.",
-            "На виде спереди показаны габариты по модели с обрезанными выводами, без жгутов и головки TH1.",
+            "Габариты даны с обрезанными выводами, без жгутов и головки TH1. Вид К и изометрия приведены на листе 2.",
             "Проверить паяные соединения, посадку J1 в корпусе и совмещение HL1, HL2 со световодами."
         ]
         anchor=321
+    issues=lint_tt(items)+check_code(CODE)
+    assert not issues,issues
     ym=anchor
     for n,item in enumerate(items,1):
         row=""
@@ -457,6 +474,16 @@ def leaders(mode):
         b=(u+(5.5 if x>u else -5.5),v)
         assert not r or any(name==r and abs(px-x)<w/2 and abs(py-y)<h/2
                             for name,px,py,w,h in bodies),r
+        if not main and r in ("J2","J3","TH1"):
+            # У круглого контакта углы описанного квадрата лежат за медью.
+            ok=False
+            for n,du,dv,pw,ph in parts[r].pads:
+                px,py=parts[r].point(du,dv)
+                dr=math.hypot(x-px,y-py)
+                ext=max(abs(x-px),abs(y-py)) if n=="1" else dr
+                if dr > (3.75 if r=="TH1" else 4.5)+.56 and ext+.56 < 5*min(pw,ph):
+                    ok=True
+            assert ok,("Конец выноски вне кольца",r,x,y)
         bends={"Y1":[(331,457),(316,482)],"R605":[(444,248)]} if main else {}
         points=[a,*bends.get(r,[]),b]
         for q,p in zip(points,points[1:]):
@@ -473,7 +500,7 @@ def leaders(mode):
         text(u,v+3.62,str(positions[r]),5)
         drawn.extend((r,q,p,u,v) for q,p in zip(points,points[1:]))
 
-def render(mode,pcb,out):
+def render(mode,pcb,out,position_file):
     global markers,main,CODE,BOARD,W,H,R,X,Y,page_w,page_h,parts,c,positions,bodies,protected,heights
     main=mode=="main"
     CODE="МГТУ.468731.373СБ" if main else "МГТУ.436431.375СБ"
@@ -483,7 +510,7 @@ def render(mode,pcb,out):
     pcb_path=pcb/("Wrist_EMG16_R3.kicad_pcb" if main else BOARD+".kicad_pcb")
     markers={r:(x,y) for r,x,y,u,v in json.loads((HERE/"sb_leaders.json").read_text("utf8"))[mode]}
     parts=read_pcb(pcb_path)
-    rows=list(csv.DictReader((out/"spec_positions.csv").read_text("utf-8-sig").splitlines(),delimiter=";"))
+    rows=list(csv.DictReader(position_file.read_text("utf-8-sig").splitlines(),delimiter=";"))
     positions={row["ref"]:int(row["position"]) for row in rows}
     assert len(positions)==len(rows)==(199 if main else 48)
     assert rows[0]["part"]==BOARD
@@ -528,12 +555,14 @@ if __name__=="__main__":
     arg=argparse.ArgumentParser(description=__doc__)
     arg.add_argument("--root",type=Path,default=HERE.parents[2],help="Корень репозитория")
     arg.add_argument("--input-r3",type=Path,help="Исходный каталог R3 при раздельной сборке")
-    arg.add_argument("--out",type=Path,help="Каталог с board-main и board-charger при раздельной сборке")
+    arg.add_argument("--out",type=Path,required=True,help="Временный каталог для первых листов")
     arg.add_argument("--font",default=os.getenv("ESKD_FONT","C:/Windows/Fonts/GOST_BU.ttf"))
     args=arg.parse_args()
     font=TTFont(FONT,args.font)
     pdfmetrics.registerFont(font)
     for mode,name in [("main","Браслет"),("charger","Зарядка")]:
         pcb=args.input_r3/mode if args.input_r3 else args.root/"PCB"/name
-        out=args.out/("board-"+mode) if args.out else args.root/"Документация"/name
-        render(mode,pcb,out)
+        out=args.out/("board-"+mode)
+        out.mkdir(parents=True,exist_ok=True)
+        pos=out/"spec_positions.csv" if args.input_r3 else args.root/"Документация"/name/"spec_positions.csv"
+        render(mode,pcb,out,pos)

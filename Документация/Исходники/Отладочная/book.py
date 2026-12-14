@@ -19,7 +19,7 @@ def item(code,title,count,labels=()):
                 sub=labels[i] if labels else "Лист "+str(i+1)
                 toc.append([2,sub,len(book)+i+1])
         book.insert_pdf(doc)
-item(A+"СБ","Усилитель биопотенциалов. Сборочный чертёж",2,["Монтаж и габариты","Выносные элементы"])
+item(A+"СБ","Усилитель биопотенциалов. Сборочный чертёж",4,["Монтаж и габариты","Выносные элементы А–Г","Обратная сторона и изометрия","Варианты установки и пайки"])
 item(A,"Спецификация усилителя",4)
 item(A+"Е1","Схема деления изделия",1)
 item(A+"Э1","Схема электрическая структурная",1)
@@ -31,7 +31,7 @@ item(B,"Спецификация платы",1)
 item(B+"Д33-УЛ","Удостоверяющий лист к данным для изготовления",1)
 book.set_toc(toc,collapse=1)
 book.set_metadata({"title":f"Усилитель биопотенциалов {A} · {REVISION}. Комплект КД","subject":"Сборочные чертежи, спецификации, схемы и перечень элементов"})
-assert len(book)==27
+assert len(book)==29
 target=kd/(A+" Комплект КД.pdf")
 target.write_bytes(book.tobytes(garbage=4,deflate=True))
 with pdf.open(target) as check:

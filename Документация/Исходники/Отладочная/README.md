@@ -20,12 +20,13 @@ python drawing-source/assembly.py
 
 ```powershell
 python drawing-source/spec.py
-python drawing-source/sb.py
 python drawing-source/spec_board.py
 python drawing-source/copper.py copper.json
 python drawing-source/plate.py copper.json
 python drawing-source/book.py
 ```
+
+Полный СБ из четырёх листов выпускается [общим генератором](../README.md) в копии репозитория. Для отладки первых двух листов в подготовленном дереве R8 выполните `python drawing-source/sb.py --out ../ПробаСБ`. Команда book.py берёт полный СБ из KD.
 
 Сборочный чертёж узла читает штатную модель GLB. Для разреза платы используется стек проекта KiCad. Проводящие слои берутся из Д33. Промежуточный copper.json нужен только для построения листов. Утилита x2parse.py рассчитана на подмножество X2 и Excellon в данном архиве. Применение к другому формату требует проверки поддерживаемых команд. При повторном экспорте Д33 меняются контрольные суммы. Обновить Д33-УЛ, чертёж платы, единый PDF и манифесты.
 

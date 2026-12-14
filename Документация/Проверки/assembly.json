@@ -1,0 +1,983 @@
+{
+  "main": {
+    "code": "МГТУ.468731.373СБ",
+    "pdf_sha256": "d18a0551ae2ea35e91b9685a9b71856af9a470e263b80fc6e6a7c1122764d474",
+    "pages": [
+      {
+        "sheet": 1,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.373СБ",
+        "graph_26": "МГТУ.468731.373СБ",
+        "revision": "R3"
+      },
+      {
+        "sheet": 2,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.373СБ",
+        "graph_26": "МГТУ.468731.373СБ",
+        "revision": "R3"
+      },
+      {
+        "sheet": 3,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.373СБ",
+        "graph_26": "МГТУ.468731.373СБ",
+        "revision": "R3"
+      }
+    ],
+    "views": {
+      "code": "МГТУ.468731.373СБ",
+      "sheet": 2,
+      "version": "R3",
+      "format": "A1",
+      "iso_scale": "10:1",
+      "back_scale": "4:1",
+      "isometric_axis_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "reverse_x": true,
+      "component_transforms_checked": 198,
+      "positions_including_board": 36,
+      "step_envelope_mm": [
+        54.0,
+        38.0,
+        3.705
+      ],
+      "holes_checked": 257,
+      "max_drill_center_error_mm": 0,
+      "back_silkscreen_strokes": 602,
+      "vias_shown": 238,
+      "vias_omitted": 19,
+      "mounting_pads": 0,
+      "top_contact_overlays": 53,
+      "visible_segments_iso": 66444,
+      "visible_segments_reverse": 96,
+      "hashes": {
+        "Документация/Браслет/3D/assembly.step": "93544a27a6736c40465c927d4e1836eb343ff89127dae7f1e746902b861e07a2",
+        "Документация/Браслет/3D/assembly.glb": "3d7e180c79509e748de19ca2ce49a86fb7db08215d71d1d18fd2e63859caceed",
+        "PCB/Браслет/Wrist_EMG16_R3.kicad_pcb": "86739581cafbef4b1734c55322e31e4f4e36d4c6571f9bb688dba0422608e5be",
+        "Документация/Браслет/spec_positions.csv": "7dc188154bd5c5142de99c61252b439facfde0b3bfe051b51f147eff6c62ec76",
+        "К изготовлению/Браслет/МГТУ.758753.372Д33.zip": "9daf39652fcac471f9dacd77c105186a1e198761747fc6d4a7e038068edcb5ff"
+      },
+      "check": [],
+      "lint": []
+    },
+    "installation": {
+      "code": "МГТУ.468731.373СБ",
+      "revision": "R3",
+      "page": 3,
+      "format": "A1",
+      "size_mm": [
+        841,
+        594
+      ],
+      "title_block_occurrences": 2,
+      "input_sha256": {
+        "Документация/Браслет/spec_positions.csv": "7dc188154bd5c5142de99c61252b439facfde0b3bfe051b51f147eff6c62ec76",
+        "PCB/Браслет/Wrist_EMG16_R3.kicad_pcb": "86739581cafbef4b1734c55322e31e4f4e36d4c6571f9bb688dba0422608e5be",
+        "Документация/Браслет/3D/assembly.glb": "3d7e180c79509e748de19ca2ce49a86fb7db08215d71d1d18fd2e63859caceed",
+        "К изготовлению/Браслет/Монтаж/mount_only.csv": "d5ac65efb7deeae3bad0364d0a5703426178798434c4b8ff4603aa2b8078b439",
+        "К изготовлению/Браслет/Монтаж/BOM.csv": "57052624069d82d23e1a436edc87bf803fb34886c0bed15f76c8cf8822374a87"
+      },
+      "count": 198,
+      "variant_count": 18,
+      "table": 3,
+      "leader_count": 21,
+      "verified_pdf_references": 198,
+      "status": "pass",
+      "checks": {
+        "geometry": [],
+        "sheet": [],
+        "instructions": [],
+        "designation": []
+      },
+      "instructions": {
+        "13": "Установить элементы по таблице 3. Обозначения на плате и на схеме Э3 сопоставить по таблице 1 на листе 1.",
+        "14": "Выводы поверхностного монтажа паять оплавлением. Обеспечить смачивание выводов и контактных площадок. Перемычки припоя между соседними контактами не допускаются.",
+        "15": "При оплавлении припаять теплоотводящую площадку U6 и нижние контакты корпусов, в том числе U8 и U9. Проконтролировать скрытые паяные соединения.",
+        "16": "Ориентировать U9 антенной к краю платы. Зону антенны оставить свободной от проводов и металлических деталей.",
+        "17": "К площадкам J4.1 и J4.2 припаять соответственно провод питания и общий провод жгута J3 платы зарядного устройства. Закрепить изоляцию проводов в корпусе.",
+        "18": "Эскизы приведены для пояснения способа установки. Толщина платы, форма галтелей припоя и мелкие детали корпусов показаны условно."
+      },
+      "variants": [
+        {
+          "variant": 1,
+          "caption": "Резистор 0402",
+          "scale": "40:1",
+          "footprint": "R_0402_1005Metric",
+          "count": 71,
+          "refs": "R101, R102, R105, R106, R109, R110, R113, R114, R117, R118, R121, R122, R125, R126, R129, R130, R163, R166…R170, R180…R183, R185, R186, R201, R202, R205, R206, R209, R210, R213, R214, R217, R218, R221, R222, R225, R226, R229, R230, R266…R270, R281, R501, R502, R508…R511, R601, R602, R604, R605, R609, R610, R613…R620, R625",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 2,
+          "caption": "Резистор 0603",
+          "scale": "20:1",
+          "footprint": "R_0603_1608Metric",
+          "count": 2,
+          "refs": "R503, R504",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 3,
+          "caption": "Конденсатор 0402",
+          "scale": "40:1",
+          "footprint": "C_0402_1005Metric",
+          "count": 86,
+          "refs": "C101…C103, C105…C107, C109…C111, C113…C115, C117…C119, C121…C123, C125…C127, C129…C131, C141…C144, C146…C149, C151, C153…C157, C201…C203, C205…C207, C209…C211, C213…C215, C217…C219, C221…C223, C225…C227, C229…C231, C241…C244, C246…C249, C251, C253…C257, C504, C510…C512, C514, C515, C601, C602, C604, C605",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 4,
+          "caption": "Конденсатор 0603",
+          "scale": "20:1",
+          "footprint": "C_0603_1608Metric",
+          "count": 8,
+          "refs": "C145, C158, C180, C245, C258, C508, C513, C603",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 5,
+          "caption": "Конденсатор 0805",
+          "scale": "20:1",
+          "footprint": "C_0805_2012Metric",
+          "count": 8,
+          "refs": "C150, C250, C501, C503, C505…C507, C509",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 6,
+          "caption": "Конденсатор 1206",
+          "scale": "20:1",
+          "footprint": "C_1206_3216Metric",
+          "count": 2,
+          "refs": "C152, C252",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 7,
+          "caption": "Ферритовый фильтр 0805",
+          "scale": "20:1",
+          "footprint": "L_0805_2012Metric",
+          "count": 1,
+          "refs": "FB1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 8,
+          "caption": "Дроссель VLS3015ET",
+          "scale": "20:1",
+          "footprint": "L_TDK_VLS3015ET",
+          "count": 1,
+          "refs": "L1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 9,
+          "caption": "Диод SOD-123",
+          "scale": "20:1",
+          "footprint": "D_SOD-123",
+          "count": 1,
+          "refs": "D1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 10,
+          "caption": "Диод SOD-882",
+          "scale": "40:1",
+          "footprint": "D_SOD-882",
+          "count": 1,
+          "refs": "D105",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 11,
+          "caption": "Защитная сборка USON-10",
+          "scale": "40:1",
+          "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+          "count": 8,
+          "refs": "D101…D104, D201…D204",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 12,
+          "caption": "Транзистор SOT-23",
+          "scale": "20:1",
+          "footprint": "SOT-23",
+          "count": 1,
+          "refs": "Q1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 13,
+          "caption": "Микросхема SOT-23-5",
+          "scale": "20:1",
+          "footprint": "SOT-23-5",
+          "count": 2,
+          "refs": "U5, U7",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 14,
+          "caption": "Микросхема MSOP-10 с теплоотводом",
+          "scale": "10:1",
+          "footprint": "MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm",
+          "count": 1,
+          "refs": "U6",
+          "clauses": [
+            15,
+            14
+          ]
+        },
+        {
+          "variant": 15,
+          "caption": "Микросхема TQFP-64",
+          "scale": "5:1",
+          "footprint": "TQFP-64_10x10mm_P0.5mm",
+          "count": 2,
+          "refs": "U1, U2",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 16,
+          "caption": "Генератор 2,5 × 2,0",
+          "scale": "20:1",
+          "footprint": "Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm",
+          "count": 1,
+          "refs": "Y1",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 17,
+          "caption": "Датчик LGA-14",
+          "scale": "20:1",
+          "footprint": "LSM6DSO_14",
+          "count": 1,
+          "refs": "U8",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 18,
+          "caption": "Радиомодуль BT40",
+          "scale": "5:1",
+          "footprint": "Fanstel_BT40_16x14mm",
+          "count": 1,
+          "refs": "U9",
+          "clauses": [
+            15,
+            16
+          ]
+        }
+      ]
+    }
+  },
+  "charger": {
+    "code": "МГТУ.436431.375СБ",
+    "pdf_sha256": "478baa878c10640bcf45c9f6222643a11265c1f6112f44e66b47fcdb27e293a8",
+    "pages": [
+      {
+        "sheet": 1,
+        "mm": [
+          594,
+          420
+        ],
+        "graph_2": "МГТУ.436431.375СБ",
+        "graph_26": "МГТУ.436431.375СБ",
+        "revision": "R3"
+      },
+      {
+        "sheet": 2,
+        "mm": [
+          594,
+          420
+        ],
+        "graph_2": "МГТУ.436431.375СБ",
+        "graph_26": "МГТУ.436431.375СБ",
+        "revision": "R3"
+      },
+      {
+        "sheet": 3,
+        "mm": [
+          594,
+          420
+        ],
+        "graph_2": "МГТУ.436431.375СБ",
+        "graph_26": "МГТУ.436431.375СБ",
+        "revision": "R3"
+      }
+    ],
+    "views": {
+      "code": "МГТУ.436431.375СБ",
+      "sheet": 2,
+      "version": "R3",
+      "format": "A2",
+      "iso_scale": "10:1",
+      "back_scale": "4:1",
+      "isometric_axis_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "reverse_x": true,
+      "component_transforms_checked": 47,
+      "positions_including_board": 31,
+      "step_envelope_mm": [
+        36.0,
+        26.0,
+        5.46
+      ],
+      "holes_checked": 60,
+      "max_drill_center_error_mm": 1e-06,
+      "back_silkscreen_strokes": 431,
+      "vias_shown": 40,
+      "vias_omitted": 10,
+      "mounting_pads": 10,
+      "top_contact_overlays": 3,
+      "visible_segments_iso": 13509,
+      "visible_segments_reverse": 2960,
+      "hashes": {
+        "Документация/Зарядка/3D/assembly.step": "a21cdb8bed0d9bf8a057b1ca9a19bfe3e5a0728f206d1a9646385768feb6f173",
+        "Документация/Зарядка/3D/assembly.glb": "3a057f3dbc0d8c0e8176ae448e40fa796e91e90f4ee043d5a0104a3ccd8b5b17",
+        "PCB/Зарядка/МГТУ.758752.374.kicad_pcb": "cb31b65c2174ad840f62efef52281587cb2f87b205f8379003610a47b9df3c22",
+        "Документация/Зарядка/spec_positions.csv": "f2cc90e0d36d1c36d660a571ea3dbb9434f6becb81b0ac7e0638d4528adcaea2",
+        "К изготовлению/Зарядка/МГТУ.758752.374Д33.zip": "a221be62567aad9053c63f3d239a5fa47a77e42b2bd7e01c484f02a228f67d14"
+      },
+      "check": [],
+      "lint": []
+    },
+    "installation": {
+      "code": "МГТУ.436431.375СБ",
+      "revision": "R3",
+      "page": 3,
+      "format": "A2",
+      "size_mm": [
+        594,
+        420
+      ],
+      "title_block_occurrences": 2,
+      "input_sha256": {
+        "Документация/Зарядка/spec_positions.csv": "f2cc90e0d36d1c36d660a571ea3dbb9434f6becb81b0ac7e0638d4528adcaea2",
+        "PCB/Зарядка/МГТУ.758752.374.kicad_pcb": "cb31b65c2174ad840f62efef52281587cb2f87b205f8379003610a47b9df3c22",
+        "Документация/Зарядка/3D/assembly.glb": "3a057f3dbc0d8c0e8176ae448e40fa796e91e90f4ee043d5a0104a3ccd8b5b17",
+        "К изготовлению/Зарядка/Монтаж/top-pos.csv": "ec30cf37d4d08d46c3c92dd681069d794ed17d930e00a765f8cad1d7289a5395",
+        "К изготовлению/Зарядка/Монтаж/BOM.csv": "0644a13d0ead118e84f6dcac8fd005529c0f4da66c7e6bbe73612007e4493150",
+        "К изготовлению/Зарядка/Монтаж/harness.csv": "988545902e746908d7c420df7bd038d632e8b176b80f1ce40a65589be850404e"
+      },
+      "count": 47,
+      "variant_count": 17,
+      "table": 2,
+      "leader_count": 19,
+      "verified_pdf_references": 47,
+      "status": "pass",
+      "checks": {
+        "geometry": [],
+        "sheet": [],
+        "instructions": [],
+        "designation": []
+      },
+      "instructions": {
+        "12": "Установить элементы по таблице 2. Обозначения на плате и на схеме Э3 сопоставить по таблице 1 на листе 1.",
+        "13": "Выводы поверхностного монтажа паять оплавлением. Обеспечить смачивание выводов и контактных площадок. Перемычки припоя между соседними контактами не допускаются.",
+        "14": "Теплоотводящую площадку U1 припаять при оплавлении. Проконтролировать скрытые паяные соединения.",
+        "15": "Четыре лапки экрана J1 припаять в металлизированных пазах. Выводы J2, J3 и TH1 паять вручную в металлизированных отверстиях. Изоляция не должна попадать в паяное соединение.",
+        "16": "Кабель J2 и жгут J3 из двух проводов 28 AWG обрезать по месту. Проверить полярность. Закрепить провода за изоляцию.",
+        "17": "Выводы TH1 удлинить проводами 30 AWG. Изолировать каждое соединение термоусаживаемой трубкой. Обеспечить тепловой контакт головки с ячейкой через электроизолирующую прокладку.",
+        "18": "Эскизы приведены для пояснения способа установки. Толщина платы, форма галтелей припоя и мелкие детали корпусов показаны условно."
+      },
+      "variants": [
+        {
+          "variant": 1,
+          "caption": "Резистор 0402",
+          "scale": "40:1",
+          "footprint": "R_0402_1005Metric",
+          "count": 7,
+          "refs": "R15…R21",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 2,
+          "caption": "Резистор 0603",
+          "scale": "20:1",
+          "footprint": "R_0603_1608Metric",
+          "count": 14,
+          "refs": "R1…R14",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 3,
+          "caption": "Конденсатор 0402",
+          "scale": "40:1",
+          "footprint": "C_0402_1005Metric",
+          "count": 3,
+          "refs": "C4…C6",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 4,
+          "caption": "Конденсатор 0603",
+          "scale": "20:1",
+          "footprint": "C_0603_1608Metric",
+          "count": 1,
+          "refs": "C3",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 5,
+          "caption": "Конденсатор 0805",
+          "scale": "20:1",
+          "footprint": "C_0805_2012Metric",
+          "count": 2,
+          "refs": "C1, C2",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 6,
+          "caption": "Предохранитель 0603",
+          "scale": "20:1",
+          "footprint": "Fuse_0603_1608Metric",
+          "count": 1,
+          "refs": "F1",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 7,
+          "caption": "Светодиод 0805",
+          "scale": "20:1",
+          "footprint": "LED_0805_2012Metric",
+          "count": 2,
+          "refs": "HL1, HL2",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 8,
+          "caption": "Диод SOD-523",
+          "scale": "20:1",
+          "footprint": "D_SOD-523",
+          "count": 3,
+          "refs": "D1, D2, D4",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 9,
+          "caption": "Ограничитель SOD-123F",
+          "scale": "10:1",
+          "footprint": "D_SOD-123F",
+          "count": 1,
+          "refs": "D3",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 10,
+          "caption": "Транзистор SOT-23",
+          "scale": "20:1",
+          "footprint": "SOT-23",
+          "count": 6,
+          "refs": "Q1…Q6",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 11,
+          "caption": "Микросхема SOT-23-6",
+          "scale": "20:1",
+          "footprint": "SOT-23-6",
+          "count": 1,
+          "refs": "U2",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 12,
+          "caption": "Микросхема SOT-23-8",
+          "scale": "20:1",
+          "footprint": "SOT-23-8",
+          "count": 1,
+          "refs": "U3",
+          "clauses": [
+            13
+          ]
+        },
+        {
+          "variant": 13,
+          "caption": "Микросхема WSON-8 с теплоотводом",
+          "scale": "20:1",
+          "footprint": "TI_DSG0008A_WSON_2x2_P0.5",
+          "count": 1,
+          "refs": "U1",
+          "clauses": [
+            14,
+            13
+          ]
+        },
+        {
+          "variant": 14,
+          "caption": "Розетка USB-C",
+          "scale": "5:1",
+          "footprint": "USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal",
+          "count": 1,
+          "refs": "J1",
+          "clauses": [
+            13,
+            15
+          ]
+        },
+        {
+          "variant": 15,
+          "caption": "Кабель аккумулятора",
+          "scale": "10:1",
+          "footprint": "Wirepair_P2.00",
+          "count": 1,
+          "refs": "J2",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 16,
+          "caption": "Жгут питания",
+          "scale": "10:1",
+          "footprint": "Wirepair_P2.50",
+          "count": 1,
+          "refs": "J3",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 17,
+          "caption": "Выводы терморезистора",
+          "scale": "10:1",
+          "footprint": "Thermistor_Radial_2mm",
+          "count": 1,
+          "refs": "TH1",
+          "clauses": [
+            15
+          ]
+        }
+      ]
+    }
+  },
+  "debug": {
+    "code": "МГТУ.468731.362СБ",
+    "pdf_sha256": "d3d4a042580d265497dd4eb2bc57f993f29f2c7b9e8617932bbb2996165cef1b",
+    "pages": [
+      {
+        "sheet": 1,
+        "mm": [
+          1189,
+          841
+        ],
+        "graph_2": "МГТУ.468731.362СБ",
+        "graph_26": "МГТУ.468731.362СБ",
+        "revision": "R8"
+      },
+      {
+        "sheet": 2,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.362СБ",
+        "graph_26": "МГТУ.468731.362СБ",
+        "revision": "R8"
+      },
+      {
+        "sheet": 3,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.362СБ",
+        "graph_26": "МГТУ.468731.362СБ",
+        "revision": "R8"
+      },
+      {
+        "sheet": 4,
+        "mm": [
+          841,
+          594
+        ],
+        "graph_2": "МГТУ.468731.362СБ",
+        "graph_26": "МГТУ.468731.362СБ",
+        "revision": "R8"
+      }
+    ],
+    "views": {
+      "code": "МГТУ.468731.362СБ",
+      "sheet": 3,
+      "version": "R8",
+      "format": "A1",
+      "iso_scale": "2,5:1",
+      "back_scale": "2:1",
+      "isometric_axis_coefficients": [
+        1,
+        1,
+        1
+      ],
+      "reverse_x": true,
+      "component_transforms_checked": 356,
+      "positions_including_board": 48,
+      "step_envelope_mm": [
+        157.3,
+        110.11,
+        12.2
+      ],
+      "holes_checked": 858,
+      "max_drill_center_error_mm": 0.0,
+      "back_silkscreen_strokes": 0,
+      "vias_shown": 0,
+      "vias_omitted": 703,
+      "mounting_pads": 150,
+      "top_contact_overlays": 50,
+      "visible_segments_iso": 136302,
+      "visible_segments_reverse": 15466,
+      "hashes": {
+        "Документация/Отладочная/3D/МГТУ.468731.362_R8.step": "6f43702721eb490c64d41028f321ddbb9878801e137edc8564917fe374573161",
+        "Документация/Отладочная/3D/ADS1299_R8.glb": "6e1ce9fba8bfd00d434225dd4ca9746892dacb690cffd9e96998965a0290e105",
+        "PCB/Отладочная/ADS1299_R8.kicad_pcb": "1b32aa91052b90786a7849c01fe8280f1f816cf90bb2579a48e8ec5a25d9bcd6",
+        "Документация/Отладочная/spec_positions.csv": "72b197e96c552baa33671db32a526549799838f5b20ec0cce9378cc95896cad1",
+        "К изготовлению/Отладочная/МГТУ.758755.361Д33.zip": "37cbf30aa769002ecd7fc61c647436c708c2e05c49b1e34823d83e520a1c3f9e"
+      },
+      "check": [],
+      "lint": []
+    },
+    "installation": {
+      "code": "МГТУ.468731.362СБ",
+      "revision": "R8",
+      "page": 4,
+      "format": "A1",
+      "size_mm": [
+        841,
+        594
+      ],
+      "title_block_occurrences": 2,
+      "input_sha256": {
+        "Документация/Отладочная/spec_positions.csv": "72b197e96c552baa33671db32a526549799838f5b20ec0cce9378cc95896cad1",
+        "PCB/Отладочная/ADS1299_R8.kicad_pcb": "1b32aa91052b90786a7849c01fe8280f1f816cf90bb2579a48e8ec5a25d9bcd6",
+        "Документация/Отладочная/3D/ADS1299_R8.glb": "6e1ce9fba8bfd00d434225dd4ca9746892dacb690cffd9e96998965a0290e105",
+        "К изготовлению/Отладочная/Монтаж/pos_all_smd.csv": "bc207ac1598f3c5cf3f10d19aaffce1c9bee88631e9e9160d0ab96f8139c5be8",
+        "К изготовлению/Отладочная/Монтаж/BOM_R8.csv": "aa33f054147aedd6fef007b4ccf8e8cce857353cf17b7c3e527a3fba65438f66",
+        "К изготовлению/Отладочная/Монтаж/manual_tht.csv": "c4bd3fbc793fb898f0ea00dd731864ae37b1439ca6c3ea96493703f75a7ce604"
+      },
+      "count": 356,
+      "variant_count": 21,
+      "table": 3,
+      "leader_count": 23,
+      "verified_pdf_references": 356,
+      "status": "pass",
+      "checks": {
+        "geometry": [],
+        "sheet": [],
+        "instructions": [],
+        "designation": []
+      },
+      "instructions": {
+        "13": "Установить элементы по таблице 3. Обозначения на плате и на схеме Э3 сопоставить по таблице 2 на листе 1.",
+        "14": "Выводы поверхностного монтажа паять оплавлением. Обеспечить смачивание выводов и контактных площадок. Перемычки припоя между соседними контактами не допускаются.",
+        "15": "При оплавлении припаять теплоотводящую площадку U6 и нижние контакты корпусов, в том числе U8. Проконтролировать скрытые паяные соединения.",
+        "16": "Вилки и розетки установить до опоры на плату. Выводы припаять в металлизированных отверстиях. Не допускать затекания припоя в контактные гнёзда.",
+        "17": "Розетку J6 установить в один ряд отверстий. При межрядном расстоянии 25,40 мм между J5 и J6 использовать внешний ряд, при 22,86 мм — внутренний. Второй ряд оставить свободным.",
+        "18": "Таблица 3 составлена для обоих этапов монтажа. Резисторы R263, R265, R363, R365, R463, R465, R507 и соединитель J9 не устанавливать.",
+        "19": "Эскизы приведены для пояснения способа установки. Толщина платы, форма галтелей припоя и мелкие детали корпусов показаны условно."
+      },
+      "variants": [
+        {
+          "variant": 1,
+          "caption": "Резистор 0402",
+          "scale": "40:1",
+          "footprint": "R_0402_1005Metric",
+          "count": 16,
+          "refs": "R166…R169, R266…R269, R366…R369, R466…R469",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 2,
+          "caption": "Резистор 0603",
+          "scale": "20:1",
+          "footprint": "R_0603_1608Metric",
+          "count": 109,
+          "refs": "R101, R102, R105, R106, R109, R110, R113, R114, R117, R118, R121, R122, R125, R126, R129, R130, R161, R180, R182…R186, R201, R202, R205, R206, R209, R210, R213, R214, R217, R218, R221, R222, R225, R226, R229, R230, R261, R264, R284, R301, R302, R305, R306, R309, R310, R313, R314, R317, R318, R321, R322, R325, R326, R329, R330, R361, R364, R384, R401, R402, R405, R406, R409, R410, R413, R414, R417, R418, R421, R422, R425, R426, R429, R430, R461, R464, R501…R505, R508, R509, R601…R620, R623…R625",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 3,
+          "caption": "Резистор 0805",
+          "scale": "20:1",
+          "footprint": "R_0805_2012Metric",
+          "count": 4,
+          "refs": "R162, R163, R165, R506",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 4,
+          "caption": "Конденсатор 0603",
+          "scale": "20:1",
+          "footprint": "C_0603_1608Metric",
+          "count": 160,
+          "refs": "C101…C103, C105…C107, C109…C111, C113…C115, C117…C119, C121…C123, C125…C127, C129…C131, C141…C144, C146…C149, C151, C153…C156, C180…C182, C201…C203, C205…C207, C209…C211, C213…C215, C217…C219, C221…C223, C225…C227, C229…C231, C241…C244, C246…C249, C251, C253…C256, C301…C303, C305…C307, C309…C311, C313…C315, C317…C319, C321…C323, C325…C327, C329…C331, C341…C344, C346…C349, C351, C353…C356, C401…C403, C405…C407, C409…C411, C413…C415, C417…C419, C421…C423, C425…C427, C429…C431, C441…C444, C446…C449, C451, C453…C456, C502, C504, C510…C512, C514, C602, C604, C605",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 5,
+          "caption": "Конденсатор 0805",
+          "scale": "20:1",
+          "footprint": "C_0805_2012Metric",
+          "count": 10,
+          "refs": "C145, C245, C345, C445, C505…C508, C513, C606",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 6,
+          "caption": "Конденсатор 1206",
+          "scale": "20:1",
+          "footprint": "C_1206_3216Metric",
+          "count": 13,
+          "refs": "C150, C152, C250, C252, C350, C352, C450, C452, C501, C503, C509, C601, C603",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 7,
+          "caption": "Ферритовый фильтр 0805",
+          "scale": "20:1",
+          "footprint": "L_0805_2012Metric",
+          "count": 1,
+          "refs": "FB1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 8,
+          "caption": "Дроссель 1210",
+          "scale": "10:1",
+          "footprint": "L_1210_3225Metric",
+          "count": 2,
+          "refs": "L2, L3",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 9,
+          "caption": "Дроссель VLS3015ET",
+          "scale": "20:1",
+          "footprint": "L_TDK_VLS3015ET",
+          "count": 1,
+          "refs": "L1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 10,
+          "caption": "Диод SOD-123",
+          "scale": "20:1",
+          "footprint": "D_SOD-123",
+          "count": 1,
+          "refs": "D1",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 11,
+          "caption": "Светодиод 0603",
+          "scale": "20:1",
+          "footprint": "LED_0603_1608Metric",
+          "count": 3,
+          "refs": "D2, D4, D5",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 12,
+          "caption": "Защитная сборка USON-10",
+          "scale": "40:1",
+          "footprint": "USON-10_2.5x1.0mm_P0.5mm",
+          "count": 20,
+          "refs": "D101…D105, D201…D205, D301…D305, D401…D405",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 13,
+          "caption": "Микросхема SOT-23-5",
+          "scale": "20:1",
+          "footprint": "SOT-23-5",
+          "count": 2,
+          "refs": "U5, U7",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 14,
+          "caption": "Микросхема MSOP-10 с теплоотводом",
+          "scale": "10:1",
+          "footprint": "MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm",
+          "count": 1,
+          "refs": "U6",
+          "clauses": [
+            15,
+            14
+          ]
+        },
+        {
+          "variant": 15,
+          "caption": "Микросхема TQFP-64",
+          "scale": "5:1",
+          "footprint": "TQFP-64_10x10mm_P0.5mm",
+          "count": 4,
+          "refs": "U1…U4",
+          "clauses": [
+            14
+          ]
+        },
+        {
+          "variant": 16,
+          "caption": "Датчик LGA-14",
+          "scale": "20:1",
+          "footprint": "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+          "count": 1,
+          "refs": "U8",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 17,
+          "caption": "Генератор 3,2 × 2,5",
+          "scale": "20:1",
+          "footprint": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+          "count": 1,
+          "refs": "Y1",
+          "clauses": [
+            15
+          ]
+        },
+        {
+          "variant": 18,
+          "caption": "Вилка 2 × 10",
+          "scale": "5:1",
+          "footprint": "IDC-Header_2x10_P2.54mm_Vertical_PTH1_15",
+          "count": 4,
+          "refs": "J1…J4",
+          "clauses": [
+            16
+          ]
+        },
+        {
+          "variant": 19,
+          "caption": "Розетка 1 × 22",
+          "scale": "5:1",
+          "footprint": "PinSocket_1x22_P2.54mm_Vertical",
+          "count": 1,
+          "refs": "J5",
+          "clauses": [
+            16
+          ]
+        },
+        {
+          "variant": 20,
+          "caption": "Розетка 1 × 22, два ряда отверстий",
+          "scale": "5:1",
+          "footprint": "ESP32S3_Right_1x22_Alt_25_40_22_86",
+          "count": 1,
+          "refs": "J6",
+          "clauses": [
+            16,
+            16
+          ]
+        },
+        {
+          "variant": 21,
+          "caption": "Вилка 1 × 2",
+          "scale": "5:1",
+          "footprint": "PinHeader_1x02_P2.54mm_Vertical_PTH1_15",
+          "count": 1,
+          "refs": "J8",
+          "clauses": [
+            16
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,13 +1,16 @@
-"""Собирает два альбома браслета и сводный PDF по трём актуальным платам без масштабирования."""
+"""Собирает три альбома и сводный PDF по актуальным платам без масштабирования."""
 from pathlib import Path
 import pymupdf as pdf
 import hashlib
 
 kd=Path(__file__).resolve().parents[1]
 projects=[
- ("Браслет","МГТУ.468731.373","МГТУ.758753.372","R3",26),
- ("Зарядка","МГТУ.436431.375","МГТУ.758752.374","R3",12),
- ("Отладочная","МГТУ.468731.362","МГТУ.758755.361","R8",27)]
+ ("Браслет","МГТУ.468731.373","МГТУ.758753.372","R3",28),
+ ("Зарядка","МГТУ.436431.375","МГТУ.758752.374","R3",14),
+ ("Отладочная","МГТУ.468731.362","МГТУ.758755.361","R8",29)]
+def assembly_labels(rev):
+    detail=["Выносные элементы А–Г"] if rev=="R8" else []
+    return ["Монтаж и габариты"]+detail+["Обратная сторона и изометрия","Варианты установки и пайки"]
 def save(doc,toc,path,title):
     doc.set_metadata({"title":title,"subject":"Конструкторская документация"})
     doc.set_toc(toc,collapse=1)
@@ -15,11 +18,14 @@ def save(doc,toc,path,title):
     path.write_bytes(doc.tobytes(garbage=4,deflate=True))
     with pdf.open(path) as check:
         assert len(check)==len(doc) and check.get_toc()==toc
-        print(path.name,len(doc),"листов")
+        print(path.name,"·",len(doc),"л.")
 def bundle(folder,a,b,rev,n):
     doc=pdf.open();toc=[]
     def add(code,title,graphic=False,labels=None):
         with pdf.open(kd/folder/(code+".pdf")) as src:
+            if code==a+"СБ":
+                assert len(src)==len(labels)
+                assert (kd.parent/"К изготовлению"/folder/"Монтаж"/(code+".pdf")).read_bytes()==(kd/folder/(code+".pdf")).read_bytes()
             toc.append([1,title+"   ·   "+code,len(doc)+1])
             for i,page in enumerate(src):
                 text=page.get_text().replace(" ","")
@@ -32,7 +38,7 @@ def bundle(folder,a,b,rev,n):
                     assert hashlib.md5(payload).hexdigest() in text.lower()
                     assert hashlib.sha256(payload).hexdigest() in text.lower()
             doc.insert_pdf(src)
-    add(a+"СБ","Сборочный чертёж узла",True)
+    add(a+"СБ","Сборочный чертёж узла",True,assembly_labels(rev))
     add(a,"Спецификация узла")
     add(a+"Е1","Схема деления изделия",True)
     add(a+"Э1","Схема электрическая структурная",True)
@@ -41,17 +47,14 @@ def bundle(folder,a,b,rev,n):
     add(a+"ПЭ3","Перечень элементов")
     if folder=="Зарядка":add(b,"Плата печатная",True)
     else:
-        add(b+"СБ","Плата печатная. Сборочный чертёж",True,["Габариты и отверстия","Структура платы"]+["Слой "+str(i) for i in range(1,7)])
+        layers=4 if rev=="R8" else 6
+        faces=["Верхний"]+["Внутренний"]*(layers-2)+["Нижний"]
+        add(b+"СБ","Плата печатная. Сборочный чертёж",True,["Габариты и отверстия","Структура платы"]+[f"Слой {i}. {face}" for i,face in enumerate(faces,1)])
         add(b,"Спецификация платы")
     add(b+"Д33-УЛ","Удостоверяющий лист к данным для изготовления")
     assert len(doc)==n
     path=kd/folder/(a+" Комплект КД.pdf")
-    if rev=="R3":save(doc,toc,path,folder+" · "+a+" · "+rev)
-    else:
-        with pdf.open(path) as current:
-            assert len(current)==len(doc)
-            for x,y in zip(current,doc):
-                assert x.rect==y.rect and x.get_text()==y.get_text()
+    save(doc,toc,path,folder+" · "+a+" · "+rev)
     return path
 
 if __name__=="__main__":

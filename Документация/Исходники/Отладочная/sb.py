@@ -1,11 +1,14 @@
-"""Сборочный чертёж МГТУ.468731.362СБ. Запуск из каталога R8.
+"""Листы 1 и 2 сборочного чертежа МГТУ.468731.362СБ.
 
   python -m pip install reportlab pymupdf
-  python drawing-source/sb.py --font /path/to/GOST_BU.ttf
+  python sb.py --out каталог_промежуточных_листов --font /path/to/GOST_BU.ttf
 
 Можно задать ESKD_FONT или использовать установленный GOST_BU.ttf.
 Плата KiCad 10, модель ADS1299_R8.glb, BOM_R8.csv, NETS_R8.csv и spec_positions.csv читаются
-из каталога R8. Пустые посадочные места и ряд J6 определены для R8.
+из репозитория или из каталога первичных генераторов R8. Пустые посадочные места
+и ряд J6 определены для R8. Полный СБ включает ещё два листа с оборотной стороной,
+изометрией и вариантами установки. В целях сохранности отдельные первые листы
+выгружаются во вспомогательный каталог.
 """
 import argparse
 import csv
@@ -14,6 +17,9 @@ import os
 import re
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(os.getenv("CODEX_HOME",Path.home()/".codex"))/"skills/gost-drafting/scripts"))
+from normcheck import lint_tt, check_code
 
 import pymupdf
 from reportlab.pdfbase import pdfmetrics
@@ -21,17 +27,33 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.units import mm
 
-ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "KD"
+HERE = Path(__file__).resolve().parent
+PRIMARY = (HERE.parent / "ADS1299_R8.kicad_pcb").is_file()
+ROOT = HERE.parent if PRIMARY else HERE.parents[2]
+DOC = ROOT if PRIMARY else ROOT/"Документация"/"Отладочная"
+BOARD_DIR = ROOT if PRIMARY else ROOT/"PCB"/"Отладочная"
+BOM_DIR = ROOT if PRIMARY else ROOT/"К изготовлению"/"Отладочная"/"Монтаж"
+MODEL_DIR = ROOT if PRIMARY else DOC/"3D"
 CODE = "МГТУ.468731.362СБ"
 BOARD = "МГТУ.758755.361"
 FONT = "ESKD"
 L = .25
 S = .55
 
+# Прямоугольники задаются в координатах KiCad, миллиметры от верхнего левого
+# угла. Обозначение участка на л. 1 и увеличенное изображение на л. 2
+# используют одно окно и одинаковую ориентацию осей.
+DETAILS = {
+    "А": ((60.91,59.45,95.8,97.1), 2,108,89, "Преобразователь и стабилизаторы питания"),
+    "Б": ((16.4,57.8,39.1,67.3), 1,44,59.3, "Датчик движения и светодиоды"),
+    "В": ((74.0,50.02,87.6,57.55), 2,92.9,57.4, "Генератор тактовой частоты"),
+    "Г": ((29.9,18.75,44.85,38.05), 1,46.6,16.9, "Цепи первого АЦП"),
+}
+
 
 def table(name):
-    with (ROOT / name).open(encoding="utf-8-sig", newline="") as stream:
+    directory = BOM_DIR if name == "BOM_R8.csv" else DOC
+    with (directory / name).open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.reader(stream, delimiter=";"))[1:]
 
 
@@ -105,12 +127,20 @@ class Part:
             dot(x, y, rad, False)
             if r.startswith("FID"):
                 dot(x, y, rad*.45)
+            elif s >= 10:
+                # Префикс TP оговорён отдельно на втором листе.
+                text(x,y,r[2:],2.5,maxw=2*rad-2.2)
             return
         angle = 90 if self.sin else 0
         if r.startswith("J"):
             for n, u, v, w, h, hole in self.pads:
                 px, py = local((u, v))
                 if r == "J9" or (r == "J6" and u < -1):
+                    if r == "J9":
+                        if n=="1":
+                            rect(px-w*s/2,py-h*s/2,w*s,h*s,.23)
+                        else:
+                            dot(px,py,w*s/2,False,.23)
                     dot(px, py, s*hole/2, False)
                     continue
                 side = s*(.65 if r in {"J1","J2","J3","J4","J8"} else 1.0)
@@ -125,7 +155,7 @@ class Part:
             if r in ("J5", "J6"):
                 text(x+(38 if r=="J6" else 26.67)*s, y+(2.6 if r=="J6" else 2.9)*s, r, 5)
             elif r in ("J8","J9"):
-                text(x+(3.0 if r=="J8" else -3.0)*s, y-1.27*s, r, 3.5)
+                text(x+(3.0 if r=="J8" else -2.0)*s, y-1.27*s, r, 5 if s>=10 else 3.5)
             else:
                 text(x+11.43*s, y+1.27*s, r, 3.5)
             return
@@ -188,7 +218,7 @@ class Part:
             x, y = local((.13,0))
         maxw=999
         if s==5 and r in ("C181","C153","C602","R615","R612","R606"):
-            maxw=5.5
+            maxw=5.25
             if r in ("C181","C153"):
                 x+=.82
             else:
@@ -279,7 +309,7 @@ def frame(sheet):
             text(x,37.5,t,2.5)
         text(176,27.5,"5:1",3.5)
         text(145,17.5,"Лист 1",2.5)
-        text(170,17.5,"Листов 2",2.5)
+        text(170,17.5,"Листов 4",2.5)
     else:
         for x in (165,175):
             line((x,0),(x,15),S)
@@ -324,7 +354,9 @@ class View:
         dest=px+7 if x>px else px-7
         segs.append(((x,y),(dest,py),r))
         line((x,y),(dest,py),.3)
-        dot(x,y,.76)
+        # На малых чипах оставляем просвет и до линии корпуса, и до номера.
+        radius=.50 if self.scale==5 and r.startswith(("R","C")) else .72
+        dot(x,y,radius)
         line((px-7,py),(px+7,py),.3)
         text(px,py+4.8,num,7)
 
@@ -371,17 +403,19 @@ def notes(x,y):
     items=[
         "* Размеры для справок.",
         f"На плате {BOARD} установить 356 изделий по спецификации. Монтаж выполнить со стороны, показанной на главном виде.",
-        "Обозначения на видах соответствуют маркировке платы. Соответствие схеме электрической принципиальной приведено в таблице 2.",
+        "Обозначения на видах даны по проекту платы. Обозначения по схеме МГТУ.468731.362Э3 приведены в таблице 2.",
         "На первом этапе установить 216 изделий, на втором — 140. Состав этапов приведён в ведомости монтажа BOM_R8.csv.",
         "R263, R265, R363, R365, R463, R465, R507 и J9 не устанавливать. На этих местах показаны контактные площадки.",
         "Разъём J6 установить в один ряд отверстий. Для межрядного расстояния 25,40 мм использовать внешний ряд, для 22,86 мм — внутренний. До пайки проверить расстояние по ответной части. Показан вариант 25,40 мм.",
         "При установке совместить метки первых выводов с обозначениями на чертеже. Полосой на корпусах D1, D2, D4 и D5 показан катод.",
-        "Выводы и контактные площадки соединить пайкой. Проконтролировать полярность, отсутствие перемычек и непропаев.",
+        "Варианты установки и способы пайки см. на листе 4. Проверить полярность, отсутствие перемычек и непропаев.",
         "Контрольные площадки TP и реперные знаки FID оставить свободными от припоя. Отдельных изделий на них не устанавливать.",
         "Положение отверстий крепления задано от верхней и левой кромок платы. Координаты приведены в таблице 1.",
         "На главном виде контрольные площадки TP показаны окружностями диаметром 1 мм, реперные знаки FID — окружностями с точкой в центре.",
-        "На виде Е корпуса показаны упрощённо. Габарит по высоте дан с учётом выступающих выводов и без ответных частей соединителей.",
+        "На виде Е корпуса показаны упрощённо. Высота указана с выводами, без ответных частей соединителей. Вид К и изометрия приведены на листе 3.",
     ]
+    issues=lint_tt(items)+check_code(CODE)
+    assert not issues,issues
     for n,item in enumerate(items,1):
         words=(str(n)+". "+item).split()
         lines=[]
@@ -404,7 +438,7 @@ def notes(x,y):
 def elevation():
     """Вид от нижней кромки. Высоты взяты из модели сборки в метрах."""
     import struct
-    with (ROOT/"ADS1299_R8.glb").open("rb") as f:
+    with (MODEL_DIR/"ADS1299_R8.glb").open("rb") as f:
         assert f.read(4)==b"glTF"
         f.seek(12)
         length,kind=struct.unpack("<II",f.read(8))
@@ -480,6 +514,16 @@ def elevation():
     c.drawPath(tip,fill=1,stroke=0)
     text(654,127,"Е",7)
     text(488,98,"Е",7)
+    # В зазоре между выводами J3 и J4. Смотрим на оборот с сохранением
+    # верхней кромки на виде К вверху, зеркально по X.
+    line((675,10),(675,31.5),.7)
+    tip=c.beginPath()
+    tip.moveTo(675,31.5)
+    tip.lineTo(673.8,23.5)
+    tip.lineTo(676.2,23.5)
+    tip.close()
+    c.drawPath(tip,fill=1,stroke=0)
+    text(655,17,"К (3)",7)
     hi=by+high*s
     lo=by+low*s
     line((bx+(121.5+27.96)*s+1,hi),(964,hi))
@@ -520,27 +564,23 @@ def first_sheet():
         X,Y=v.at(p.x,p.y)
         text(X+dx,Y+dy,r,3.5)
     for r,dest,off in [
-        ("C181",564,(-.63,0)),("C145",493,(-.8,0)),("C150",454,(-1.3,0)),
-        ("C152",428,(-1.3,.25)),("C153",405,(-.63,0)),("J5",289,(-.83,.77)),
-        ("C602",217,(-.25,-.59))]:
+        ("C181",564,(-.61,0)),("C145",493,(-.83,0)),("C150",454,(-1.3,0)),
+        ("C152",428,(-1.3,.25)),("C153",405,(-.61,0)),("J5",289,(-.83,.77)),
+        ("C602",217,(-.21,-.57))]:
         v.leader(r,49,dest,*off)
     for r,X,off in [
-        ("C601",122,(-1.2,.53)),("R615",180,(.21,.66)),("R612",235,(-.2,.66)),
-        ("R606",398,(.23,.66)),("J8",493,(.88,3.36))]:
+        ("C601",122,(-1.2,.53)),("R615",180,(.21,.61)),("R612",235,(-.2,.61)),
+        ("R606",398,(.22,.61)),("J8",493,(.88,3.36))]:
         v.leader(r,X,114,*off)
     v.leader("J4",745,738,10.2,-5.1)
     v.leader("D405",925,655,1.0,.2)
     v.leader("U4",925,490,4.4,-2.5)
     v.leader("",925,297,138,84)
     # Области выносных элементов на втором листе.
-    for title,box,corner,u,vv in [
-        ("А",(60.91,59.45,95.8,97.1),2,108,89),
-        ("Б",(16.4,57.8,39.1,67.3),1,44,59.3),
-        ("В",(74.0,50.02,87.6,57.55),2,92.9,57.4),
-        ("Г",(29.9,18.75,44.85,38.05),1,46.6,16.9)]:
+    for title,(box,corner,u,vv,_) in DETAILS.items():
         a,b=v.at(box[0],box[1])
         d,e=v.at(box[2],box[3])
-        c.setLineWidth(.23)
+        c.setLineWidth(.33)
         c.roundRect(a,e,d-a,b-e,3)
         px,py=v.at(u,vv)
         ax,ay=[(a,b),(d,b-3),(d,e+3)][corner]
@@ -557,10 +597,13 @@ def first_sheet():
         text(xp-21,yp-15,"Д"+str(i),3.5)
         tx=1000+95*((i-1)%2)
         ty=785-58*((i-1)//2)
-        text(tx+32,ty+20,"Д"+str(i)+" (20:1)",5)
-        vi=View(tx,ty,20,(parts[f"R{i}66"].x,51.55,parts[f"R{i}69"].x,51.55))
+        text(tx+29,ty+29,"Д"+str(i)+" (20:1)",5)
+        window=(parts[f"R{i}66"].x-.62,51.55-.96,parts[f"R{i}69"].x+.62,51.55+.96)
+        vi=View(tx-12.4,ty+19.2,20,window)
+        assert vi.refs == {f"R{i}{j}" for j in range(66,70)}
+        break_outline(tx-12.4,ty+19.2,82.4,38.4,.75)
         if i==1:
-            vi.leader("R166",tx-21,ty-19,-.12,.39)
+            vi.leader("R166",tx-24,ty-17,-.12,.39)
     text(999,676,"Таблица 1 — Отверстия крепления",3.5,align="left")
     grid(999,668,[54,44,44,43],[["Обозначение","X*, мм","Y*, мм","⌀*, мм"]]+
          [[r,num(p.x),num(p.y),num(p.pads[0][-1])] for r,p in sorted(parts.items()) if r.startswith("MH")],9)
@@ -578,39 +621,80 @@ def first_sheet():
     c.showPage()
 
 
+def break_outline(x,top,w,h,amplitude=1.25):
+    """Замкнутая тонкая волнистая линия обрыва платы, размеры в мм листа."""
+    points = [(x,top),(x+w,top),(x+w,top-h),(x,top-h),(x,top)]
+    path=c.beginPath()
+    path.moveTo(x,top)
+    for (a,b),(u,v) in zip(points,points[1:]):
+        length=math.hypot(u-a,v-b)
+        steps=max(4,2*round(length/40))
+        dx,dy=(u-a)/steps,(v-b)/steps
+        nx,ny=-(v-b)/length,(u-a)/length
+        for i in range(steps):
+            amp=amplitude*(1 if i%2 else -1)*4/3
+            path.curveTo(a+(i+1/3)*dx+amp*nx,b+(i+1/3)*dy+amp*ny,
+                         a+(i+2/3)*dx+amp*nx,b+(i+2/3)*dy+amp*ny,
+                         a+(i+1)*dx,b+(i+1)*dy)
+    path.close()
+    c.setLineWidth(.3)
+    c.drawPath(path)
+
+
+def detail(mark,x,y,title_y):
+    box,_,_,_,desc=DETAILS[mark]
+    x0,y0,x1,y1=box
+    wide,high=(x1-x0)*10,(y1-y0)*10
+    centre=x+wide/2
+    text(centre,title_y,mark+" (1) (10:1)",7)
+    text(centre,title_y-13,desc,5)
+    break_outline(x,y,wide,high)
+    view=View(x,y,10,box)
+    for r in view.refs:
+        p=parts[r]
+        # Выводы J9 показаны без корпуса. Остальные корпуса не должны
+        # уходить за границу выносного элемента при изменении платы.
+        if r=="J9" or r.startswith("TP"):
+            outline = [p.real(a+ox,b+oy) for _,a,b,w,h,d in p.pads
+                       for ox in (-w/2,w/2) for oy in (-h/2,h/2)]
+        else:
+            outline = [p.real(*q) for path in p.body for q in path]
+        assert outline and all(x0+.13 < a < x1-.13 and y0+.13 < b < y1-.13
+                               for a,b in outline), (mark,r)
+    return view
+
+
 def second_sheet():
     frame(2)
-    text(238,548,"А (1) (10:1)",7)
-    v=View(65,480,10,(60.91,59.45,95.8,97.1))
+    v=detail("А",65,480,565)
     for ref,px,py,dx,dy in [
-        ("U6",103,509,-.38,-1.22),("R503",37,297,-.23,-.52),
+        ("U6",103,509,-.38,-1.22),("R503",37,297,-.27,-.63),
         ("C508",37,357,-.77,0),("R504",37,329,-.62,.17),
         ("U7",449,417,.49,-.92),("U5",449,345,.59,-1.05),
         ("L1",449,370,1.2,-.8),("R502",449,292,.56,.25),
         ("C504",449,246,.56,.27),("R506",449,209,.25,.58),
         ("D2",449,151,.55,-.17),("L3",288,48,.94,.85),
-        ("R505",350,48,.52,.26),("FB1",191,48,-.66,.35),
+        ("R505",350,48,.62,.27),("FB1",191,48,-.66,.35),
         ("D1",250,509,.33,-.57)]:
         v.leader(ref,px,py,dx,dy)
-    text(649,563,"Г (1) (10:1)",7)
-    g=View(567,519,10,(29.9,18.75,44.85,38.05))
+    v=detail("Б",532,519,565)
     for ref,px,py,dx,dy in [
-        ("R125",557,543,-.15,-.57),("C127",505,484,-.6,0),
-        ("C125",505,448,-.15,.59),("R165",798,493,.72,-.3),
-        ("R163",798,451,.72,-.3),("R184",798,417,.58,.23),
-        ("R162",798,367,.72,.26),("R180",524,319,-.2,.56),
-        ("C180",745,319,.23,.55)]:
-        g.leader(ref,px,py,dx,dy)
-    text(649,284,"Б (1) (10:1)",7)
-    v=View(536,251,10,(16.4,57.8,39.1,67.3))
-    for ref,px,py,dx,dy in [
-        ("R620",501,241,-.58,-.16),("U8",592,267,.35,-.96),
-        ("R623",711,267,.2,-.62),("D4",690,145,-.21,.56),("D5",779,145,.22,.52)]:
+        ("R620",496,488,-.64,-.16),("U8",590,534,.35,-.96),
+        ("R623",707,534,.2,-.62),("D4",690,405,-.21,.56),("D5",785,405,.22,.52)]:
         v.leader(ref,px,py,dx,dy)
-    text(649,126,"В (1) (10:1)",7)
-    v=View(582,112,10,(74.0,50.02,87.6,57.55))
-    v.leader("Y1",508,98,-1.14,-.59)
-    v.leader("R182",789,109,.58,-.2)
+    v=detail("В",577.5,359,388)
+    v.leader("Y1",496,345,-1.14,-.59)
+    v.leader("R182",795,355,.58,-.2)
+    g=detail("Г",570.75,235,268)
+    for ref,px,py,dx,dy in [
+        ("R125",524,238,-.15,-.57),("C127",496,197,-.6,0),
+        ("C125",496,159,-.15,.59),("R165",795,209,.72,-.3),
+        ("R163",795,167,.72,-.3),("R184",795,133,.58,.23),
+        ("R162",795,83,.72,.26),("R180",496,38,-.20,.63),
+        ("C180",636,23,.23,.60)]:
+        g.leader(ref,px,py,dx,dy)
+    text(43,27,"Числа внутри окружностей обозначают номера контрольных площадок TP.",3.5,align="left")
+    text(43,17,"Границы выносных элементов А, Б, В, Г показаны на листе 1.",3.5,align="left")
     check_leaders()
     c.showPage()
 
@@ -629,8 +713,8 @@ def generate():
     global c,parts,positions,used,segs,dnp,font
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--font",default=os.getenv("ESKD_FONT","C:/Windows/Fonts/GOST_BU.ttf"))
-    parser.add_argument("--board",type=Path,default=ROOT/"ADS1299_R8.kicad_pcb")
-    parser.add_argument("--out",type=Path,default=OUT)
+    parser.add_argument("--board",type=Path,default=BOARD_DIR/"ADS1299_R8.kicad_pcb")
+    parser.add_argument("--out",type=Path,required=True)
     options=parser.parse_args()
     font=TTFont(FONT,options.font)
     pdfmetrics.registerFont(font)
@@ -651,17 +735,29 @@ def generate():
     assert {(p.x,p.y) for p in (parts["J5"],parts["J6"])}=={(6,95),(6,69.6)}
     used,segs={},[]
     path=options.out/(CODE+".pdf")
+    if path.resolve() in {(doc/(CODE+".pdf")).resolve() for doc in
+                          [DOC, ROOT/"KD", BOM_DIR]}:
+        raise ValueError("Для листов 1 и 2 выберите вспомогательную папку вне готового комплекта.")
     options.out.mkdir(parents=True,exist_ok=True)
     c=Canvas(str(path),pageCompression=1,invariant=1)
     c.setTitle(CODE+"  Усилитель биопотенциалов. Сборочный чертёж. R8")
+    c.setAuthor("")
     first_sheet()
     second_sheet()
     missing=set(positions.values())-set(used)
     assert not missing,missing
     c.save()
     with pymupdf.open(path) as doc:
+        assert len(doc)==2 and "Листов 4" in doc[0].get_text()
         for i,page in enumerate(doc,1):
-            assert page.get_text().count(CODE)>=2
+            width,height=((1189,841),(841,594))[i-1]
+            assert abs(page.rect.width/mm-width)<.01 and abs(page.rect.height/mm-height)<.01
+            assert page.get_text().count(CODE)==2
+            for x1,y1,x2,y2 in [(20,5,90,19),(width-125,height-60 if i==1 else height-20,
+                                               width-20,height-45 if i==1 else height-5)]:
+                # У PyMuPDF начало координат в верхнем левом углу листа.
+                zone=pymupdf.Rect((x1-1)*mm,(y1-1)*mm,(x2+1)*mm,(y2+1)*mm)
+                assert CODE in page.get_text(clip=zone), (i,zone)
             page.get_pixmap(dpi=96,colorspace=pymupdf.csGRAY).save(str(path.with_name(f"{CODE}-{i}.png")))
     print(path)
     print("Позиции",dict(sorted(used.items())))
