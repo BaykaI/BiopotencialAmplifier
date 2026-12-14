@@ -1,9 +1,10 @@
-# Preserve original line endings for byte-verified engineering releases.
-R7/** -text
-R8/** -text whitespace=cr-at-eol
-R8/**/*.pdf binary
-R8/**/*.step -diff
-R8/**/*.glb binary
-R8/**/*.html -diff
-EMG-Wrist-16/** -text
-downloads/** -text
+# Сохраняем исходные байты проверяемых файлов при получении проекта в Windows и Linux.
+* -text whitespace=cr-at-eol
+*.zip binary
+*.pdf binary
+*.png binary
+*.glb binary
+*.step -diff
+*.stl -diff
+*.html -diff
+*.kicad_template -diff

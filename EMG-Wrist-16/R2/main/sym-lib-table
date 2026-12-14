@@ -1,4 +1,0 @@
-(sym_lib_table
- (version 7)
-  (lib (name "WristEMG") (type "KiCad") (uri "${KIPRJMOD}/WristEMG.kicad_sym") (options "") (descr "Wrist EMG16 R2"))
-)

@@ -1,0 +1,490 @@
+[
+  {
+    "mpn": "0467.250NRHF",
+    "refs": [
+      [
+        "F1",
+        "FU1"
+      ]
+    ],
+    "val": "250 мА",
+    "label": "Вставка плавкая 0467.250NRHF  250 мА",
+    "mark": "Littelfuse  0603",
+    "fp": "Fuse_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "ESD5Z5.0T1G",
+    "refs": [
+      [
+        "D1",
+        "VD1"
+      ],
+      [
+        "D2",
+        "VD2"
+      ],
+      [
+        "D4",
+        "VD4"
+      ]
+    ],
+    "val": "ESD5Z5.0T1G",
+    "label": "Диод защитный ESD5Z5.0T1G",
+    "mark": "onsemi  SOD-523",
+    "fp": "D_SOD-523",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "SMF6.0A",
+    "refs": [
+      [
+        "D3",
+        "VD3"
+      ]
+    ],
+    "val": "SMF6.0A",
+    "label": "Диод защитный SMF6.0A",
+    "mark": "Littelfuse  SOD-123FL",
+    "fp": "D_SOD-123F",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "2 × 28 AWG",
+    "refs": [
+      [
+        "J3",
+        "X3"
+      ]
+    ],
+    "val": "To J4",
+    "label": "Жгут питания, два провода 28 AWG",
+    "mark": "К X4 усилителя",
+    "fp": "Wirepair_P2.50",
+    "mount": "THT"
+  },
+  {
+    "mpn": "3814",
+    "refs": [
+      [
+        "J2",
+        "XP2"
+      ]
+    ],
+    "val": "JST-PH / 3814",
+    "label": "Кабель с вилкой JST-PH 2,00 мм  Adafruit 3814",
+    "mark": "К аккумулятору",
+    "fp": "Wirepair_P2.00",
+    "mount": "THT"
+  },
+  {
+    "mpn": "TLV3012BIDBVR",
+    "refs": [
+      [
+        "U2",
+        "DA2"
+      ]
+    ],
+    "val": "TLV3012BIDBVR",
+    "label": "Компаратор TLV3012BIDBVR",
+    "mark": "TI  SOT-23-6",
+    "fp": "SOT-23-6",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "TLV7042DDFR",
+    "refs": [
+      [
+        "U3",
+        "DA3"
+      ]
+    ],
+    "val": "TLV7042DDFR",
+    "label": "Компаратор сдвоенный TLV7042DDFR",
+    "mark": "TI  SOT-23-8",
+    "fp": "SOT-23-8",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "GRM1885C1H470JA01D",
+    "refs": [
+      [
+        "C3",
+        "C3"
+      ]
+    ],
+    "val": "47 пФ",
+    "label": "Конденсатор GRM1885C1H470JA01D  47 пФ ±5 %  50 В  C0G",
+    "mark": "Murata  0603",
+    "fp": "C_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "CL05B104KO5NNNC",
+    "refs": [
+      [
+        "C4",
+        "C4"
+      ],
+      [
+        "C5",
+        "C5"
+      ],
+      [
+        "C6",
+        "C6"
+      ]
+    ],
+    "val": "100 нФ",
+    "label": "Конденсатор CL05B104KO5NNNC  100 нФ ±10 %  16 В  X7R",
+    "mark": "Samsung  0402",
+    "fp": "C_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "GRM21BR71C475KA73L",
+    "refs": [
+      [
+        "C1",
+        "C1"
+      ],
+      [
+        "C2",
+        "C2"
+      ]
+    ],
+    "val": "4,7 мкФ",
+    "label": "Конденсатор GRM21BR71C475KA73L  4,7 мкФ ±10 %  16 В  X7R",
+    "mark": "Murata  0805",
+    "fp": "C_0805_2012Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "BQ25170DSGR",
+    "refs": [
+      [
+        "U1",
+        "DA1"
+      ]
+    ],
+    "val": "BQ25170DSGR",
+    "label": "Контроллер заряда BQ25170DSGR",
+    "mark": "TI  WSON-8",
+    "fp": "TI_DSG0008A_WSON_2x2_P0.5",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0402FR-071KL",
+    "refs": [
+      [
+        "R21",
+        "R21"
+      ]
+    ],
+    "val": "1 кОм",
+    "label": "Резистор RC0402FR-071KL  1 кОм ±1 %",
+    "mark": "Yageo  0402",
+    "fp": "R_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-071KL",
+    "refs": [
+      [
+        "R7",
+        "R7"
+      ],
+      [
+        "R9",
+        "R9"
+      ]
+    ],
+    "val": "1 кОм",
+    "label": "Резистор RC0603FR-071KL  1 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-075K1L",
+    "refs": [
+      [
+        "R1",
+        "R1"
+      ],
+      [
+        "R2",
+        "R2"
+      ]
+    ],
+    "val": "5,1 кОм",
+    "label": "Резистор RC0603FR-075K1L  5,1 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0402FR-078K25L",
+    "refs": [
+      [
+        "R17",
+        "R17"
+      ]
+    ],
+    "val": "8,25 кОм",
+    "label": "Резистор RC0402FR-078K25L  8,25 кОм ±1 %",
+    "mark": "Yageo  0402",
+    "fp": "R_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0402FR-0710KL",
+    "refs": [
+      [
+        "R15",
+        "R15"
+      ],
+      [
+        "R16",
+        "R16"
+      ],
+      [
+        "R20",
+        "R20"
+      ]
+    ],
+    "val": "10 кОм",
+    "label": "Резистор RC0402FR-0710KL  10 кОм ±1 %",
+    "mark": "Yageo  0402",
+    "fp": "R_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-0710KL",
+    "refs": [
+      [
+        "R3",
+        "R3"
+      ],
+      [
+        "R5",
+        "R5"
+      ],
+      [
+        "R6",
+        "R6"
+      ]
+    ],
+    "val": "10 кОм",
+    "label": "Резистор RC0603FR-0710KL  10 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0402FR-0711K8L",
+    "refs": [
+      [
+        "R18",
+        "R18"
+      ]
+    ],
+    "val": "11,8 кОм",
+    "label": "Резистор RC0402FR-0711K8L  11,8 кОм ±1 %",
+    "mark": "Yageo  0402",
+    "fp": "R_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-0736KL",
+    "refs": [
+      [
+        "R4",
+        "R4"
+      ]
+    ],
+    "val": "36 кОм",
+    "label": "Резистор RC0603FR-0736KL  36 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0402FR-0747KL",
+    "refs": [
+      [
+        "R19",
+        "R19"
+      ]
+    ],
+    "val": "47 кОм",
+    "label": "Резистор RC0402FR-0747KL  47 кОм ±1 %",
+    "mark": "Yageo  0402",
+    "fp": "R_0402_1005Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-0747KL",
+    "refs": [
+      [
+        "R8",
+        "R8"
+      ],
+      [
+        "R10",
+        "R10"
+      ],
+      [
+        "R11",
+        "R11"
+      ]
+    ],
+    "val": "47 кОм",
+    "label": "Резистор RC0603FR-0747KL  47 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-07182KL",
+    "refs": [
+      [
+        "R13",
+        "R13"
+      ]
+    ],
+    "val": "182 кОм",
+    "label": "Резистор RC0603FR-07182KL  182 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-07330KL",
+    "refs": [
+      [
+        "R12",
+        "R12"
+      ]
+    ],
+    "val": "330 кОм",
+    "label": "Резистор RC0603FR-07330KL  330 кОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "RC0603FR-072M7L",
+    "refs": [
+      [
+        "R14",
+        "R14"
+      ]
+    ],
+    "val": "2,7 МОм",
+    "label": "Резистор RC0603FR-072M7L  2,7 МОм ±1 %",
+    "mark": "Yageo  0603",
+    "fp": "R_0603_1608Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "USB4125-GF-A-0190",
+    "refs": [
+      [
+        "J1",
+        "XS1"
+      ]
+    ],
+    "val": "USB4125-GF-A-0190",
+    "label": "Розетка USB-C USB4125-GF-A-0190",
+    "mark": "GCT  Лапки 1,90 мм",
+    "fp": "USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "APT2012LSYCK/J3-PRV",
+    "refs": [
+      [
+        "HL2",
+        "HL2"
+      ]
+    ],
+    "val": "Amber",
+    "label": "Светодиод APT2012LSYCK/J3-PRV жёлтый",
+    "mark": "Kingbright  0805",
+    "fp": "LED_0805_2012Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "APT2012LZGCK",
+    "refs": [
+      [
+        "HL1",
+        "HL1"
+      ]
+    ],
+    "val": "Green",
+    "label": "Светодиод APT2012LZGCK зелёный",
+    "mark": "Kingbright  0805",
+    "fp": "LED_0805_2012Metric",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "103AT-2",
+    "refs": [
+      [
+        "TH1",
+        "RK1"
+      ]
+    ],
+    "val": "103AT-2",
+    "label": "Терморезистор 103AT-2  10 кОм при 25 °С",
+    "mark": "SEMITEC  Выносной",
+    "fp": "Thermistor_Radial_2mm",
+    "mount": "THT"
+  },
+  {
+    "mpn": "2N7002",
+    "refs": [
+      [
+        "Q3",
+        "VT3"
+      ],
+      [
+        "Q4",
+        "VT4"
+      ],
+      [
+        "Q5",
+        "VT5"
+      ],
+      [
+        "Q6",
+        "VT6"
+      ]
+    ],
+    "val": "2N7002",
+    "label": "Транзистор 2N7002",
+    "mark": "Nexperia  SOT-23",
+    "fp": "SOT-23",
+    "mount": "SMD"
+  },
+  {
+    "mpn": "AO3401A",
+    "refs": [
+      [
+        "Q1",
+        "VT1"
+      ],
+      [
+        "Q2",
+        "VT2"
+      ]
+    ],
+    "val": "AO3401A",
+    "label": "Транзистор AO3401A",
+    "mark": "AOS  SOT-23",
+    "fp": "SOT-23",
+    "mount": "SMD"
+  }
+]

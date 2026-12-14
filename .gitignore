@@ -6,3 +6,5 @@
 *.lck
 fp-info-cache
 *-backups/
+__pycache__/
+*.pyc
